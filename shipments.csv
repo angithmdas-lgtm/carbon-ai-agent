@@ -1,0 +1,1001 @@
+Shipment_ID,Date,Month,Quarter,Supplier_ID,Supplier_Name,Origin_City,Origin_Country,Destination_City,Destination_Country,Transport_Mode,Carrier,Distance_km,Weight_Tonnes,Order_Units,Product_Category,Shipment_Cost_EUR,Emission_Factor,CO2e_Tonnes,CO2e_per_Unit_kg,Cost_per_Tonne_CO2e,anomaly_score,is_anomaly
+SHP-0763,2024-01-01,January,Q1,SUP-014,Zimmermann GmbH,Barcelona,Spain,Amsterdam,Netherlands,Road,Rhenus Logistics,1632,20.41,173,Raw Materials,3598.24,0.062,2065.17,11937.3988,1.74,0.12318079544704408,False
+SHP-0635,2024-01-02,January,Q1,SUP-018,Walter Logistics,Zurich,Switzerland,Hamburg,Germany,Road,DHL Freight,1778,4.27,1017,Raw Materials,1002.4,0.062,470.71,462.8417,2.13,0.21465390162956766,False
+SHP-0210,2024-01-02,January,Q1,SUP-017,König Materials,Berlin,Germany,Stockholm,Sweden,Road,Hellmann,1610,19.03,918,Components,3918.25,0.062,1899.57,2069.2484,2.06,0.19534761941579665,False
+SHP-0856,2024-01-02,January,Q1,SUP-028,Kramer Packaging,Budapest,Hungary,Copenhagen,Denmark,Road,DHL Freight,2137,11.69,334,Finished Goods,3346.7,0.062,1548.85,4637.2754,2.16,0.19415005235424676,False
+SHP-0706,2024-01-03,January,Q1,SUP-015,Krause Supplies,Brussels,Belgium,Vienna,Austria,Sea,MSC,1917,8.57,715,Packaging,559.53,0.008,131.43,183.8182,4.26,0.21681682400431612,False
+SHP-0905,2024-01-03,January,Q1,SUP-005,Koch Supplies,Bucharest,Romania,Stockholm,Sweden,Rail,CD Cargo,1118,9.3,323,Components,680.85,0.022,228.74,708.1734,2.98,0.21313810522246607,False
+SHP-0150,2024-01-03,January,Q1,SUP-025,Peters Logistics,Lyon,France,Amsterdam,Netherlands,Sea,Hapag-Lloyd,1574,22.69,1173,Electronics,1179.09,0.008,285.71,243.572,4.13,0.18292316111569762,False
+SHP-0849,2024-01-04,January,Q1,SUP-030,Wagner GmbH,Stockholm,Sweden,Stockholm,Sweden,Road,Rhenus Logistics,525,24.68,1476,Finished Goods,1354.19,0.062,803.33,544.2615,1.69,0.1523582453287332,False
+SHP-0003,2024-01-04,January,Q1,SUP-008,Schroeder Materials,Zurich,Switzerland,Vienna,Austria,Road,DB Schenker,1095,19.09,368,Raw Materials,2388.21,0.062,1296.02,3521.7935,1.84,0.1813250469482433,False
+SHP-0126,2024-01-04,January,Q1,SUP-008,Schroeder Materials,Stockholm,Sweden,Vienna,Austria,Road,DPD,1333,5.51,642,Electronics,951.23,0.062,455.38,709.3146,2.09,0.22028526306910906,False
+SHP-0441,2024-01-05,January,Q1,SUP-014,Zimmermann GmbH,Bucharest,Romania,Brussels,Belgium,Rail,PKP Cargo,1404,17.67,1429,Electronics,1524.57,0.022,545.79,381.9384,2.79,0.2188616455603586,False
+SHP-0867,2024-01-05,January,Q1,SUP-022,Mayer Industries,Amsterdam,Netherlands,Cologne,Germany,Road,DB Schenker,2202,13.69,657,Components,3960.54,0.062,1869.01,2844.7641,2.12,0.20026785700322414,False
+SHP-0565,2024-01-06,January,Q1,SUP-002,Schmidt Logistics,Budapest,Hungary,Brussels,Belgium,Air,UPS Air,3134,11.99,728,Raw Materials,32648.9,0.602,22621.15,31073.0082,1.44,0.004749198902891716,False
+SHP-0735,2024-01-06,January,Q1,SUP-001,Müller GmbH,Zurich,Switzerland,Stuttgart,Germany,Air,UPS Air,3178,18.08,694,Packaging,42755.74,0.602,34589.86,49841.2968,1.24,-0.03350455934744201,True
+SHP-0447,2024-01-07,January,Q1,SUP-015,Krause Supplies,Budapest,Hungary,Stockholm,Sweden,Road,DPD,1986,17.02,1304,Packaging,3843.79,0.062,2095.71,1607.1396,1.83,0.20216792509462783,False
+SHP-0388,2024-01-07,January,Q1,SUP-026,Lange Materials,Budapest,Hungary,Brussels,Belgium,Road,Rhenus Logistics,1261,18.72,1832,Packaging,3071.44,0.062,1463.57,798.8919,2.1,0.1993043618292456,False
+SHP-0568,2024-01-08,January,Q1,SUP-005,Koch Supplies,Brussels,Belgium,Munich,Germany,Road,Rhenus Logistics,1206,18.67,1399,Raw Materials,2895.62,0.062,1395.99,997.8485,2.07,0.1987085375767208,False
+SHP-0826,2024-01-08,January,Q1,SUP-003,Weber Components,Hamburg,Germany,London,UK,Road,DHL Freight,1230,8.76,1856,Packaging,1123.53,0.062,668.04,359.9353,1.68,0.22001386920339316,False
+SHP-0102,2024-01-08,January,Q1,SUP-012,Wolf Industries,Frankfurt,Germany,Copenhagen,Denmark,Road,DPD,898,6.98,1426,Finished Goods,791.16,0.062,388.62,272.5245,2.04,0.21162677817529257,False
+SHP-0945,2024-01-09,January,Q1,SUP-008,Schroeder Materials,Bucharest,Romania,Berlin,Germany,Road,DPD,2555,9.38,172,Raw Materials,3239.05,0.062,1485.89,8638.8953,2.18,0.1524336530128385,False
+SHP-0981,2024-01-09,January,Q1,SUP-026,Lange Materials,Cologne,Germany,Cologne,Germany,Sea,Maersk,4483,15.6,1327,Components,2255.36,0.008,559.48,421.6127,4.03,0.1544780744375892,False
+SHP-0232,2024-01-09,January,Q1,SUP-019,Schulz Components,Munich,Germany,Stuttgart,Germany,Road,DHL Freight,238,24.06,865,Raw Materials,731.0,0.062,355.03,410.4393,2.06,0.13784961256995576,False
+SHP-0357,2024-01-10,January,Q1,SUP-012,Wolf Industries,Prague,Czech Republic,Stuttgart,Germany,Road,DB Schenker,883,6.1,1083,Electronics,553.65,0.062,333.95,308.3564,1.66,0.2112192979782096,False
+SHP-0761,2024-01-10,January,Q1,SUP-001,Müller GmbH,Copenhagen,Denmark,Zurich,Switzerland,Road,DB Schenker,774,7.09,1658,Raw Materials,669.33,0.062,340.23,205.2051,1.97,0.21335249572123283,False
+SHP-0536,2024-01-10,January,Q1,SUP-010,Richter Logistics,Budapest,Hungary,Brussels,Belgium,Rail,DB Cargo,1863,5.6,774,Packaging,815.31,0.022,229.52,296.5375,3.55,0.22397803563164803,False
+SHP-0056,2024-01-11,January,Q1,SUP-025,Peters Logistics,Hamburg,Germany,Hamburg,Germany,Road,DB Schenker,300,15.72,1205,Components,594.69,0.062,292.39,242.6473,2.03,0.19304485435197116,False
+SHP-0682,2024-01-11,January,Q1,SUP-016,Lehmann Parts,Bucharest,Romania,Warsaw,Poland,Road,DHL Freight,579,16.31,1976,Packaging,1188.37,0.062,585.5,296.3057,2.03,0.20515187313275607,False
+SHP-0835,2024-01-13,January,Q1,SUP-017,König Materials,Copenhagen,Denmark,Zurich,Switzerland,Road,DB Schenker,1701,6.11,160,Packaging,1137.1,0.062,644.37,4027.3125,1.76,0.18126838503550147,False
+SHP-0250,2024-01-13,January,Q1,SUP-023,Herrmann Supplies,Milan,Italy,Stuttgart,Germany,Road,DB Schenker,1583,12.33,287,Raw Materials,2666.65,0.062,1210.14,4216.5157,2.2,0.19483979511552119,False
+SHP-0820,2024-01-14,January,Q1,SUP-007,Hoffmann Parts,Milan,Italy,Berlin,Germany,Rail,Rail Cargo Austria,2237,2.29,1802,Components,385.05,0.022,112.7,62.5416,3.42,0.1975087049161407,False
+SHP-0988,2024-01-14,January,Q1,SUP-011,Klein Components,Prague,Czech Republic,Cologne,Germany,Road,DHL Freight,929,11.22,1935,Finished Goods,1328.7,0.062,646.25,333.9793,2.06,0.21289779389190083,False
+SHP-0346,2024-01-14,January,Q1,SUP-013,Braun Electronics,Budapest,Hungary,Zurich,Switzerland,Road,DHL Freight,1533,16.56,845,Finished Goods,2971.95,0.062,1573.96,1862.6746,1.89,0.2088638915642997,False
+SHP-0307,2024-01-14,January,Q1,SUP-011,Klein Components,Stockholm,Sweden,Munich,Germany,Road,DHL Freight,1175,8.31,625,Components,1280.92,0.062,605.38,968.608,2.12,0.2126432996317304,False
+SHP-0947,2024-01-14,January,Q1,SUP-023,Herrmann Supplies,Berlin,Germany,London,UK,Air,Lufthansa Cargo,2474,17.56,1407,Components,39158.07,0.602,26152.95,18587.7399,1.5,0.008499530685595613,False
+SHP-0238,2024-01-14,January,Q1,SUP-018,Walter Logistics,Milan,Italy,London,UK,Road,Rhenus Logistics,796,2.7,1818,Electronics,279.91,0.062,133.25,73.2948,2.1,0.19743011917939357,False
+SHP-0324,2024-01-14,January,Q1,SUP-027,Fuchs Electronics,Lyon,France,Hamburg,Germany,Road,DPD,1747,5.57,286,Components,1158.44,0.062,603.31,2109.4755,1.92,0.20328945335262621,False
+SHP-0676,2024-01-15,January,Q1,SUP-007,Hoffmann Parts,Warsaw,Poland,Munich,Germany,Road,DHL Freight,1586,6.83,1795,Components,1173.53,0.062,671.61,374.156,1.75,0.22048715426838145,False
+SHP-0694,2024-01-15,January,Q1,SUP-014,Zimmermann GmbH,Warsaw,Poland,London,UK,Road,DPD,1394,7.61,558,Finished Goods,1254.28,0.062,657.72,1178.7097,1.91,0.21611767114808056,False
+SHP-0675,2024-01-15,January,Q1,SUP-008,Schroeder Materials,Cologne,Germany,Stuttgart,Germany,Road,Rhenus Logistics,394,6.52,943,Electronics,313.8,0.062,159.27,168.8971,1.97,0.192996058262631,False
+SHP-0440,2024-01-15,January,Q1,SUP-022,Mayer Industries,Zurich,Switzerland,Prague,Czech Republic,Sea,MSC,3300,12.31,501,Raw Materials,1267.56,0.008,324.98,648.6627,3.9,0.1878074147949942,False
+SHP-0728,2024-01-17,January,Q1,SUP-022,Mayer Industries,Warsaw,Poland,Stuttgart,Germany,Rail,Rail Cargo Austria,1758,20.27,297,Components,2582.4,0.022,783.96,2639.596,3.29,0.19809697782340707,False
+SHP-0747,2024-01-17,January,Q1,SUP-004,Fischer Industries,Prague,Czech Republic,Amsterdam,Netherlands,Rail,CD Cargo,2073,18.79,1795,Electronics,2414.77,0.022,856.94,477.4039,2.82,0.20936051132705386,False
+SHP-0446,2024-01-17,January,Q1,SUP-017,König Materials,Copenhagen,Denmark,Amsterdam,Netherlands,Rail,DB Cargo,2157,12.81,986,Finished Goods,2094.28,0.022,607.89,616.5213,3.45,0.2250358629908062,False
+SHP-0882,2024-01-18,January,Q1,SUP-018,Walter Logistics,Brussels,Belgium,Warsaw,Poland,Air,DHL Express,1312,2.57,1164,Components,2748.75,0.602,2029.85,1743.8574,1.35,0.14286913886255453,False
+SHP-0470,2024-01-18,January,Q1,SUP-025,Peters Logistics,Zurich,Switzerland,Hamburg,Germany,Air,UPS Air,4018,5.38,476,Components,18490.84,0.602,13013.34,27338.9496,1.42,-0.01258730919392237,True
+SHP-0099,2024-01-18,January,Q1,SUP-029,Schneider Parts,Munich,Germany,Munich,Germany,Rail,CD Cargo,196,14.7,1580,Packaging,189.29,0.022,63.39,40.1203,2.99,0.16419547947529523,False
+SHP-0566,2024-01-19,January,Q1,SUP-026,Lange Materials,Vienna,Austria,Munich,Germany,Road,Rhenus Logistics,1720,17.53,175,Finished Goods,3687.34,0.062,1869.4,10682.2857,1.97,0.14431883200402779,False
+SHP-0736,2024-01-19,January,Q1,SUP-014,Zimmermann GmbH,Munich,Germany,London,UK,Air,FedEx,3188,16.67,1343,Components,46182.74,0.602,31992.66,23821.787,1.44,-0.013638468392921266,True
+SHP-0091,2024-01-19,January,Q1,SUP-021,Huber GmbH,Lyon,France,Warsaw,Poland,Rail,DB Cargo,1397,15.63,515,Components,1721.47,0.022,480.37,932.7573,3.58,0.2202228922321111,False
+SHP-0354,2024-01-20,January,Q1,SUP-014,Zimmermann GmbH,Lyon,France,London,UK,Road,Hellmann,2102,13.58,1600,Packaging,3828.26,0.062,1769.8,1106.125,2.16,0.21206040014100042,False
+SHP-0748,2024-01-21,January,Q1,SUP-004,Fischer Industries,Bucharest,Romania,Vienna,Austria,Road,DPD,859,13.31,671,Components,1574.1,0.062,708.86,1056.4232,2.22,0.2118301536663003,False
+SHP-0595,2024-01-21,January,Q1,SUP-006,Bauer Electronics,Zurich,Switzerland,Hamburg,Germany,Rail,DB Cargo,2048,3.77,1047,Electronics,461.93,0.022,169.86,162.235,2.72,0.2150457626301724,False
+SHP-0364,2024-01-21,January,Q1,SUP-015,Krause Supplies,Munich,Germany,Cologne,Germany,Road,DHL Freight,475,21.38,1562,Electronics,1150.19,0.062,629.64,403.0986,1.83,0.1876416444869609,False
+SHP-0517,2024-01-21,January,Q1,SUP-017,König Materials,Barcelona,Spain,London,UK,Air,FedEx,3069,14.16,438,Components,42064.72,0.602,26161.14,59728.6301,1.61,-0.04120653176861033,True
+SHP-0231,2024-01-22,January,Q1,SUP-019,Schulz Components,Cologne,Germany,Prague,Czech Republic,Rail,PKP Cargo,2240,6.13,1451,Finished Goods,1083.49,0.022,302.09,208.1943,3.59,0.2214897658700895,False
+SHP-0262,2024-01-22,January,Q1,SUP-027,Fuchs Electronics,Bucharest,Romania,Brussels,Belgium,Air,DHL Express,2631,19.12,259,Raw Materials,49041.71,0.602,30283.44,116924.4788,1.62,-0.1029858885372642,True
+SHP-0403,2024-01-22,January,Q1,SUP-018,Walter Logistics,Barcelona,Spain,Stuttgart,Germany,Road,DB Schenker,2029,0.62,674,Raw Materials,171.2,0.062,77.99,115.7122,2.2,0.16774331758553912,False
+SHP-0750,2024-01-23,January,Q1,SUP-004,Fischer Industries,Barcelona,Spain,Paris,France,Road,Rhenus Logistics,1690,10.73,1650,Components,2437.36,0.062,1124.29,681.3879,2.17,0.2182430278718105,False
+SHP-0032,2024-01-23,January,Q1,SUP-021,Huber GmbH,Copenhagen,Denmark,Warsaw,Poland,Road,Rhenus Logistics,961,0.59,1568,Finished Goods,63.18,0.062,35.15,22.4171,1.8,0.16096654002712885,False
+SHP-0396,2024-01-23,January,Q1,SUP-026,Lange Materials,Milan,Italy,Amsterdam,Netherlands,Rail,Rail Cargo Austria,1145,7.76,246,Finished Goods,544.03,0.022,195.47,794.5935,2.78,0.21449196701535578,False
+SHP-0699,2024-01-23,January,Q1,SUP-005,Koch Supplies,Brussels,Belgium,Cologne,Germany,Road,DPD,2626,24.47,1581,Components,8485.49,0.062,3984.01,2519.9304,2.13,0.12005448932649604,False
+SHP-0883,2024-01-24,January,Q1,SUP-022,Mayer Industries,Hamburg,Germany,Hamburg,Germany,Road,Rhenus Logistics,392,23.68,1231,Raw Materials,1095.5,0.062,575.52,467.5223,1.9,0.16830216796137853,False
+SHP-0663,2024-01-24,January,Q1,SUP-011,Klein Components,Munich,Germany,Berlin,Germany,Sea,CMA CGM,4365,3.64,105,Components,511.27,0.008,127.11,1210.5714,4.02,0.1307305398937295,False
+SHP-0729,2024-01-24,January,Q1,SUP-009,Hartmann Packaging,Budapest,Hungary,Copenhagen,Denmark,Road,Hellmann,1613,19.37,1839,Finished Goods,4146.76,0.062,1937.12,1053.3551,2.14,0.19469234535481666,False
+SHP-0622,2024-01-25,January,Q1,SUP-016,Lehmann Parts,Bucharest,Romania,Munich,Germany,Air,DHL Express,1947,4.13,1942,Finished Goods,6150.83,0.602,4840.75,2492.6622,1.27,0.1188129515794244,False
+SHP-0713,2024-01-25,January,Q1,SUP-017,König Materials,Copenhagen,Denmark,Munich,Germany,Rail,DB Cargo,586,14.0,895,Components,576.12,0.022,180.49,201.6648,3.19,0.20225058449546335,False
+SHP-0215,2024-01-25,January,Q1,SUP-021,Huber GmbH,Copenhagen,Denmark,Brussels,Belgium,Rail,CD Cargo,2073,24.32,902,Packaging,3337.17,0.022,1109.14,1229.6452,3.01,0.16755168171875034,False
+SHP-0097,2024-01-26,January,Q1,SUP-009,Hartmann Packaging,Hamburg,Germany,Vienna,Austria,Sea,MSC,7599,22.81,636,Finished Goods,5830.48,0.008,1386.67,2180.2987,4.2,0.003280638987588347,False
+SHP-0124,2024-01-26,January,Q1,SUP-005,Koch Supplies,Warsaw,Poland,Copenhagen,Denmark,Sea,Hapag-Lloyd,3687,17.01,1293,Components,1838.59,0.008,501.73,388.0356,3.66,0.18015984588348521,False
+SHP-0472,2024-01-27,January,Q1,SUP-021,Huber GmbH,Vienna,Austria,Hamburg,Germany,Road,DPD,1414,21.66,939,Electronics,3384.15,0.062,1898.89,2022.2471,1.78,0.18766566860764783,False
+SHP-0218,2024-01-27,January,Q1,SUP-003,Weber Components,Barcelona,Spain,Stockholm,Sweden,Road,Hellmann,603,7.08,1609,Finished Goods,464.38,0.062,264.69,164.5059,1.75,0.20275884983462428,False
+SHP-0601,2024-01-27,January,Q1,SUP-011,Klein Components,Zurich,Switzerland,Berlin,Germany,Road,DHL Freight,1043,23.16,1104,Electronics,2489.18,0.062,1497.66,1356.5761,1.66,0.16968933454268048,False
+SHP-0557,2024-01-28,January,Q1,SUP-002,Schmidt Logistics,Bucharest,Romania,Prague,Czech Republic,Rail,Rail Cargo Austria,1725,0.52,113,Components,58.69,0.022,19.73,174.6018,2.97,0.15689553184132637,False
+SHP-0754,2024-01-28,January,Q1,SUP-020,Maier Electronics,Barcelona,Spain,Vienna,Austria,Air,Lufthansa Cargo,2755,23.95,1886,Electronics,55678.34,0.602,39721.31,21061.14,1.4,-0.04541028011252024,True
+SHP-0371,2024-01-28,January,Q1,SUP-027,Fuchs Electronics,Barcelona,Spain,Prague,Czech Republic,Sea,MSC,2788,0.79,1065,Electronics,65.47,0.008,17.62,16.5446,3.72,0.13890805679298318,False
+SHP-0170,2024-01-29,January,Q1,SUP-025,Peters Logistics,Berlin,Germany,London,UK,Rail,Rail Cargo Austria,986,20.87,1964,Raw Materials,1294.37,0.022,452.71,230.5041,2.86,0.20209894113115862,False
+SHP-0385,2024-01-29,January,Q1,SUP-013,Braun Electronics,Berlin,Germany,Berlin,Germany,Sea,CMA CGM,8082,5.4,1449,Packaging,1499.21,0.008,349.14,240.9524,4.29,0.046648205030002776,False
+SHP-0966,2024-01-30,January,Q1,SUP-029,Schneider Parts,Munich,Germany,Vienna,Austria,Sea,Maersk,3645,18.66,366,Raw Materials,2077.69,0.008,544.13,1486.694,3.82,0.16387298594222904,False
+SHP-0741,2024-01-31,January,Q1,SUP-024,Werner Components,Copenhagen,Denmark,Brussels,Belgium,Road,DHL Freight,1500,21.12,147,Components,3635.63,0.062,1964.16,13361.6327,1.85,0.1158351277963679,False
+SHP-0851,2024-01-31,January,Q1,SUP-019,Schulz Components,Prague,Czech Republic,Stuttgart,Germany,Road,Rhenus Logistics,1128,18.87,887,Finished Goods,2862.49,0.062,1319.69,1487.8129,2.17,0.19663523628890067,False
+SHP-0287,2024-02-02,February,Q1,SUP-011,Klein Components,Copenhagen,Denmark,Munich,Germany,Rail,CD Cargo,714,6.94,163,Finished Goods,347.98,0.022,109.01,668.773,3.19,0.19905863172183752,False
+SHP-0879,2024-02-02,February,Q1,SUP-019,Schulz Components,Berlin,Germany,Cologne,Germany,Road,Hellmann,264,17.99,856,Finished Goods,604.25,0.062,294.46,343.9953,2.05,0.17434377619722885,False
+SHP-0616,2024-02-02,February,Q1,SUP-017,König Materials,Copenhagen,Denmark,Munich,Germany,Road,Rhenus Logistics,2247,9.63,301,Finished Goods,2617.42,0.062,1341.59,4457.1096,1.95,0.18815371258357527,False
+SHP-0815,2024-02-02,February,Q1,SUP-007,Hoffmann Parts,Hamburg,Germany,Stuttgart,Germany,Rail,CD Cargo,334,20.7,1850,Components,543.54,0.022,152.1,82.2162,3.57,0.16550058589563899,False
+SHP-0592,2024-02-02,February,Q1,SUP-020,Maier Electronics,Warsaw,Poland,Warsaw,Poland,Sea,MSC,2188,20.54,1310,Electronics,1386.66,0.008,359.53,274.4504,3.86,0.20158017936569994,False
+SHP-0156,2024-02-02,February,Q1,SUP-021,Huber GmbH,Warsaw,Poland,Copenhagen,Denmark,Road,DB Schenker,2063,18.04,1670,Electronics,4066.18,0.062,2307.42,1381.6886,1.76,0.19575092501398916,False
+SHP-0773,2024-02-03,February,Q1,SUP-006,Bauer Electronics,Frankfurt,Germany,Vienna,Austria,Road,DB Schenker,1435,3.62,611,Electronics,666.17,0.062,322.07,527.1195,2.07,0.21716773673719053,False
+SHP-0162,2024-02-04,February,Q1,SUP-005,Koch Supplies,Zurich,Switzerland,Berlin,Germany,Road,Hellmann,1848,6.28,116,Packaging,1580.44,0.062,719.54,6202.931,2.2,0.16974779325783046,False
+SHP-0212,2024-02-04,February,Q1,SUP-020,Maier Electronics,Hamburg,Germany,Hamburg,Germany,Road,DHL Freight,113,2.97,1836,Packaging,42.35,0.062,20.81,11.3344,2.04,0.14144660681723442,False
+SHP-0245,2024-02-05,February,Q1,SUP-015,Krause Supplies,Vienna,Austria,Warsaw,Poland,Sea,MSC,5019,20.56,670,Raw Materials,2760.62,0.008,825.53,1232.1343,3.34,0.12523600667371354,False
+SHP-0208,2024-02-05,February,Q1,SUP-023,Herrmann Supplies,Frankfurt,Germany,Brussels,Belgium,Road,DB Schenker,2115,24.66,1624,Components,6087.6,0.062,3233.67,1991.1761,1.88,0.13703818986862887,False
+SHP-0584,2024-02-05,February,Q1,SUP-014,Zimmermann GmbH,Stockholm,Sweden,Warsaw,Poland,Air,UPS Air,794,13.73,1647,Electronics,9792.51,0.602,6562.78,3984.6873,1.49,0.1054975012290923,False
+SHP-0291,2024-02-05,February,Q1,SUP-008,Schroeder Materials,Milan,Italy,Berlin,Germany,Road,Hellmann,1641,21.99,226,Components,4084.35,0.062,2237.31,9899.6018,1.83,0.1279841348892986,False
+SHP-0085,2024-02-05,February,Q1,SUP-007,Hoffmann Parts,Milan,Italy,Stockholm,Sweden,Road,DHL Freight,2032,7.27,597,Raw Materials,1925.73,0.062,915.9,1534.1709,2.1,0.2070412386204487,False
+SHP-0967,2024-02-07,February,Q1,SUP-013,Braun Electronics,Warsaw,Poland,Vienna,Austria,Road,Hellmann,2371,5.96,1009,Components,1618.89,0.062,876.13,868.3152,1.85,0.20787625102883334,False
+SHP-0313,2024-02-07,February,Q1,SUP-028,Kramer Packaging,Milan,Italy,Warsaw,Poland,Road,DB Schenker,2055,9.65,710,Packaging,2263.01,0.062,1229.51,1731.7042,1.84,0.20697357275834705,False
+SHP-0174,2024-02-07,February,Q1,SUP-008,Schroeder Materials,Stockholm,Sweden,Munich,Germany,Rail,PKP Cargo,1034,17.37,467,Finished Goods,1251.3,0.022,395.13,846.1028,3.17,0.20734975398991617,False
+SHP-0236,2024-02-07,February,Q1,SUP-025,Peters Logistics,Vienna,Austria,Copenhagen,Denmark,Road,Rhenus Logistics,1006,2.51,365,Raw Materials,328.81,0.062,156.55,428.9041,2.1,0.19817328730695832,False
+SHP-0922,2024-02-08,February,Q1,SUP-022,Mayer Industries,Barcelona,Spain,Warsaw,Poland,Rail,PKP Cargo,2428,4.56,870,Packaging,839.97,0.022,243.58,279.977,3.45,0.20853115645040304,False
+SHP-0918,2024-02-08,February,Q1,SUP-023,Herrmann Supplies,Zurich,Switzerland,Prague,Czech Republic,Road,DB Schenker,1732,23.57,1608,Finished Goods,4860.87,0.062,2531.04,1574.0299,1.92,0.1713164872492159,False
+SHP-0161,2024-02-08,February,Q1,SUP-014,Zimmermann GmbH,Brussels,Belgium,Zurich,Switzerland,Road,DB Schenker,2007,16.94,1441,Electronics,4448.36,0.062,2107.91,1462.8105,2.11,0.20342470979414767,False
+SHP-0819,2024-02-09,February,Q1,SUP-014,Zimmermann GmbH,Barcelona,Spain,Cologne,Germany,Road,DB Schenker,2597,19.01,973,Raw Materials,5615.05,0.062,3060.88,3145.8171,1.83,0.15912969603824678,False
+SHP-0049,2024-02-09,February,Q1,SUP-016,Lehmann Parts,Amsterdam,Netherlands,Munich,Germany,Rail,DB Cargo,1298,17.98,1156,Packaging,1545.3,0.022,513.44,444.1522,3.01,0.21333883550233024,False
+SHP-0455,2024-02-10,February,Q1,SUP-014,Zimmermann GmbH,Stockholm,Sweden,Warsaw,Poland,Road,DPD,1284,4.47,1504,Finished Goods,720.35,0.062,355.85,236.6024,2.02,0.2172381373875224,False
+SHP-0433,2024-02-10,February,Q1,SUP-003,Weber Components,Brussels,Belgium,Hamburg,Germany,Road,Hellmann,2144,15.42,1393,Raw Materials,3849.01,0.062,2049.75,1471.4645,1.88,0.20462330796243522,False
+SHP-0457,2024-02-10,February,Q1,SUP-022,Mayer Industries,Brussels,Belgium,Stockholm,Sweden,Sea,Hapag-Lloyd,4375,5.66,1849,Finished Goods,645.66,0.008,198.1,107.139,3.26,0.15417139190085527,False
+SHP-0015,2024-02-10,February,Q1,SUP-002,Schmidt Logistics,Amsterdam,Netherlands,Prague,Czech Republic,Rail,Rail Cargo Austria,2541,2.6,1140,Packaging,528.78,0.022,145.35,127.5,3.64,0.19208142342626355,False
+SHP-0744,2024-02-11,February,Q1,SUP-005,Koch Supplies,Copenhagen,Denmark,Warsaw,Poland,Road,DHL Freight,2306,2.76,963,Raw Materials,758.31,0.062,394.6,409.7612,1.92,0.2031676219460491,False
+SHP-0796,2024-02-11,February,Q1,SUP-019,Schulz Components,Lyon,France,Hamburg,Germany,Air,UPS Air,4171,19.72,1091,Finished Goods,60787.82,0.602,49515.78,45385.6829,1.23,-0.09458585731935443,True
+SHP-0117,2024-02-13,February,Q1,SUP-022,Mayer Industries,Lyon,France,Cologne,Germany,Road,Hellmann,834,2.78,316,Electronics,267.59,0.062,143.75,454.9051,1.86,0.19751896363395355,False
+SHP-0239,2024-02-13,February,Q1,SUP-010,Richter Logistics,Copenhagen,Denmark,London,UK,Air,DHL Express,3341,18.26,1221,Components,59294.46,0.602,36726.01,30078.6323,1.61,-0.02216292364063599,True
+SHP-0852,2024-02-13,February,Q1,SUP-004,Fischer Industries,Warsaw,Poland,Cologne,Germany,Road,Rhenus Logistics,1399,9.75,530,Components,1405.87,0.062,845.7,1595.6604,1.66,0.21136278675420617,False
+SHP-0654,2024-02-13,February,Q1,SUP-015,Krause Supplies,Milan,Italy,Zurich,Switzerland,Sea,MSC,4640,3.42,258,Electronics,489.0,0.008,126.95,492.0543,3.85,0.1302881359518981,False
+SHP-0064,2024-02-13,February,Q1,SUP-018,Walter Logistics,Hamburg,Germany,Brussels,Belgium,Road,Rhenus Logistics,2059,6.41,1464,Components,1706.45,0.062,818.29,558.9413,2.09,0.21903843790226818,False
+SHP-0305,2024-02-14,February,Q1,SUP-014,Zimmermann GmbH,Barcelona,Spain,Amsterdam,Netherlands,Road,Hellmann,946,7.35,1682,Packaging,870.08,0.062,431.09,256.2961,2.02,0.21342665600576105,False
+SHP-0277,2024-02-14,February,Q1,SUP-020,Maier Electronics,Zurich,Switzerland,Warsaw,Poland,Road,DPD,1022,22.47,836,Components,2829.77,0.062,1423.79,1703.0981,1.99,0.17704864338405413,False
+SHP-0195,2024-02-15,February,Q1,SUP-021,Huber GmbH,Munich,Germany,Prague,Czech Republic,Air,Lufthansa Cargo,1763,16.48,1968,Packaging,26349.15,0.602,17490.65,8887.5254,1.51,0.03326948498724791,False
+SHP-0848,2024-02-15,February,Q1,SUP-010,Richter Logistics,Copenhagen,Denmark,Copenhagen,Denmark,Air,FedEx,3319,3.18,342,Packaging,8552.46,0.602,6353.76,18578.2456,1.35,0.027905541140668677,False
+SHP-0336,2024-02-15,February,Q1,SUP-009,Hartmann Packaging,Copenhagen,Denmark,Vienna,Austria,Sea,CMA CGM,3498,5.1,1042,Electronics,520.29,0.008,142.72,136.9674,3.65,0.1724157166208482,False
+SHP-0135,2024-02-16,February,Q1,SUP-012,Wolf Industries,Vienna,Austria,Cologne,Germany,Sea,Maersk,5522,15.57,1671,Components,2641.48,0.008,687.82,411.6218,3.84,0.12664491602919203,False
+SHP-0273,2024-02-16,February,Q1,SUP-024,Werner Components,Amsterdam,Netherlands,London,UK,Sea,MSC,1422,17.74,1265,Finished Goods,660.97,0.008,201.81,159.5336,3.28,0.20627757747434267,False
+SHP-0108,2024-02-16,February,Q1,SUP-009,Hartmann Packaging,Prague,Czech Republic,Cologne,Germany,Rail,Rail Cargo Austria,443,16.74,307,Electronics,493.18,0.022,163.15,531.4332,3.02,0.19402906362296696,False
+SHP-0912,2024-02-16,February,Q1,SUP-014,Zimmermann GmbH,Hamburg,Germany,Vienna,Austria,Road,DB Schenker,1921,21.68,1347,Packaging,4707.48,0.062,2582.13,1916.9488,1.82,0.18202002309949178,False
+SHP-0178,2024-02-16,February,Q1,SUP-029,Schneider Parts,Vienna,Austria,Amsterdam,Netherlands,Road,DPD,2449,23.66,1244,Electronics,6412.37,0.062,3592.49,2887.8537,1.78,0.1401454327905557,False
+SHP-0547,2024-02-17,February,Q1,SUP-003,Weber Components,Zurich,Switzerland,Vienna,Austria,Road,Rhenus Logistics,2131,20.41,1369,Components,4922.36,0.062,2696.61,1969.7663,1.83,0.18235063801880524,False
+SHP-0628,2024-02-17,February,Q1,SUP-020,Maier Electronics,Amsterdam,Netherlands,Amsterdam,Netherlands,Road,DPD,284,8.5,1966,Packaging,265.53,0.062,149.67,76.1292,1.77,0.18446026977650254,False
+SHP-0959,2024-02-17,February,Q1,SUP-005,Koch Supplies,Zurich,Switzerland,Cologne,Germany,Sea,MSC,3658,23.84,1389,Packaging,2857.53,0.008,697.65,502.2678,4.1,0.14281237972249583,False
+SHP-0878,2024-02-18,February,Q1,SUP-019,Schulz Components,Lyon,France,Munich,Germany,Sea,Hapag-Lloyd,2914,19.96,1489,Raw Materials,2006.61,0.008,465.31,312.4983,4.31,0.18294200582883846,False
+SHP-0553,2024-02-19,February,Q1,SUP-004,Fischer Industries,Zurich,Switzerland,Paris,France,Rail,DB Cargo,1078,20.64,1275,Finished Goods,1513.48,0.022,489.5,383.9216,3.09,0.20537885171049675,False
+SHP-0323,2024-02-19,February,Q1,SUP-022,Mayer Industries,Vienna,Austria,Munich,Germany,Road,DHL Freight,2243,1.72,925,Raw Materials,443.63,0.062,239.19,258.5838,1.85,0.19492036039625854,False
+SHP-0322,2024-02-21,February,Q1,SUP-029,Schneider Parts,Copenhagen,Denmark,Stuttgart,Germany,Road,Hellmann,1157,8.61,1945,Raw Materials,1214.82,0.062,617.63,317.5476,1.97,0.2184902370201176,False
+SHP-0089,2024-02-21,February,Q1,SUP-028,Kramer Packaging,Cologne,Germany,Warsaw,Poland,Rail,Rail Cargo Austria,2051,13.39,1833,Electronics,1717.18,0.022,604.18,329.6127,2.84,0.22408132090871896,False
+SHP-0484,2024-02-21,February,Q1,SUP-003,Weber Components,Prague,Czech Republic,Brussels,Belgium,Road,Hellmann,1855,18.27,559,Packaging,4098.86,0.062,2101.23,3758.9088,1.95,0.1908144320928279,False
+SHP-0275,2024-02-22,February,Q1,SUP-008,Schroeder Materials,Stockholm,Sweden,Cologne,Germany,Air,DHL Express,2481,3.03,1634,Packaging,5694.21,0.602,4525.49,2769.5777,1.26,0.10335904353402076,False
+SHP-0288,2024-02-22,February,Q1,SUP-006,Bauer Electronics,Bucharest,Romania,Stuttgart,Germany,Road,DHL Freight,825,22.41,140,Packaging,2224.46,0.062,1146.27,8187.6429,1.94,0.1237955070062936,False
+SHP-0030,2024-02-23,February,Q1,SUP-022,Mayer Industries,Barcelona,Spain,Munich,Germany,Sea,MSC,2478,23.5,1570,Raw Materials,1951.24,0.008,465.86,296.7261,4.19,0.16773725357686536,False
+SHP-0197,2024-02-24,February,Q1,SUP-001,Müller GmbH,Vienna,Austria,Vienna,Austria,Sea,Hapag-Lloyd,4061,23.25,1162,Packaging,3248.17,0.008,755.35,650.043,4.3,0.13297302849224307,False
+SHP-0650,2024-02-24,February,Q1,SUP-023,Herrmann Supplies,Warsaw,Poland,Amsterdam,Netherlands,Sea,MSC,4830,4.93,1103,Components,698.09,0.008,190.5,172.7108,3.66,0.13533143723942687,False
+SHP-0955,2024-02-24,February,Q1,SUP-008,Schroeder Materials,Vienna,Austria,Stuttgart,Germany,Rail,Rail Cargo Austria,467,2.1,1179,Electronics,64.72,0.022,21.58,18.3036,3.0,0.16938844000019787,False
+SHP-0096,2024-02-24,February,Q1,SUP-007,Hoffmann Parts,Stockholm,Sweden,Warsaw,Poland,Rail,DB Cargo,1898,6.31,654,Components,962.26,0.022,263.48,402.8746,3.65,0.2239744980358646,False
+SHP-0550,2024-02-24,February,Q1,SUP-004,Fischer Industries,Stockholm,Sweden,Warsaw,Poland,Air,UPS Air,3163,8.48,994,Finished Goods,21445.46,0.602,16146.99,16244.4567,1.33,0.030065104848764124,False
+SHP-0485,2024-02-24,February,Q1,SUP-018,Walter Logistics,Barcelona,Spain,London,UK,Air,UPS Air,3071,19.27,1412,Electronics,49678.52,0.602,35625.26,25230.3541,1.39,-0.019414387934163946,True
+SHP-0475,2024-02-24,February,Q1,SUP-012,Wolf Industries,Berlin,Germany,Stockholm,Sweden,Rail,PKP Cargo,1303,3.58,1370,Components,332.25,0.022,102.62,74.9051,3.24,0.2083521100819427,False
+SHP-0783,2024-02-25,February,Q1,SUP-017,König Materials,Budapest,Hungary,Vienna,Austria,Road,Hellmann,689,3.02,1902,Packaging,275.22,0.062,129.01,67.8286,2.13,0.19708828727230782,False
+SHP-0968,2024-02-25,February,Q1,SUP-004,Fischer Industries,Frankfurt,Germany,Stuttgart,Germany,Air,Lufthansa Cargo,2555,22.98,723,Raw Materials,45407.28,0.602,35345.77,48887.6487,1.28,-0.057131198963459306,True
+SHP-0618,2024-02-25,February,Q1,SUP-029,Schneider Parts,Warsaw,Poland,Munich,Germany,Road,DB Schenker,892,4.54,1841,Finished Goods,485.43,0.062,251.08,136.3824,1.93,0.20194987619287735,False
+SHP-0651,2024-02-26,February,Q1,SUP-004,Fischer Industries,Budapest,Hungary,Cologne,Germany,Rail,DB Cargo,2557,13.23,1191,Electronics,2513.48,0.022,744.24,624.8866,3.38,0.21038593296033115,False
+SHP-0933,2024-02-26,February,Q1,SUP-004,Fischer Industries,Stockholm,Sweden,London,UK,Road,DB Schenker,536,20.75,598,Finished Goods,1442.79,0.062,689.56,1153.1104,2.09,0.18618676907839016,False
+SHP-0645,2024-02-27,February,Q1,SUP-005,Koch Supplies,Frankfurt,Germany,London,UK,Sea,Maersk,7821,2.4,452,Electronics,551.5,0.008,150.16,332.2124,3.67,0.03145220239667901,False
+SHP-0033,2024-02-27,February,Q1,SUP-023,Herrmann Supplies,Copenhagen,Denmark,Brussels,Belgium,Road,Hellmann,1019,2.34,1242,Packaging,314.86,0.062,147.84,119.0338,2.13,0.19608571191616303,False
+SHP-0627,2024-02-27,February,Q1,SUP-024,Werner Components,Zurich,Switzerland,Paris,France,Sea,Maersk,1696,18.43,680,Components,952.05,0.008,250.06,367.7353,3.81,0.2085575362180067,False
+SHP-0549,2024-02-27,February,Q1,SUP-016,Lehmann Parts,Hamburg,Germany,Cologne,Germany,Rail,Rail Cargo Austria,590,9.11,763,Finished Goods,351.67,0.022,118.25,154.9803,2.97,0.19850211775996868,False
+SHP-0125,2024-02-28,February,Q1,SUP-009,Hartmann Packaging,Prague,Czech Republic,Copenhagen,Denmark,Rail,PKP Cargo,817,8.96,1046,Electronics,539.86,0.022,161.05,153.9675,3.35,0.20794555877775583,False
+SHP-0419,2024-02-28,February,Q1,SUP-022,Mayer Industries,Amsterdam,Netherlands,London,UK,Road,Rhenus Logistics,2351,12.3,1375,Electronics,3564.59,0.062,1792.87,1303.9055,1.99,0.2048430855773556,False
+SHP-0070,2024-02-28,February,Q1,SUP-002,Schmidt Logistics,Brussels,Belgium,Warsaw,Poland,Rail,DB Cargo,2038,20.64,1455,Packaging,3012.54,0.022,925.42,636.0275,3.26,0.20762584528361822,False
+SHP-0115,2024-02-28,February,Q1,SUP-020,Maier Electronics,Copenhagen,Denmark,Cologne,Germany,Sea,MSC,7348,21.39,1822,Components,4787.83,0.008,1257.39,690.1153,3.81,0.04187501121307846,False
+SHP-0252,2024-02-28,February,Q1,SUP-010,Richter Logistics,Munich,Germany,Copenhagen,Denmark,Air,DHL Express,2270,1.05,386,Finished Goods,2133.64,0.602,1434.87,3717.2798,1.49,0.1195185310047977,False
+SHP-0644,2024-03-01,March,Q1,SUP-023,Herrmann Supplies,Vienna,Austria,Berlin,Germany,Air,DHL Express,4476,5.95,679,Packaging,23914.44,0.602,16032.58,23612.0471,1.49,-0.02177032452985117,True
+SHP-0900,2024-03-01,March,Q1,SUP-030,Wagner GmbH,Amsterdam,Netherlands,Warsaw,Poland,Rail,CD Cargo,2280,7.61,1561,Packaging,1110.01,0.022,381.72,244.5356,2.91,0.22046651324374023,False
+SHP-0920,2024-03-01,March,Q1,SUP-029,Schneider Parts,Bucharest,Romania,Amsterdam,Netherlands,Sea,Maersk,2047,22.82,2000,Packaging,1411.37,0.008,373.7,186.85,3.78,0.17693363496403053,False
+SHP-0428,2024-03-01,March,Q1,SUP-001,Müller GmbH,Hamburg,Germany,Vienna,Austria,Rail,CD Cargo,1996,13.23,696,Raw Materials,1952.62,0.022,580.96,834.7126,3.36,0.22275440355327858,False
+SHP-0071,2024-03-01,March,Q1,SUP-005,Koch Supplies,Vienna,Austria,Cologne,Germany,Road,Hellmann,2149,14.17,512,Components,3972.88,0.062,1887.98,3687.4609,2.1,0.19778168550131658,False
+SHP-0679,2024-03-03,March,Q1,SUP-016,Lehmann Parts,Frankfurt,Germany,Hamburg,Germany,Sea,MSC,3928,19.44,848,Components,2348.76,0.008,610.88,720.3774,3.84,0.15898592439297843,False
+SHP-0151,2024-03-03,March,Q1,SUP-025,Peters Logistics,Vienna,Austria,Hamburg,Germany,Road,DHL Freight,2178,1.67,178,Components,452.55,0.062,225.51,1266.9101,2.01,0.18097832036437378,False
+SHP-0625,2024-03-03,March,Q1,SUP-018,Walter Logistics,Warsaw,Poland,Brussels,Belgium,Road,Rhenus Logistics,2234,23.05,1991,Raw Materials,6677.02,0.062,3192.61,1603.5208,2.09,0.15722240640969198,False
+SHP-0908,2024-03-05,March,Q1,SUP-004,Fischer Industries,Cologne,Germany,Copenhagen,Denmark,Road,DPD,2210,4.31,156,Components,1206.26,0.062,590.56,3785.641,2.04,0.16643585674800326,False
+SHP-0907,2024-03-06,March,Q1,SUP-018,Walter Logistics,Lyon,France,Copenhagen,Denmark,Sea,Hapag-Lloyd,8196,8.46,1536,Packaging,2017.66,0.008,554.71,361.1393,3.64,0.041942053931086076,False
+SHP-0892,2024-03-06,March,Q1,SUP-020,Maier Electronics,Stockholm,Sweden,Amsterdam,Netherlands,Sea,MSC,7144,6.85,308,Components,1316.36,0.008,391.49,1271.0714,3.36,0.07908723443352395,False
+SHP-0406,2024-03-06,March,Q1,SUP-024,Werner Components,Lyon,France,Paris,France,Road,DB Schenker,294,16.95,1893,Raw Materials,619.44,0.062,308.96,163.2118,2.0,0.1869741521944806,False
+SHP-0989,2024-03-07,March,Q1,SUP-013,Braun Electronics,Hamburg,Germany,Stockholm,Sweden,Air,DHL Express,3487,24.59,540,Raw Materials,69781.35,0.602,51618.69,95590.1667,1.35,-0.13132406679492648,True
+SHP-0019,2024-03-08,March,Q1,SUP-022,Mayer Industries,Lyon,France,Hamburg,Germany,Rail,Rail Cargo Austria,2216,18.22,883,Electronics,2803.37,0.022,888.26,1005.957,3.16,0.20746172602178076,False
+SHP-0105,2024-03-10,March,Q1,SUP-004,Fischer Industries,Amsterdam,Netherlands,Prague,Czech Republic,Rail,CD Cargo,1984,10.02,1987,Finished Goods,1493.08,0.022,437.35,220.1057,3.41,0.22394831851479147,False
+SHP-0402,2024-03-10,March,Q1,SUP-016,Lehmann Parts,Warsaw,Poland,Brussels,Belgium,Road,DPD,1756,18.8,1437,Electronics,3538.53,0.062,2046.79,1424.3493,1.73,0.19751100183605724,False
+SHP-0165,2024-03-10,March,Q1,SUP-010,Richter Logistics,Lyon,France,Hamburg,Germany,Road,DPD,2104,21.39,229,Raw Materials,5746.24,0.062,2790.28,12184.6288,2.06,0.1195693578712434,False
+SHP-0611,2024-03-11,March,Q1,SUP-024,Werner Components,Hamburg,Germany,Amsterdam,Netherlands,Rail,CD Cargo,1930,21.92,1333,Electronics,3291.49,0.022,930.72,698.2146,3.54,0.19403689841040228,False
+SHP-0560,2024-03-11,March,Q1,SUP-022,Mayer Industries,Copenhagen,Denmark,Stuttgart,Germany,Road,Hellmann,2254,16.23,1474,Components,4908.23,0.062,2268.11,1538.7449,2.16,0.19850207783471546,False
+SHP-0351,2024-03-11,March,Q1,SUP-010,Richter Logistics,Copenhagen,Denmark,Berlin,Germany,Road,Rhenus Logistics,1770,24.81,1906,Packaging,5379.36,0.062,2722.65,1428.4627,1.98,0.1443625364978749,False
+SHP-0734,2024-03-11,March,Q1,SUP-025,Peters Logistics,Milan,Italy,London,UK,Road,Hellmann,2268,20.14,1999,Raw Materials,6135.88,0.062,2832.01,1416.7134,2.17,0.17662609858370537,False
+SHP-0301,2024-03-12,March,Q1,SUP-008,Schroeder Materials,Cologne,Germany,Amsterdam,Netherlands,Road,DB Schenker,695,3.48,317,Components,332.25,0.062,149.95,473.0284,2.22,0.1977389980542711,False
+SHP-0632,2024-03-12,March,Q1,SUP-026,Lange Materials,Copenhagen,Denmark,Stockholm,Sweden,Road,Hellmann,698,20.97,1826,Raw Materials,1652.76,0.062,907.5,496.988,1.82,0.1973269192930071,False
+SHP-0949,2024-03-12,March,Q1,SUP-025,Peters Logistics,Warsaw,Poland,Amsterdam,Netherlands,Air,FedEx,3990,18.83,1529,Components,63290.72,0.602,45229.28,29580.9549,1.4,-0.06075958490773925,True
+SHP-0822,2024-03-12,March,Q1,SUP-018,Walter Logistics,Amsterdam,Netherlands,Stockholm,Sweden,Rail,DB Cargo,1648,12.03,86,Packaging,1250.64,0.022,436.16,5071.6279,2.87,0.18852872887158623,False
+SHP-0167,2024-03-12,March,Q1,SUP-017,König Materials,Amsterdam,Netherlands,Cologne,Germany,Road,Rhenus Logistics,2193,6.3,805,Finished Goods,1684.78,0.062,856.59,1064.087,1.97,0.21247204854968266,False
+SHP-0310,2024-03-13,March,Q1,SUP-023,Herrmann Supplies,Bucharest,Romania,Vienna,Austria,Rail,PKP Cargo,1250,14.3,1058,Packaging,1367.77,0.022,393.25,371.6919,3.48,0.2206800432595737,False
+SHP-0563,2024-03-13,March,Q1,SUP-019,Schulz Components,Lyon,France,Stockholm,Sweden,Road,Hellmann,1533,18.39,1872,Electronics,2954.97,0.062,1747.9,933.7073,1.69,0.2037197257546544,False
+SHP-0094,2024-03-14,March,Q1,SUP-022,Mayer Industries,Amsterdam,Netherlands,Amsterdam,Netherlands,Rail,CD Cargo,337,6.19,1890,Raw Materials,153.33,0.022,45.89,24.2804,3.34,0.17969110020601603,False
+SHP-0214,2024-03-14,March,Q1,SUP-020,Maier Electronics,Budapest,Hungary,Hamburg,Germany,Road,Hellmann,1282,24.65,1190,Packaging,3536.36,0.062,1959.28,1646.4538,1.8,0.15100162811296663,False
+SHP-0182,2024-03-14,March,Q1,SUP-026,Lange Materials,Budapest,Hungary,Brussels,Belgium,Road,DB Schenker,2436,5.38,129,Raw Materials,1355.77,0.062,812.55,6298.8372,1.67,0.15746382530051,False
+SHP-0946,2024-03-14,March,Q1,SUP-028,Kramer Packaging,Berlin,Germany,Munich,Germany,Rail,Rail Cargo Austria,485,20.96,164,Electronics,781.57,0.022,223.64,1363.6585,3.49,0.16840284075276868,False
+SHP-0942,2024-03-15,March,Q1,SUP-019,Schulz Components,Copenhagen,Denmark,Stockholm,Sweden,Road,Rhenus Logistics,863,2.72,703,Components,271.97,0.062,145.54,207.027,1.87,0.20198095930728827,False
+SHP-0330,2024-03-16,March,Q1,SUP-003,Weber Components,Copenhagen,Denmark,Hamburg,Germany,Sea,Maersk,3482,20.94,1703,Electronics,2336.42,0.008,583.3,342.5132,4.01,0.16596127665698762,False
+SHP-0500,2024-03-16,March,Q1,SUP-024,Werner Components,Munich,Germany,Hamburg,Germany,Sea,CMA CGM,3481,21.78,277,Components,2406.72,0.008,606.53,2189.639,3.97,0.14875828714596584,False
+SHP-0720,2024-03-16,March,Q1,SUP-003,Weber Components,Vienna,Austria,Copenhagen,Denmark,Rail,CD Cargo,451,12.11,1563,Components,428.47,0.022,120.16,76.8778,3.57,0.18931384767022258,False
+SHP-0941,2024-03-16,March,Q1,SUP-028,Kramer Packaging,Berlin,Germany,Copenhagen,Denmark,Sea,Maersk,4649,8.35,1029,Electronics,1268.29,0.008,310.55,301.7979,4.08,0.15809924921881974,False
+SHP-0289,2024-03-17,March,Q1,SUP-002,Schmidt Logistics,Lyon,France,Paris,France,Road,Rhenus Logistics,117,4.88,1566,Packaging,77.02,0.062,35.4,22.6054,2.18,0.14341187402389166,False
+SHP-0958,2024-03-17,March,Q1,SUP-014,Zimmermann GmbH,Milan,Italy,Cologne,Germany,Rail,PKP Cargo,1956,1.08,126,Packaging,164.23,0.022,46.47,368.8095,3.53,0.18217427059710078,False
+SHP-0075,2024-03-17,March,Q1,SUP-004,Fischer Industries,Barcelona,Spain,Hamburg,Germany,Sea,CMA CGM,2437,22.76,679,Components,1497.21,0.008,443.73,653.5052,3.37,0.1733801228940649,False
+SHP-0494,2024-03-17,March,Q1,SUP-002,Schmidt Logistics,Budapest,Hungary,Brussels,Belgium,Rail,CD Cargo,1214,8.51,854,Finished Goods,760.85,0.022,227.29,266.1475,3.35,0.2213439075115914,False
+SHP-0183,2024-03-17,March,Q1,SUP-026,Lange Materials,Lyon,France,Brussels,Belgium,Rail,CD Cargo,939,15.35,382,Finished Goods,1043.18,0.022,317.1,830.1047,3.29,0.21444589017107563,False
+SHP-0450,2024-03-17,March,Q1,SUP-014,Zimmermann GmbH,Stockholm,Sweden,Hamburg,Germany,Road,Hellmann,411,12.09,1879,Finished Goods,596.21,0.062,308.08,163.9596,1.94,0.19970933714454842,False
+SHP-0701,2024-03-17,March,Q1,SUP-028,Kramer Packaging,Zurich,Switzerland,Berlin,Germany,Road,Rhenus Logistics,1043,1.84,1495,Components,213.73,0.062,118.99,79.592,1.8,0.19226394952989473,False
+SHP-0187,2024-03-18,March,Q1,SUP-001,Müller GmbH,Zurich,Switzerland,Paris,France,Road,Rhenus Logistics,1213,10.62,1935,Electronics,1673.37,0.062,798.69,412.7597,2.1,0.2147345029094263,False
+SHP-0226,2024-03-18,March,Q1,SUP-005,Koch Supplies,Amsterdam,Netherlands,Cologne,Germany,Air,UPS Air,2846,0.72,1356,Components,1512.08,0.602,1233.57,909.7124,1.23,0.1142598583522424,False
+SHP-0809,2024-03-19,March,Q1,SUP-001,Müller GmbH,Munich,Germany,Prague,Czech Republic,Road,Hellmann,1776,24.44,1921,Finished Goods,5676.1,0.062,2691.14,1400.9058,2.11,0.1560976563655314,False
+SHP-0050,2024-03-19,March,Q1,SUP-005,Koch Supplies,Amsterdam,Netherlands,London,UK,Sea,Hapag-Lloyd,1992,17.81,1004,Electronics,1010.33,0.008,283.82,282.6892,3.56,0.21394728210370278,False
+SHP-0480,2024-03-19,March,Q1,SUP-022,Mayer Industries,Lyon,France,Copenhagen,Denmark,Rail,DB Cargo,1690,15.52,247,Electronics,1737.99,0.022,577.03,2336.1538,3.01,0.21306798785422437,False
+SHP-0172,2024-03-19,March,Q1,SUP-021,Huber GmbH,Warsaw,Poland,Vienna,Austria,Rail,DB Cargo,1904,4.69,1740,Electronics,637.01,0.022,196.45,112.9023,3.24,0.21408967311993693,False
+SHP-0490,2024-03-20,March,Q1,SUP-017,König Materials,Barcelona,Spain,Vienna,Austria,Rail,Rail Cargo Austria,2219,2.81,801,Packaging,389.13,0.022,137.18,171.2609,2.84,0.20710121148394284,False
+SHP-0950,2024-03-20,March,Q1,SUP-026,Lange Materials,Hamburg,Germany,Munich,Germany,Road,DHL Freight,114,1.97,378,Components,24.31,0.062,13.92,36.8254,1.75,0.13279259075421945,False
+SHP-0194,2024-03-21,March,Q1,SUP-004,Fischer Industries,Berlin,Germany,Berlin,Germany,Rail,PKP Cargo,564,10.47,638,Raw Materials,376.09,0.022,129.91,203.6207,2.9,0.1971120593739103,False
+SHP-0271,2024-03-21,March,Q1,SUP-004,Fischer Industries,Zurich,Switzerland,Berlin,Germany,Road,DB Schenker,442,11.31,1460,Raw Materials,586.89,0.062,309.94,212.2877,1.89,0.1977140827419972,False
+SHP-0353,2024-03-22,March,Q1,SUP-025,Peters Logistics,Warsaw,Poland,Vienna,Austria,Air,UPS Air,4147,12.49,938,Components,39131.82,0.602,31181.21,33242.2281,1.25,-0.03995946074237411,True
+SHP-0471,2024-03-22,March,Q1,SUP-022,Mayer Industries,Vienna,Austria,Prague,Czech Republic,Road,DPD,600,15.91,300,Components,1162.56,0.062,591.85,1972.8333,1.96,0.18763646896505937,False
+SHP-0906,2024-03-23,March,Q1,SUP-024,Werner Components,Budapest,Hungary,Prague,Czech Republic,Road,Rhenus Logistics,2580,16.82,293,Components,5961.92,0.062,2690.53,9182.6962,2.22,0.13935555394212717,False
+SHP-0527,2024-03-23,March,Q1,SUP-002,Schmidt Logistics,Cologne,Germany,London,UK,Road,DHL Freight,1231,16.97,787,Electronics,2694.32,0.062,1295.18,1645.7179,2.08,0.204968367324453,False
+SHP-0886,2024-03-24,March,Q1,SUP-009,Hartmann Packaging,Brussels,Belgium,London,UK,Sea,MSC,2376,10.3,1975,Finished Goods,773.06,0.008,195.78,99.1291,3.95,0.20745624977903004,False
+SHP-0746,2024-03-24,March,Q1,SUP-023,Herrmann Supplies,Lyon,France,Stockholm,Sweden,Road,Hellmann,917,4.04,1492,Finished Goods,438.92,0.062,229.69,153.9477,1.91,0.20543913982374418,False
+SHP-0057,2024-03-26,March,Q1,SUP-023,Herrmann Supplies,Brussels,Belgium,Copenhagen,Denmark,Road,DHL Freight,917,15.34,687,Finished Goods,1517.74,0.062,872.14,1269.4905,1.74,0.2090733430648859,False
+SHP-0261,2024-03-27,March,Q1,SUP-009,Hartmann Packaging,Amsterdam,Netherlands,Brussels,Belgium,Road,DPD,2452,19.63,283,Finished Goods,5105.71,0.062,2984.23,10544.9823,1.71,0.12075642153735927,False
+SHP-0758,2024-03-27,March,Q1,SUP-005,Koch Supplies,Vienna,Austria,London,UK,Sea,Hapag-Lloyd,3899,1.94,660,Electronics,241.44,0.008,60.51,91.6818,3.99,0.13802995838556187,False
+SHP-0665,2024-03-27,March,Q1,SUP-028,Kramer Packaging,Vienna,Austria,Cologne,Germany,Road,Hellmann,1574,0.98,915,Finished Goods,193.86,0.062,95.64,104.5246,2.03,0.1876216517087962,False
+SHP-0691,2024-03-27,March,Q1,SUP-015,Krause Supplies,Prague,Czech Republic,Munich,Germany,Sea,CMA CGM,6469,1.72,232,Packaging,309.78,0.008,89.01,383.6638,3.48,0.07295088987879761,False
+SHP-0850,2024-03-28,March,Q1,SUP-014,Zimmermann GmbH,Vienna,Austria,Stockholm,Sweden,Rail,DB Cargo,1210,4.82,422,Components,371.27,0.022,128.31,304.0521,2.89,0.21200007673990895,False
+SHP-0522,2024-03-28,March,Q1,SUP-018,Walter Logistics,Stockholm,Sweden,Berlin,Germany,Air,DHL Express,3347,22.85,382,Packaging,72079.99,0.602,46040.33,120524.4241,1.57,-0.12759102000487776,True
+SHP-0891,2024-03-28,March,Q1,SUP-009,Hartmann Packaging,Cologne,Germany,Prague,Czech Republic,Road,Hellmann,1868,8.29,1438,Finished Goods,2028.92,0.062,960.11,667.6704,2.11,0.2156149134287232,False
+SHP-0129,2024-03-28,March,Q1,SUP-004,Fischer Industries,Stockholm,Sweden,Berlin,Germany,Road,Rhenus Logistics,2436,20.13,230,Electronics,6625.43,0.062,3040.27,13218.5652,2.18,0.10651869402013842,False
+SHP-0502,2024-03-28,March,Q1,SUP-019,Schulz Components,Milan,Italy,Berlin,Germany,Road,Rhenus Logistics,1293,1.97,158,Electronics,316.48,0.062,157.93,999.557,2.0,0.18624672356812716,False
+SHP-0132,2024-03-29,March,Q1,SUP-004,Fischer Industries,Berlin,Germany,Munich,Germany,Road,Rhenus Logistics,147,15.26,1061,Finished Goods,291.22,0.062,139.08,131.0839,2.09,0.1626687566833524,False
+SHP-0281,2024-03-29,March,Q1,SUP-014,Zimmermann GmbH,Bucharest,Romania,Brussels,Belgium,Sea,CMA CGM,7143,19.19,78,Packaging,4220.0,0.008,1096.59,14058.8462,3.85,-0.010693864572388412,True
+SHP-0073,2024-03-29,March,Q1,SUP-009,Hartmann Packaging,Frankfurt,Germany,Stuttgart,Germany,Road,Rhenus Logistics,216,14.02,1266,Raw Materials,358.0,0.062,187.76,148.3096,1.91,0.17616966402587458,False
+SHP-0078,2024-03-30,March,Q1,SUP-001,Müller GmbH,Brussels,Belgium,Vienna,Austria,Road,Rhenus Logistics,2395,12.03,1248,Components,3127.05,0.062,1786.33,1431.3542,1.75,0.2008270156442009,False
+SHP-0127,2024-03-30,March,Q1,SUP-001,Müller GmbH,Lyon,France,Stockholm,Sweden,Rail,PKP Cargo,1342,3.67,1701,Electronics,379.24,0.022,108.35,63.6978,3.5,0.20853548263179922,False
+SHP-0042,2024-03-30,March,Q1,SUP-014,Zimmermann GmbH,Stockholm,Sweden,Zurich,Switzerland,Air,FedEx,1994,15.58,672,Packaging,29050.3,0.602,18702.05,27830.4315,1.55,0.0117650224948872,False
+SHP-0309,2024-03-31,March,Q1,SUP-019,Schulz Components,Stockholm,Sweden,Paris,France,Road,Hellmann,1806,6.3,1921,Electronics,1446.28,0.062,705.42,367.215,2.05,0.21964277337548876,False
+SHP-0312,2024-03-31,March,Q1,SUP-026,Lange Materials,Berlin,Germany,Paris,France,Air,DHL Express,4572,23.01,352,Electronics,77605.92,0.602,63331.44,179918.8636,1.23,-0.1824859081894411,True
+SHP-0792,2024-03-31,March,Q1,SUP-008,Schroeder Materials,Warsaw,Poland,Hamburg,Germany,Road,DHL Freight,736,21.15,826,Raw Materials,1967.41,0.062,965.12,1168.4262,2.04,0.1912880428475625,False
+SHP-0838,2024-03-31,March,Q1,SUP-006,Bauer Electronics,Prague,Czech Republic,Hamburg,Germany,Road,DB Schenker,1571,15.34,1351,Raw Materials,2847.02,0.062,1494.15,1105.9585,1.91,0.2129784297597952,False
+SHP-0580,2024-04-01,April,Q2,SUP-002,Schmidt Logistics,Brussels,Belgium,Warsaw,Poland,Road,DB Schenker,2645,11.29,854,Components,3261.66,0.062,1851.45,2167.9742,1.76,0.17985033912240556,False
+SHP-0817,2024-04-01,April,Q2,SUP-020,Maier Electronics,Warsaw,Poland,London,UK,Road,Hellmann,2151,22.55,425,Electronics,6538.0,0.062,3007.31,7076.0235,2.17,0.1442398538792381,False
+SHP-0520,2024-04-01,April,Q2,SUP-014,Zimmermann GmbH,Budapest,Hungary,Amsterdam,Netherlands,Road,DB Schenker,1321,11.62,713,Electronics,1615.54,0.062,951.7,1334.7826,1.7,0.2121289401636552,False
+SHP-0797,2024-04-01,April,Q2,SUP-012,Wolf Industries,Lyon,France,Brussels,Belgium,Rail,CD Cargo,1941,8.38,1063,Raw Materials,1132.89,0.022,357.84,336.6322,3.17,0.2241954977170661,False
+SHP-0449,2024-04-02,April,Q2,SUP-012,Wolf Industries,Stockholm,Sweden,Munich,Germany,Rail,Rail Cargo Austria,1420,14.5,1696,Finished Goods,1536.78,0.022,452.98,267.0873,3.39,0.22339173028574538,False
+SHP-0703,2024-04-02,April,Q2,SUP-012,Wolf Industries,Frankfurt,Germany,Hamburg,Germany,Road,Hellmann,639,20.96,1408,Packaging,1637.71,0.062,830.39,589.7656,1.97,0.19439771061576794,False
+SHP-0914,2024-04-03,April,Q2,SUP-008,Schroeder Materials,Budapest,Hungary,Prague,Czech Republic,Road,Rhenus Logistics,633,1.5,634,Raw Materials,107.84,0.062,58.87,92.8549,1.83,0.17908328351312608,False
+SHP-0054,2024-04-03,April,Q2,SUP-021,Huber GmbH,Copenhagen,Denmark,Stuttgart,Germany,Rail,CD Cargo,1885,1.73,741,Raw Materials,225.17,0.022,71.74,96.8151,3.14,0.19766616041752905,False
+SHP-0836,2024-04-03,April,Q2,SUP-020,Maier Electronics,Stockholm,Sweden,Brussels,Belgium,Road,DHL Freight,387,11.34,444,Packaging,525.31,0.062,272.09,612.8153,1.93,0.19360117673558247,False
+SHP-0063,2024-04-03,April,Q2,SUP-001,Müller GmbH,Lyon,France,Warsaw,Poland,Road,Hellmann,1963,12.44,1852,Raw Materials,2790.01,0.062,1514.02,817.5054,1.84,0.21613970744085076,False
+SHP-0647,2024-04-04,April,Q2,SUP-030,Wagner GmbH,Prague,Czech Republic,Vienna,Austria,Road,DPD,477,16.93,1978,Finished Goods,1069.62,0.062,500.69,253.1294,2.14,0.20076490726758472,False
+SHP-0624,2024-04-04,April,Q2,SUP-005,Koch Supplies,Zurich,Switzerland,Munich,Germany,Road,DPD,560,5.53,352,Components,424.91,0.062,192.0,545.4545,2.21,0.19895838180632308,False
+SHP-0067,2024-04-04,April,Q2,SUP-004,Fischer Industries,Barcelona,Spain,Copenhagen,Denmark,Sea,CMA CGM,7526,5.19,1606,Electronics,1250.75,0.008,312.48,194.5704,4.0,0.06563970780501938,False
+SHP-0255,2024-04-05,April,Q2,SUP-019,Schulz Components,Cologne,Germany,Copenhagen,Denmark,Rail,CD Cargo,1197,9.46,1816,Finished Goods,736.14,0.022,249.12,137.1806,2.95,0.21437922801899134,False
+SHP-0098,2024-04-07,April,Q2,SUP-026,Lange Materials,Bucharest,Romania,Hamburg,Germany,Sea,MSC,7412,15.71,1444,Electronics,3773.58,0.008,931.54,645.1108,4.05,0.05646073462727508,False
+SHP-0842,2024-04-07,April,Q2,SUP-023,Herrmann Supplies,Lyon,France,Hamburg,Germany,Road,Rhenus Logistics,2563,0.6,878,Components,177.57,0.062,95.34,108.5877,1.86,0.15566981966340554,False
+SHP-0794,2024-04-07,April,Q2,SUP-004,Fischer Industries,Berlin,Germany,Prague,Czech Republic,Road,DB Schenker,2025,5.2,929,Electronics,1194.59,0.062,652.86,702.7557,1.83,0.21634256487580905,False
+SHP-0477,2024-04-07,April,Q2,SUP-010,Richter Logistics,Barcelona,Spain,Stockholm,Sweden,Rail,Rail Cargo Austria,1760,14.38,1826,Electronics,1754.82,0.022,556.79,304.9233,3.15,0.22243522925188824,False
+SHP-0919,2024-04-08,April,Q2,SUP-024,Werner Components,Berlin,Germany,Berlin,Germany,Road,Hellmann,364,10.75,1782,Raw Materials,506.09,0.062,242.61,136.1448,2.09,0.19170898938754827,False
+SHP-0198,2024-04-08,April,Q2,SUP-028,Kramer Packaging,Milan,Italy,Amsterdam,Netherlands,Road,DB Schenker,1636,20.32,576,Electronics,3940.05,0.062,2061.1,3578.2986,1.91,0.18622491295120386,False
+SHP-0534,2024-04-09,April,Q2,SUP-024,Werner Components,Hamburg,Germany,Warsaw,Poland,Road,DHL Freight,1935,8.6,1021,Packaging,1984.4,0.062,1031.74,1010.5191,1.92,0.21474266215945592,False
+SHP-0957,2024-04-09,April,Q2,SUP-012,Wolf Industries,Vienna,Austria,London,UK,Rail,DB Cargo,2090,8.2,1489,Raw Materials,1370.2,0.022,377.04,253.2169,3.63,0.2245598325339362,False
+SHP-0131,2024-04-09,April,Q2,SUP-017,König Materials,Cologne,Germany,Brussels,Belgium,Rail,Rail Cargo Austria,1776,22.7,1371,Packaging,3210.0,0.022,886.93,646.922,3.62,0.1911726880341672,False
+SHP-0872,2024-04-09,April,Q2,SUP-024,Werner Components,Vienna,Austria,Munich,Germany,Sea,Maersk,5862,17.68,1590,Raw Materials,2764.92,0.008,829.12,521.4591,3.33,0.1112031379622686,False
+SHP-0954,2024-04-09,April,Q2,SUP-026,Lange Materials,Bucharest,Romania,Zurich,Switzerland,Road,DPD,757,7.11,1783,Electronics,665.87,0.062,333.7,187.1565,2.0,0.21067371151625475,False
+SHP-0223,2024-04-10,April,Q2,SUP-024,Werner Components,Copenhagen,Denmark,Munich,Germany,Road,DPD,1982,8.58,1177,Raw Materials,1885.0,0.062,1054.34,895.7859,1.79,0.21326194907471013,False
+SHP-0777,2024-04-10,April,Q2,SUP-023,Herrmann Supplies,Copenhagen,Denmark,Cologne,Germany,Road,Rhenus Logistics,1527,4.53,107,Components,861.28,0.062,428.87,4008.1308,2.01,0.16527680027981495,False
+SHP-0903,2024-04-11,April,Q2,SUP-001,Müller GmbH,Cologne,Germany,London,UK,Rail,Rail Cargo Austria,1011,2.58,64,Raw Materials,205.22,0.022,57.38,896.5625,3.58,0.17995327745375594,False
+SHP-0791,2024-04-11,April,Q2,SUP-021,Huber GmbH,Bucharest,Romania,Berlin,Germany,Road,DPD,1050,5.35,406,Finished Goods,625.97,0.062,348.29,857.8571,1.8,0.21295380428917965,False
+SHP-0254,2024-04-11,April,Q2,SUP-013,Braun Electronics,Hamburg,Germany,Stockholm,Sweden,Sea,CMA CGM,4906,11.51,471,Electronics,1798.09,0.008,451.74,959.1083,3.98,0.14755274601592322,False
+SHP-0787,2024-04-13,April,Q2,SUP-012,Wolf Industries,Prague,Czech Republic,Hamburg,Germany,Sea,Hapag-Lloyd,4030,19.74,1466,Finished Goods,2369.19,0.008,636.42,434.1201,3.72,0.1594951032200297,False
+SHP-0481,2024-04-13,April,Q2,SUP-027,Fuchs Electronics,Berlin,Germany,Stuttgart,Germany,Road,Rhenus Logistics,254,3.12,1762,Components,97.12,0.062,49.13,27.8831,1.98,0.1692416243969545,False
+SHP-0659,2024-04-13,April,Q2,SUP-025,Peters Logistics,Lyon,France,Copenhagen,Denmark,Rail,DB Cargo,2434,7.69,753,Electronics,1216.54,0.022,411.78,546.8526,2.95,0.21640543532934137,False
+SHP-0031,2024-04-14,April,Q2,SUP-010,Richter Logistics,Prague,Czech Republic,Stockholm,Sweden,Road,DHL Freight,1483,17.34,1909,Electronics,2855.43,0.062,1594.34,835.1702,1.79,0.209761253408636,False
+SHP-0027,2024-04-14,April,Q2,SUP-019,Schulz Components,Milan,Italy,Paris,France,Road,DPD,1598,16.91,1425,Components,3141.28,0.062,1675.38,1175.7053,1.87,0.2106622654080721,False
+SHP-0386,2024-04-14,April,Q2,SUP-027,Fuchs Electronics,Munich,Germany,Stockholm,Sweden,Road,Hellmann,517,18.96,1311,Packaging,1159.55,0.062,607.74,463.5698,1.91,0.1955334931070285,False
+SHP-0544,2024-04-15,April,Q2,SUP-001,Müller GmbH,Barcelona,Spain,Brussels,Belgium,Road,DPD,1626,13.79,1696,Finished Goods,3048.52,0.062,1390.2,819.6934,2.19,0.21736414685436395,False
+SHP-0362,2024-04-16,April,Q2,SUP-006,Bauer Electronics,Munich,Germany,Brussels,Belgium,Rail,DB Cargo,2288,17.36,1425,Electronics,2365.6,0.022,873.83,613.214,2.71,0.21243819574365175,False
+SHP-0670,2024-04-17,April,Q2,SUP-003,Weber Components,Milan,Italy,Amsterdam,Netherlands,Road,DPD,736,9.01,1696,Components,748.46,0.062,411.14,242.4175,1.82,0.20998165781421818,False
+SHP-0719,2024-04-17,April,Q2,SUP-023,Herrmann Supplies,Prague,Czech Republic,Warsaw,Poland,Road,Hellmann,1024,12.29,1332,Packaging,1481.1,0.062,780.27,585.7883,1.9,0.21719922152214816,False
+SHP-0397,2024-04-17,April,Q2,SUP-018,Walter Logistics,Hamburg,Germany,Zurich,Switzerland,Road,DB Schenker,1366,16.92,262,Finished Goods,2710.46,0.062,1432.99,5469.4275,1.89,0.181090223113045,False
+SHP-0411,2024-04-18,April,Q2,SUP-019,Schulz Components,Stockholm,Sweden,Copenhagen,Denmark,Sea,Hapag-Lloyd,5730,22.7,1155,Packaging,4363.35,0.008,1040.57,900.9264,4.19,0.08429769144652521,False
+SHP-0716,2024-04-18,April,Q2,SUP-026,Lange Materials,Brussels,Belgium,Paris,France,Road,DHL Freight,1571,5.03,1144,Electronics,836.27,0.062,489.93,428.2605,1.71,0.22070783874989125,False
+SHP-0680,2024-04-19,April,Q2,SUP-007,Hoffmann Parts,Berlin,Germany,Cologne,Germany,Road,Rhenus Logistics,520,24.26,164,Finished Goods,1678.63,0.062,782.14,4769.1463,2.15,0.10791687199871436,False
+SHP-0828,2024-04-19,April,Q2,SUP-013,Braun Electronics,Copenhagen,Denmark,Cologne,Germany,Road,DHL Freight,1611,3.09,697,Components,579.82,0.062,308.64,442.8121,1.88,0.21376414639375374,False
+SHP-0672,2024-04-19,April,Q2,SUP-028,Kramer Packaging,Warsaw,Poland,Vienna,Austria,Rail,CD Cargo,2207,16.69,1706,Finished Goods,2685.13,0.022,810.37,475.0117,3.31,0.21705693281192384,False
+SHP-0977,2024-04-20,April,Q2,SUP-025,Peters Logistics,Warsaw,Poland,Vienna,Austria,Road,DPD,1294,9.03,79,Raw Materials,1434.5,0.062,724.46,9170.3797,1.98,0.1421159028152899,False
+SHP-0109,2024-04-20,April,Q2,SUP-027,Fuchs Electronics,Barcelona,Spain,Hamburg,Germany,Sea,Maersk,3291,20.42,1894,Raw Materials,1802.9,0.008,537.62,283.8543,3.35,0.17191831230933574,False
+SHP-0577,2024-04-21,April,Q2,SUP-003,Weber Components,Munich,Germany,Vienna,Austria,Sea,MSC,6218,23.79,226,Components,5047.27,0.008,1183.41,5236.3274,4.27,0.02776590302014592,False
+SHP-0002,2024-04-21,April,Q2,SUP-014,Zimmermann GmbH,Munich,Germany,Berlin,Germany,Road,Hellmann,108,6.2,1486,Components,85.56,0.062,41.52,27.9408,2.06,0.1529794652614324,False
+SHP-0923,2024-04-21,April,Q2,SUP-006,Bauer Electronics,Hamburg,Germany,Stuttgart,Germany,Rail,PKP Cargo,96,15.01,982,Raw Materials,109.66,0.022,31.7,32.2811,3.46,0.14404032040457254,False
+SHP-0414,2024-04-22,April,Q2,SUP-024,Werner Components,Lyon,France,Paris,France,Road,DB Schenker,289,19.16,137,Finished Goods,638.44,0.062,343.31,2505.9124,1.86,0.15089768783937024,False
+SHP-0929,2024-04-22,April,Q2,SUP-018,Walter Logistics,Prague,Czech Republic,Warsaw,Poland,Rail,CD Cargo,1255,8.44,1591,Packaging,809.9,0.022,233.03,146.4676,3.48,0.21843197838281725,False
+SHP-0482,2024-04-23,April,Q2,SUP-017,König Materials,Brussels,Belgium,Berlin,Germany,Road,Rhenus Logistics,623,15.35,1392,Electronics,1292.52,0.062,592.91,425.9411,2.18,0.20755221938326074,False
+SHP-0065,2024-04-23,April,Q2,SUP-015,Krause Supplies,Hamburg,Germany,Cologne,Germany,Road,Hellmann,316,10.41,1019,Finished Goods,404.41,0.062,203.95,200.1472,1.98,0.18760922733099056,False
+SHP-0408,2024-04-23,April,Q2,SUP-006,Bauer Electronics,Hamburg,Germany,Paris,France,Road,DPD,2088,17.95,1441,Components,4307.96,0.062,2323.74,1612.5885,1.85,0.19621687328794357,False
+SHP-0771,2024-04-23,April,Q2,SUP-003,Weber Components,Vienna,Austria,Copenhagen,Denmark,Air,DHL Express,3086,6.24,1059,Electronics,14093.61,0.602,11592.5,10946.6478,1.22,0.04971111639338899,False
+SHP-0347,2024-04-23,April,Q2,SUP-023,Herrmann Supplies,Prague,Czech Republic,Paris,France,Air,FedEx,3609,17.31,1425,Finished Goods,59577.11,0.602,37608.02,26391.593,1.58,-0.028050951084377718,True
+SHP-0112,2024-04-23,April,Q2,SUP-017,König Materials,Cologne,Germany,Amsterdam,Netherlands,Rail,PKP Cargo,603,23.66,1399,Components,1121.15,0.022,313.87,224.3531,3.57,0.1675500996237217,False
+SHP-0690,2024-04-24,April,Q2,SUP-013,Braun Electronics,Stockholm,Sweden,Warsaw,Poland,Rail,Rail Cargo Austria,536,1.01,1333,Electronics,39.57,0.022,11.91,8.9347,3.32,0.1528382837750818,False
+SHP-0349,2024-04-24,April,Q2,SUP-021,Huber GmbH,Frankfurt,Germany,Hamburg,Germany,Road,DPD,388,18.73,811,Finished Goods,973.28,0.062,450.57,555.5734,2.16,0.18764329730663637,False
+SHP-0870,2024-04-25,April,Q2,SUP-005,Koch Supplies,Prague,Czech Republic,Warsaw,Poland,Air,UPS Air,1101,17.66,1804,Components,17895.75,0.602,11705.08,6488.4035,1.53,0.05336319674444456,False
+SHP-0493,2024-04-26,April,Q2,SUP-029,Schneider Parts,Copenhagen,Denmark,London,UK,Road,DPD,458,18.82,160,Finished Goods,1075.37,0.062,534.41,3340.0625,2.01,0.1552864043134079,False
+SHP-0944,2024-04-27,April,Q2,SUP-018,Walter Logistics,Lyon,France,Brussels,Belgium,Rail,Rail Cargo Austria,2138,9.92,1711,Electronics,1607.82,0.022,466.6,272.706,3.45,0.22435446783076818,False
+SHP-0418,2024-04-27,April,Q2,SUP-029,Schneider Parts,Berlin,Germany,Amsterdam,Netherlands,Road,Hellmann,1461,2.39,791,Electronics,379.66,0.062,216.49,273.6915,1.75,0.2093305695046459,False
+SHP-0311,2024-04-29,April,Q2,SUP-016,Lehmann Parts,Munich,Germany,Cologne,Germany,Road,Hellmann,101,15.24,1929,Packaging,157.04,0.062,95.43,49.4712,1.65,0.14859726603990453,False
+SHP-0213,2024-04-29,April,Q2,SUP-024,Werner Components,Munich,Germany,London,UK,Rail,PKP Cargo,586,13.72,529,Finished Goods,646.11,0.022,176.88,334.3667,3.65,0.20042600807084732,False
+SHP-0308,2024-04-29,April,Q2,SUP-017,König Materials,Bucharest,Romania,Copenhagen,Denmark,Rail,DB Cargo,769,24.36,1142,Packaging,1209.47,0.022,412.12,360.8757,2.93,0.1653914507502846,False
+SHP-0103,2024-04-29,April,Q2,SUP-013,Braun Electronics,Bucharest,Romania,Cologne,Germany,Sea,MSC,7080,12.05,1924,Electronics,2606.57,0.008,682.51,354.7349,3.82,0.09189800915210322,False
+SHP-0427,2024-04-29,April,Q2,SUP-005,Koch Supplies,Brussels,Belgium,Amsterdam,Netherlands,Air,FedEx,1093,22.8,886,Packaging,23576.58,0.602,15002.08,16932.3702,1.57,0.0048987456490025005,False
+SHP-0569,2024-04-30,April,Q2,SUP-026,Lange Materials,Warsaw,Poland,Munich,Germany,Sea,MSC,6241,12.38,222,Finished Goods,2208.63,0.008,618.11,2784.2793,3.57,0.08730328437720969,False
+SHP-0742,2024-04-30,April,Q2,SUP-010,Richter Logistics,Hamburg,Germany,Amsterdam,Netherlands,Road,Hellmann,1316,20.23,1657,Packaging,2988.22,0.062,1650.61,996.1436,1.81,0.19512042167184424,False
+SHP-0793,2024-05-02,May,Q2,SUP-030,Wagner GmbH,Prague,Czech Republic,Munich,Germany,Rail,CD Cargo,1987,9.56,1686,Electronics,1505.68,0.022,417.91,247.8707,3.6,0.22530053250515458,False
+SHP-0610,2024-05-02,May,Q2,SUP-007,Hoffmann Parts,Berlin,Germany,Paris,France,Road,Rhenus Logistics,696,16.37,381,Finished Goods,1436.56,0.062,706.4,1854.0682,2.03,0.19624214265976603,False
+SHP-0479,2024-05-02,May,Q2,SUP-020,Maier Electronics,Bucharest,Romania,Copenhagen,Denmark,Sea,MSC,2082,8.36,843,Finished Goods,528.27,0.008,139.24,165.172,3.79,0.21581413345613976,False
+SHP-0228,2024-05-03,May,Q2,SUP-004,Fischer Industries,Cologne,Germany,Brussels,Belgium,Road,DHL Freight,1523,5.2,862,Raw Materials,884.01,0.062,491.02,569.6288,1.8,0.2204286635697421,False
+SHP-0443,2024-05-03,May,Q2,SUP-024,Werner Components,Prague,Czech Republic,Hamburg,Germany,Air,FedEx,1557,21.88,1762,Packaging,31866.76,0.602,20508.43,11639.2906,1.55,0.0062835707080473036,False
+SHP-0898,2024-05-05,May,Q2,SUP-023,Herrmann Supplies,Barcelona,Spain,Stockholm,Sweden,Road,Hellmann,585,24.86,1431,Packaging,1988.44,0.062,901.67,630.0978,2.21,0.15301233785978852,False
+SHP-0007,2024-05-05,May,Q2,SUP-020,Maier Electronics,Warsaw,Poland,Brussels,Belgium,Air,DHL Express,2246,4.5,1459,Raw Materials,9687.3,0.602,6084.41,4170.2605,1.59,0.10038111321783422,False
+SHP-0932,2024-05-05,May,Q2,SUP-003,Weber Components,Berlin,Germany,Cologne,Germany,Road,DHL Freight,453,11.65,1538,Finished Goods,638.38,0.062,327.2,212.7438,1.95,0.20200095624913988,False
+SHP-0743,2024-05-06,May,Q2,SUP-023,Herrmann Supplies,Stockholm,Sweden,Brussels,Belgium,Air,UPS Air,2963,3.08,789,Electronics,8508.43,0.602,5493.88,6963.0925,1.55,0.06422031319980093,False
+SHP-0515,2024-05-06,May,Q2,SUP-016,Lehmann Parts,Budapest,Hungary,Warsaw,Poland,Rail,PKP Cargo,583,10.98,1524,Components,491.69,0.022,140.83,92.4081,3.49,0.19605162404366866,False
+SHP-0474,2024-05-07,May,Q2,SUP-005,Koch Supplies,Bucharest,Romania,Copenhagen,Denmark,Road,DHL Freight,803,4.36,1605,Electronics,399.76,0.062,217.07,135.2461,1.84,0.20362571024441944,False
+SHP-0021,2024-05-07,May,Q2,SUP-024,Werner Components,Budapest,Hungary,Copenhagen,Denmark,Road,DB Schenker,2076,5.19,997,Electronics,1170.16,0.062,668.02,670.0301,1.75,0.21776480937296372,False
+SHP-0338,2024-05-07,May,Q2,SUP-007,Hoffmann Parts,Prague,Czech Republic,Warsaw,Poland,Road,DPD,658,1.31,611,Components,109.79,0.062,53.44,87.4632,2.05,0.17866549556354244,False
+SHP-0857,2024-05-07,May,Q2,SUP-004,Fischer Industries,Milan,Italy,Munich,Germany,Sea,Hapag-Lloyd,6809,9.53,1104,Packaging,2162.69,0.008,519.12,470.2174,4.17,0.11242989247224006,False
+SHP-0688,2024-05-07,May,Q2,SUP-011,Klein Components,Frankfurt,Germany,Cologne,Germany,Road,DPD,228,13.15,1673,Components,379.83,0.062,185.89,111.1118,2.04,0.1737945376880527,False
+SHP-0355,2024-05-07,May,Q2,SUP-001,Müller GmbH,Hamburg,Germany,Zurich,Switzerland,Air,FedEx,4255,6.04,835,Packaging,19413.35,0.602,15471.52,18528.7665,1.25,-0.006061562447885471,True
+SHP-0439,2024-05-08,May,Q2,SUP-029,Schneider Parts,Barcelona,Spain,Warsaw,Poland,Rail,PKP Cargo,1969,17.51,1601,Components,2608.87,0.022,758.5,473.7664,3.44,0.21877997904733554,False
+SHP-0582,2024-05-08,May,Q2,SUP-003,Weber Components,Frankfurt,Germany,Vienna,Austria,Air,Lufthansa Cargo,945,19.54,1361,Electronics,14042.08,0.602,11116.11,8167.6047,1.26,0.044681782570569095,False
+SHP-0657,2024-05-08,May,Q2,SUP-025,Peters Logistics,Zurich,Switzerland,Cologne,Germany,Road,DHL Freight,1380,12.49,253,Electronics,1841.62,0.062,1068.64,4223.8735,1.72,0.19206412107350107,False
+SHP-0171,2024-05-08,May,Q2,SUP-017,König Materials,Vienna,Austria,Warsaw,Poland,Road,DHL Freight,1410,5.31,1142,Finished Goods,845.31,0.062,464.2,406.4799,1.82,0.2222845231481504,False
+SHP-0110,2024-05-08,May,Q2,SUP-028,Kramer Packaging,Berlin,Germany,Stuttgart,Germany,Rail,PKP Cargo,198,20.06,80,Packaging,238.48,0.022,87.38,1092.25,2.73,0.13627066360397383,False
+SHP-0915,2024-05-09,May,Q2,SUP-030,Wagner GmbH,Cologne,Germany,London,UK,Road,DHL Freight,1826,23.73,1420,Finished Goods,4593.74,0.062,2686.52,1891.9155,1.71,0.1686723916636949,False
+SHP-0488,2024-05-10,May,Q2,SUP-007,Hoffmann Parts,Stockholm,Sweden,Copenhagen,Denmark,Rail,DB Cargo,2229,9.32,1537,Raw Materials,1409.3,0.022,457.03,297.352,3.08,0.22355202105360844,False
+SHP-0684,2024-05-10,May,Q2,SUP-013,Braun Electronics,Hamburg,Germany,Prague,Czech Republic,Road,Rhenus Logistics,1309,7.87,378,Raw Materials,1369.52,0.062,638.71,1689.709,2.14,0.2104879226323782,False
+SHP-0846,2024-05-10,May,Q2,SUP-009,Hartmann Packaging,Zurich,Switzerland,Zurich,Switzerland,Road,Rhenus Logistics,221,6.56,1369,Components,188.11,0.062,89.89,65.6611,2.09,0.1716038019544427,False
+SHP-0358,2024-05-10,May,Q2,SUP-012,Wolf Industries,Munich,Germany,London,UK,Sea,Maersk,6008,19.4,1405,Electronics,4015.57,0.008,932.44,663.6584,4.31,0.10066674862629338,False
+SHP-0757,2024-05-11,May,Q2,SUP-001,Müller GmbH,Milan,Italy,Paris,France,Road,DPD,813,2.73,424,Electronics,249.19,0.062,137.61,324.5519,1.81,0.1999485044361723,False
+SHP-0286,2024-05-12,May,Q2,SUP-012,Wolf Industries,Milan,Italy,Brussels,Belgium,Air,Lufthansa Cargo,1385,4.59,1551,Electronics,6008.98,0.602,3827.0,2467.4404,1.57,0.12467486116915005,False
+SHP-0302,2024-05-12,May,Q2,SUP-012,Wolf Industries,Frankfurt,Germany,Vienna,Austria,Sea,Hapag-Lloyd,1912,22.98,1898,Packaging,1145.91,0.008,351.5,185.1949,3.26,0.1758842411204738,False
+SHP-0759,2024-05-12,May,Q2,SUP-011,Klein Components,Berlin,Germany,London,UK,Road,Hellmann,815,9.7,1272,Packaging,874.56,0.062,490.14,385.3302,1.78,0.2132125693700852,False
+SHP-0340,2024-05-12,May,Q2,SUP-018,Walter Logistics,Bucharest,Romania,Paris,France,Road,Hellmann,737,18.85,383,Packaging,1610.36,0.062,861.33,2248.9034,1.87,0.18478791420420426,False
+SHP-0548,2024-05-12,May,Q2,SUP-008,Schroeder Materials,Amsterdam,Netherlands,Stuttgart,Germany,Sea,CMA CGM,4413,22.87,726,Components,3406.77,0.008,807.4,1112.1212,4.22,0.12461621065222767,False
+SHP-0478,2024-05-14,May,Q2,SUP-017,König Materials,Berlin,Germany,Amsterdam,Netherlands,Road,DB Schenker,2033,13.77,826,Electronics,3498.43,0.062,1735.65,2101.2712,2.02,0.21030630251424653,False
+SHP-0016,2024-05-15,May,Q2,SUP-022,Mayer Industries,Lyon,France,Brussels,Belgium,Road,DB Schenker,2331,13.43,1596,Raw Materials,4240.02,0.062,1940.93,1216.1216,2.18,0.20198828167024263,False
+SHP-0700,2024-05-15,May,Q2,SUP-010,Richter Logistics,Brussels,Belgium,Vienna,Austria,Air,DHL Express,2787,13.17,1056,Finished Goods,29472.6,0.602,22096.28,20924.5076,1.33,0.014188436995377529,False
+SHP-0333,2024-05-15,May,Q2,SUP-029,Schneider Parts,Bucharest,Romania,Prague,Czech Republic,Road,DPD,2422,9.88,402,Components,2848.3,0.062,1483.62,3690.597,1.92,0.18779775174383356,False
+SHP-0039,2024-05-15,May,Q2,SUP-029,Schneider Parts,Brussels,Belgium,Stuttgart,Germany,Rail,DB Cargo,2112,1.44,943,Components,231.18,0.022,66.91,70.9544,3.46,0.18785284788595852,False
+SHP-0325,2024-05-15,May,Q2,SUP-016,Lehmann Parts,Lyon,France,Prague,Czech Republic,Sea,CMA CGM,5823,2.73,831,Packaging,458.45,0.008,127.17,153.0325,3.61,0.10578642848850989,False
+SHP-0111,2024-05-15,May,Q2,SUP-019,Schulz Components,Budapest,Hungary,Berlin,Germany,Road,Rhenus Logistics,2135,1.78,1025,Raw Materials,489.65,0.062,235.62,229.8732,2.08,0.19754233491174317,False
+SHP-0571,2024-05-15,May,Q2,SUP-024,Werner Components,Bucharest,Romania,Berlin,Germany,Sea,CMA CGM,2231,19.01,1025,Components,1258.6,0.008,339.29,331.0146,3.71,0.1994031163635766,False
+SHP-0574,2024-05-16,May,Q2,SUP-020,Maier Electronics,Brussels,Belgium,Paris,France,Road,DB Schenker,1490,20.16,1633,Finished Goods,3486.9,0.062,1862.38,1140.4654,1.87,0.19722892480028698,False
+SHP-0853,2024-05-16,May,Q2,SUP-022,Mayer Industries,Cologne,Germany,Berlin,Germany,Road,DHL Freight,90,18.92,135,Packaging,222.06,0.062,105.57,782.0,2.1,0.12801659225448359,False
+SHP-0240,2024-05-17,May,Q2,SUP-006,Bauer Electronics,Berlin,Germany,Munich,Germany,Road,Rhenus Logistics,134,12.58,663,Electronics,188.69,0.062,104.51,157.632,1.81,0.1536971082523652,False
+SHP-0924,2024-05-17,May,Q2,SUP-028,Kramer Packaging,Amsterdam,Netherlands,Munich,Germany,Air,Lufthansa Cargo,1417,14.03,647,Packaging,17068.6,0.602,11968.07,18497.7898,1.43,0.023844659261829992,False
+SHP-0887,2024-05-17,May,Q2,SUP-007,Hoffmann Parts,Frankfurt,Germany,Zurich,Switzerland,Air,DHL Express,3760,24.89,1204,Components,84666.07,0.602,56339.01,46793.1977,1.5,-0.10896269326963792,True
+SHP-0562,2024-05-17,May,Q2,SUP-016,Lehmann Parts,Amsterdam,Netherlands,Stockholm,Sweden,Rail,PKP Cargo,1725,10.57,1039,Electronics,1099.38,0.022,401.13,386.0731,2.74,0.22165533471401705,False
+SHP-0925,2024-05-18,May,Q2,SUP-029,Schneider Parts,Brussels,Belgium,Prague,Czech Republic,Road,DB Schenker,628,21.9,1736,Finished Goods,1526.11,0.062,852.7,491.1866,1.79,0.1831715306677238,False
+SHP-0360,2024-05-18,May,Q2,SUP-014,Zimmermann GmbH,Cologne,Germany,Zurich,Switzerland,Rail,DB Cargo,945,15.76,1097,Raw Materials,1167.2,0.022,327.65,298.6782,3.56,0.21459319774877533,False
+SHP-0940,2024-05-18,May,Q2,SUP-027,Fuchs Electronics,Vienna,Austria,Paris,France,Road,DHL Freight,2076,22.95,1506,Electronics,6250.25,0.062,2953.94,1961.4475,2.12,0.16586641927435664,False
+SHP-0538,2024-05-19,May,Q2,SUP-023,Herrmann Supplies,Budapest,Hungary,Stockholm,Sweden,Road,DPD,2619,10.64,1748,Packaging,3215.11,0.062,1727.7,988.3867,1.86,0.1868949538913106,False
+SHP-0889,2024-05-19,May,Q2,SUP-011,Klein Components,Frankfurt,Germany,Paris,France,Road,Rhenus Logistics,1264,4.09,505,Electronics,545.54,0.062,320.53,634.7129,1.7,0.21453684934602324,False
+SHP-0297,2024-05-19,May,Q2,SUP-023,Herrmann Supplies,Budapest,Hungary,Paris,France,Rail,Rail Cargo Austria,1140,6.22,273,Electronics,536.58,0.022,156.0,571.4286,3.44,0.21506517391734958,False
+SHP-0466,2024-05-19,May,Q2,SUP-021,Huber GmbH,Zurich,Switzerland,Vienna,Austria,Rail,DB Cargo,2264,17.66,151,Packaging,2395.23,0.022,879.61,5825.2318,2.72,0.18013336538921987,False
+SHP-0460,2024-05-19,May,Q2,SUP-028,Kramer Packaging,Lyon,France,Amsterdam,Netherlands,Rail,CD Cargo,1042,13.94,412,Finished Goods,1077.07,0.022,319.56,775.6311,3.37,0.21723609135955807,False
+SHP-0084,2024-05-19,May,Q2,SUP-030,Wagner GmbH,Vienna,Austria,Brussels,Belgium,Air,DHL Express,3043,10.68,1178,Components,25500.57,0.602,19564.54,16608.2683,1.3,0.021611694604890652,False
+SHP-0818,2024-05-20,May,Q2,SUP-013,Braun Electronics,Munich,Germany,Hamburg,Germany,Road,DB Schenker,391,22.12,1537,Components,902.97,0.062,536.23,348.8809,1.68,0.1758482089804646,False
+SHP-0445,2024-05-20,May,Q2,SUP-012,Wolf Industries,Budapest,Hungary,Amsterdam,Netherlands,Rail,Rail Cargo Austria,2383,12.52,1231,Electronics,1914.34,0.022,656.37,533.2006,2.92,0.21784818517372162,False
+SHP-0755,2024-05-20,May,Q2,SUP-022,Mayer Industries,Barcelona,Spain,Stuttgart,Germany,Road,Rhenus Logistics,1497,19.78,1236,Electronics,3914.56,0.062,1835.86,1485.3236,2.13,0.20037898734061366,False
+SHP-0685,2024-05-20,May,Q2,SUP-029,Schneider Parts,Copenhagen,Denmark,Copenhagen,Denmark,Road,DPD,580,21.73,1772,Components,1472.92,0.062,781.41,440.9763,1.88,0.1884696318270293,False
+SHP-0001,2024-05-20,May,Q2,SUP-021,Huber GmbH,Cologne,Germany,Berlin,Germany,Air,Lufthansa Cargo,1436,6.5,1877,Finished Goods,8354.47,0.602,5619.07,2993.6441,1.49,0.11656017786189754,False
+SHP-0114,2024-05-20,May,Q2,SUP-020,Maier Electronics,Berlin,Germany,Cologne,Germany,Road,Rhenus Logistics,402,15.8,653,Finished Goods,784.46,0.062,393.8,603.0628,1.99,0.1951020758917087,False
+SHP-0134,2024-05-20,May,Q2,SUP-016,Lehmann Parts,Zurich,Switzerland,Zurich,Switzerland,Road,DHL Freight,441,14.99,975,Electronics,748.15,0.062,409.86,420.3692,1.83,0.20487289032977268,False
+SHP-0304,2024-05-20,May,Q2,SUP-006,Bauer Electronics,Bucharest,Romania,Hamburg,Germany,Road,DPD,914,7.36,553,Components,836.11,0.062,417.08,754.2134,2.0,0.2104027545863248,False
+SHP-0345,2024-05-21,May,Q2,SUP-011,Klein Components,Brussels,Belgium,Zurich,Switzerland,Road,DHL Freight,1522,6.9,542,Finished Goods,1266.75,0.062,651.11,1201.31,1.95,0.21642433296763103,False
+SHP-0506,2024-05-21,May,Q2,SUP-021,Huber GmbH,Vienna,Austria,Hamburg,Germany,Rail,DB Cargo,1565,20.39,1718,Finished Goods,2495.34,0.022,702.03,408.6321,3.55,0.2107178229371866,False
+SHP-0062,2024-05-22,May,Q2,SUP-028,Kramer Packaging,Amsterdam,Netherlands,Warsaw,Poland,Road,Rhenus Logistics,1468,22.1,1418,Raw Materials,3974.72,0.062,2011.45,1418.512,1.98,0.18564161757389952,False
+SHP-0268,2024-05-22,May,Q2,SUP-003,Weber Components,Frankfurt,Germany,London,UK,Rail,DB Cargo,1894,17.52,1241,Electronics,2314.47,0.022,730.02,588.2514,3.17,0.21880517607252742,False
+SHP-0963,2024-05-23,May,Q2,SUP-006,Bauer Electronics,Vienna,Austria,Stuttgart,Germany,Road,Rhenus Logistics,1695,14.62,1630,Raw Materials,2687.51,0.062,1536.42,942.589,1.75,0.21360917868968055,False
+SHP-0707,2024-05-24,May,Q2,SUP-028,Kramer Packaging,Munich,Germany,Copenhagen,Denmark,Sea,Hapag-Lloyd,2049,8.42,1283,Electronics,524.9,0.008,138.02,107.576,3.8,0.21534697925389873,False
+SHP-0726,2024-05-24,May,Q2,SUP-026,Lange Materials,Warsaw,Poland,Vienna,Austria,Road,DB Schenker,778,17.42,458,Finished Goods,1445.37,0.062,840.27,1834.6507,1.72,0.19682834949550415,False
+SHP-0074,2024-05-24,May,Q2,SUP-002,Schmidt Logistics,Amsterdam,Netherlands,Munich,Germany,Air,DHL Express,2431,17.72,591,Components,33687.46,0.602,25932.55,43879.1032,1.3,-0.01911424608721768,True
+SHP-0145,2024-05-24,May,Q2,SUP-022,Mayer Industries,Zurich,Switzerland,Amsterdam,Netherlands,Air,DHL Express,2875,19.56,1722,Finished Goods,54486.0,0.602,33853.47,19659.3902,1.61,-0.019992514554601937,True
+SHP-0938,2024-05-24,May,Q2,SUP-006,Bauer Electronics,Cologne,Germany,Hamburg,Germany,Road,DHL Freight,389,9.25,1933,Electronics,486.63,0.062,223.09,115.4113,2.18,0.19130629038002211,False
+SHP-0652,2024-05-25,May,Q2,SUP-011,Klein Components,Lyon,France,Cologne,Germany,Road,Hellmann,1740,11.7,512,Components,2692.94,0.062,1262.2,2465.2344,2.13,0.20782274531982747,False
+SHP-0868,2024-05-25,May,Q2,SUP-022,Mayer Industries,Zurich,Switzerland,Stuttgart,Germany,Sea,CMA CGM,7435,4.07,120,Raw Materials,997.07,0.008,242.08,2017.3333,4.12,0.03289884982797964,False
+SHP-0937,2024-05-26,May,Q2,SUP-013,Braun Electronics,Berlin,Germany,Paris,France,Sea,Maersk,6942,6.03,1735,Components,1400.56,0.008,334.88,193.0144,4.18,0.10216557754219291,False
+SHP-0816,2024-05-27,May,Q2,SUP-015,Krause Supplies,Munich,Germany,Stockholm,Sweden,Road,DPD,2199,16.33,1672,Components,4752.11,0.062,2226.4,1331.5789,2.13,0.20202521021074743,False
+SHP-0190,2024-05-27,May,Q2,SUP-010,Richter Logistics,Amsterdam,Netherlands,Munich,Germany,Air,FedEx,3776,17.77,764,Raw Materials,53904.09,0.602,40393.91,52871.6099,1.33,-0.05369813384102484,True
+SHP-0082,2024-05-27,May,Q2,SUP-007,Hoffmann Parts,Brussels,Belgium,Brussels,Belgium,Road,DB Schenker,532,11.23,1296,Packaging,818.69,0.062,370.41,285.8102,2.21,0.19986006928824607,False
+SHP-0634,2024-05-28,May,Q2,SUP-007,Hoffmann Parts,Warsaw,Poland,Warsaw,Poland,Road,DPD,131,14.07,1248,Components,208.04,0.062,114.28,91.5705,1.82,0.15652066189634428,False
+SHP-0586,2024-05-28,May,Q2,SUP-018,Walter Logistics,Budapest,Hungary,Cologne,Germany,Rail,Rail Cargo Austria,1135,16.37,1403,Raw Materials,1483.01,0.022,408.76,291.3471,3.63,0.21654427910392715,False
+SHP-0909,2024-05-28,May,Q2,SUP-020,Maier Electronics,Hamburg,Germany,London,UK,Rail,Rail Cargo Austria,777,7.41,362,Packaging,372.53,0.022,126.67,349.9171,2.94,0.20892925558009934,False
+SHP-0921,2024-05-28,May,Q2,SUP-020,Maier Electronics,Brussels,Belgium,Stockholm,Sweden,Road,Rhenus Logistics,687,1.61,1566,Components,140.45,0.062,68.58,43.7931,2.05,0.1814257297821329,False
+SHP-0166,2024-05-28,May,Q2,SUP-023,Herrmann Supplies,Frankfurt,Germany,Brussels,Belgium,Rail,Rail Cargo Austria,1089,22.34,1356,Raw Materials,1921.3,0.022,535.22,394.705,3.59,0.1905801797415681,False
+SHP-0555,2024-05-29,May,Q2,SUP-022,Mayer Industries,Berlin,Germany,Amsterdam,Netherlands,Rail,PKP Cargo,2095,10.05,698,Finished Goods,1554.09,0.022,463.2,663.6103,3.36,0.22453129237041425,False
+SHP-0463,2024-05-29,May,Q2,SUP-010,Richter Logistics,Hamburg,Germany,Copenhagen,Denmark,Rail,CD Cargo,433,15.13,1856,Components,415.74,0.022,144.13,77.6562,2.88,0.19187417279155383,False
+SHP-0243,2024-05-29,May,Q2,SUP-011,Klein Components,Warsaw,Poland,London,UK,Road,Rhenus Logistics,2637,18.5,717,Raw Materials,6349.36,0.062,3024.64,4218.4658,2.1,0.15404667015012713,False
+SHP-0927,2024-05-30,May,Q2,SUP-024,Werner Components,Berlin,Germany,London,UK,Sea,MSC,2019,8.45,778,Raw Materials,436.64,0.008,136.48,175.4242,3.2,0.21697564677715697,False
+SHP-0320,2024-05-30,May,Q2,SUP-006,Bauer Electronics,Zurich,Switzerland,Cologne,Germany,Road,Rhenus Logistics,1602,0.99,398,Packaging,166.01,0.062,98.33,247.0603,1.69,0.18380509388357902,False
+SHP-0795,2024-05-30,May,Q2,SUP-025,Peters Logistics,Prague,Czech Republic,Warsaw,Poland,Rail,Rail Cargo Austria,1654,19.84,623,Finished Goods,2386.29,0.022,721.94,1158.8122,3.31,0.20812196804978106,False
+SHP-0936,2024-05-31,May,Q2,SUP-001,Müller GmbH,Munich,Germany,Cologne,Germany,Rail,Rail Cargo Austria,469,3.01,99,Components,111.04,0.022,31.06,313.7374,3.58,0.17894141298711908,False
+SHP-0904,2024-06-02,June,Q2,SUP-008,Schroeder Materials,Lyon,France,London,UK,Road,Rhenus Logistics,1154,9.43,948,Packaging,1215.56,0.062,674.7,711.7089,1.8,0.21626288410731426,False
+SHP-0492,2024-06-02,June,Q2,SUP-016,Lehmann Parts,Cologne,Germany,Vienna,Austria,Sea,CMA CGM,6073,1.42,1937,Raw Materials,280.45,0.008,68.99,35.6169,4.07,0.0795712022802364,False
+SHP-0451,2024-06-02,June,Q2,SUP-024,Werner Components,Budapest,Hungary,Copenhagen,Denmark,Rail,Rail Cargo Austria,583,6.65,172,Raw Materials,286.9,0.022,85.29,495.8721,3.36,0.19437801617128247,False
+SHP-0765,2024-06-02,June,Q2,SUP-024,Werner Components,Barcelona,Spain,Vienna,Austria,Road,Rhenus Logistics,963,2.7,622,Packaging,333.08,0.062,161.21,259.1801,2.07,0.2011940854339302,False
+SHP-0489,2024-06-03,June,Q2,SUP-020,Maier Electronics,Hamburg,Germany,Brussels,Belgium,Road,DPD,1233,0.66,1630,Finished Goods,92.23,0.062,50.45,30.9509,1.83,0.1647890817925846,False
+SHP-0876,2024-06-03,June,Q2,SUP-004,Fischer Industries,Amsterdam,Netherlands,London,UK,Rail,DB Cargo,1140,17.36,1466,Components,1333.53,0.022,435.39,296.9918,3.06,0.21365344230693212,False
+SHP-0640,2024-06-03,June,Q2,SUP-011,Klein Components,Budapest,Hungary,Warsaw,Poland,Sea,CMA CGM,7489,7.15,1237,Packaging,1411.62,0.008,428.37,346.2975,3.3,0.07135204495775727,False
+SHP-0104,2024-06-03,June,Q2,SUP-021,Huber GmbH,Zurich,Switzerland,Prague,Czech Republic,Sea,Hapag-Lloyd,2278,16.41,673,Electronics,1271.6,0.008,299.06,444.3685,4.25,0.21285389094562895,False
+SHP-0462,2024-06-04,June,Q2,SUP-012,Wolf Industries,Copenhagen,Denmark,Munich,Germany,Road,Rhenus Logistics,928,0.76,67,Components,83.85,0.062,43.73,652.6866,1.92,0.15500289053204475,False
+SHP-0219,2024-06-04,June,Q2,SUP-007,Hoffmann Parts,Lyon,France,Hamburg,Germany,Road,DHL Freight,435,23.95,1568,Components,1133.93,0.062,645.93,411.9452,1.76,0.16618187213684776,False
+SHP-0409,2024-06-05,June,Q2,SUP-015,Krause Supplies,Zurich,Switzerland,Paris,France,Air,FedEx,1164,12.43,1773,Packaging,12691.64,0.602,8710.05,4912.6058,1.46,0.08717649570867958,False
+SHP-0890,2024-06-05,June,Q2,SUP-026,Lange Materials,Cologne,Germany,Stuttgart,Germany,Rail,PKP Cargo,534,14.93,1221,Finished Goods,532.79,0.022,175.4,143.6527,3.04,0.19765493912757354,False
+SHP-0505,2024-06-05,June,Q2,SUP-002,Schmidt Logistics,Amsterdam,Netherlands,Prague,Czech Republic,Rail,PKP Cargo,2109,8.67,1451,Raw Materials,1095.01,0.022,402.27,277.2364,2.72,0.2276511970392689,False
+SHP-0185,2024-06-06,June,Q2,SUP-011,Klein Components,Cologne,Germany,London,UK,Rail,Rail Cargo Austria,519,20.02,1392,Electronics,676.17,0.022,228.59,164.217,2.96,0.18526307600160702,False
+SHP-0294,2024-06-06,June,Q2,SUP-025,Peters Logistics,Stockholm,Sweden,Warsaw,Poland,Air,DHL Express,3257,3.05,172,Raw Materials,8240.66,0.602,5980.18,34768.4884,1.38,-0.015805408441842417,True
+SHP-0935,2024-06-06,June,Q2,SUP-029,Schneider Parts,Zurich,Switzerland,Warsaw,Poland,Road,Hellmann,979,8.63,597,Electronics,1027.09,0.062,523.82,877.4204,1.96,0.2127388512086386,False
+SHP-0533,2024-06-06,June,Q2,SUP-023,Herrmann Supplies,Vienna,Austria,Munich,Germany,Road,DPD,1818,7.86,732,Components,1516.09,0.062,885.95,1210.3142,1.71,0.2139231880095775,False
+SHP-0843,2024-06-06,June,Q2,SUP-024,Werner Components,Bucharest,Romania,London,UK,Rail,DB Cargo,678,16.21,1937,Components,662.89,0.022,241.79,124.8271,2.74,0.20148994256070046,False
+SHP-0237,2024-06-06,June,Q2,SUP-012,Wolf Industries,Cologne,Germany,Cologne,Germany,Road,Rhenus Logistics,328,11.4,932,Finished Goods,393.15,0.062,231.83,248.7446,1.7,0.1885311586170038,False
+SHP-0709,2024-06-07,June,Q2,SUP-010,Richter Logistics,Lyon,France,Copenhagen,Denmark,Rail,Rail Cargo Austria,911,22.64,802,Components,1268.82,0.022,453.75,565.7731,2.8,0.18669606724313786,False
+SHP-0523,2024-06-07,June,Q2,SUP-025,Peters Logistics,Munich,Germany,London,UK,Road,DB Schenker,2133,18.39,1890,Packaging,4256.21,0.062,2432.0,1286.7725,1.75,0.19208377427579493,False
+SHP-0509,2024-06-07,June,Q2,SUP-018,Walter Logistics,Prague,Czech Republic,Warsaw,Poland,Road,DB Schenker,940,17.37,1627,Finished Goods,2199.75,0.062,1012.32,622.2004,2.17,0.20613532619190056,False
+SHP-0962,2024-06-07,June,Q2,SUP-026,Lange Materials,Hamburg,Germany,Stuttgart,Germany,Air,UPS Air,4295,13.9,242,Raw Materials,44460.62,0.602,35939.7,148511.157,1.24,-0.13191610152219535,True
+SHP-0283,2024-06-07,June,Q2,SUP-018,Walter Logistics,Berlin,Germany,Munich,Germany,Road,Rhenus Logistics,315,2.44,719,Finished Goods,82.7,0.062,47.65,66.2726,1.74,0.1718981033734982,False
+SHP-0141,2024-06-07,June,Q2,SUP-017,König Materials,Bucharest,Romania,Berlin,Germany,Road,DB Schenker,1237,4.92,443,Packaging,788.64,0.062,377.33,851.7607,2.09,0.20996012475707376,False
+SHP-0737,2024-06-09,June,Q2,SUP-013,Braun Electronics,Barcelona,Spain,Warsaw,Poland,Road,DB Schenker,460,22.78,1300,Components,1408.43,0.062,649.69,499.7615,2.17,0.17858360429048642,False
+SHP-0895,2024-06-09,June,Q2,SUP-021,Huber GmbH,Frankfurt,Germany,Munich,Germany,Road,DB Schenker,147,21.21,241,Finished Goods,344.97,0.062,193.31,802.1162,1.78,0.1349337276254936,False
+SHP-0369,2024-06-09,June,Q2,SUP-002,Schmidt Logistics,Frankfurt,Germany,Munich,Germany,Sea,MSC,7088,0.8,1532,Raw Materials,182.55,0.008,45.36,29.6084,4.02,0.041218747356207674,False
+SHP-0257,2024-06-09,June,Q2,SUP-030,Wagner GmbH,Frankfurt,Germany,Zurich,Switzerland,Road,Hellmann,1524,3.39,339,Components,596.4,0.062,320.31,944.8673,1.86,0.2091863792259881,False
+SHP-0677,2024-06-09,June,Q2,SUP-026,Lange Materials,Hamburg,Germany,Berlin,Germany,Road,DHL Freight,157,15.24,794,Components,279.11,0.062,148.35,186.8388,1.88,0.16388239282665418,False
+SHP-0008,2024-06-10,June,Q2,SUP-027,Fuchs Electronics,Munich,Germany,Hamburg,Germany,Road,DPD,139,10.33,1844,Packaging,195.2,0.062,89.02,48.2755,2.19,0.1492343120501316,False
+SHP-0504,2024-06-10,June,Q2,SUP-013,Braun Electronics,Milan,Italy,Stockholm,Sweden,Road,Hellmann,712,12.37,987,Electronics,1057.1,0.062,546.06,553.2523,1.94,0.2104939197656956,False
+SHP-0776,2024-06-10,June,Q2,SUP-009,Hartmann Packaging,Copenhagen,Denmark,Brussels,Belgium,Rail,DB Cargo,1157,0.63,1704,Packaging,56.84,0.022,16.04,9.4131,3.54,0.15216471617576732,False
+SHP-0660,2024-06-10,June,Q2,SUP-014,Zimmermann GmbH,Cologne,Germany,London,UK,Rail,PKP Cargo,2194,21.4,1190,Packaging,2826.02,0.022,1032.94,868.0168,2.74,0.19786798557245966,False
+SHP-0573,2024-06-10,June,Q2,SUP-030,Wagner GmbH,Zurich,Switzerland,London,UK,Sea,CMA CGM,7741,24.06,1138,Components,4912.54,0.008,1489.99,1309.3058,3.3,-0.0044648069553119285,True
+SHP-0530,2024-06-11,June,Q2,SUP-024,Werner Components,Vienna,Austria,London,UK,Sea,Hapag-Lloyd,6826,6.86,315,Finished Goods,1343.2,0.008,374.61,1189.2381,3.59,0.0944283290541813,False
+SHP-0316,2024-06-11,June,Q2,SUP-028,Kramer Packaging,Munich,Germany,Stuttgart,Germany,Sea,Hapag-Lloyd,6145,23.07,1968,Packaging,4336.59,0.008,1134.12,576.2805,3.82,0.06199785349585962,False
+SHP-0175,2024-06-12,June,Q2,SUP-005,Koch Supplies,Budapest,Hungary,Warsaw,Poland,Air,FedEx,4191,18.49,1607,Finished Goods,63866.46,0.602,46649.94,29029.2097,1.37,-0.07466211314460425,True
+SHP-0317,2024-06-12,June,Q2,SUP-011,Klein Components,Frankfurt,Germany,Hamburg,Germany,Road,DPD,181,4.61,1543,Components,105.24,0.062,51.73,33.5256,2.03,0.15947452643897925,False
+SHP-0290,2024-06-12,June,Q2,SUP-011,Klein Components,Amsterdam,Netherlands,London,UK,Air,Lufthansa Cargo,1135,7.15,1428,Packaging,6110.36,0.602,4885.38,3421.1345,1.25,0.1157674083925419,False
+SHP-0087,2024-06-13,June,Q2,SUP-018,Walter Logistics,Barcelona,Spain,London,UK,Rail,CD Cargo,1398,21.81,1638,Electronics,1963.73,0.022,670.79,409.5177,2.93,0.19553794331582214,False
+SHP-0579,2024-06-14,June,Q2,SUP-025,Peters Logistics,Copenhagen,Denmark,Stockholm,Sweden,Sea,Hapag-Lloyd,7222,6.8,833,Raw Materials,1595.77,0.008,392.88,471.6447,4.06,0.08636366704070075,False
+SHP-0331,2024-06-15,June,Q2,SUP-013,Braun Electronics,Barcelona,Spain,London,UK,Rail,CD Cargo,2466,21.49,1484,Electronics,3166.92,0.022,1165.88,785.6334,2.72,0.18671214574537598,False
+SHP-0177,2024-06-16,June,Q2,SUP-014,Zimmermann GmbH,Amsterdam,Netherlands,Warsaw,Poland,Road,Rhenus Logistics,1576,23.38,1104,Components,3969.75,0.062,2284.51,2069.3025,1.74,0.17229273683766927,False
+SHP-0201,2024-06-17,June,Q2,SUP-008,Schroeder Materials,Zurich,Switzerland,Copenhagen,Denmark,Road,DHL Freight,425,7.9,533,Electronics,385.92,0.062,208.16,390.5441,1.85,0.19713501218274743,False
+SHP-0767,2024-06-17,June,Q2,SUP-011,Klein Components,Prague,Czech Republic,Amsterdam,Netherlands,Sea,Hapag-Lloyd,6642,0.89,1296,Electronics,199.81,0.008,47.29,36.4892,4.23,0.05722952212039678,False
+SHP-0902,2024-06-17,June,Q2,SUP-012,Wolf Industries,Hamburg,Germany,Vienna,Austria,Rail,CD Cargo,755,7.81,431,Raw Materials,461.08,0.022,129.72,300.9745,3.55,0.20822916864258872,False
+SHP-0334,2024-06-18,June,Q2,SUP-005,Koch Supplies,Stockholm,Sweden,Berlin,Germany,Road,DPD,631,17.42,1887,Electronics,1485.57,0.062,681.51,361.1606,2.18,0.20310080263359115,False
+SHP-0372,2024-06-18,June,Q2,SUP-025,Peters Logistics,Lyon,France,Paris,France,Road,Rhenus Logistics,131,24.27,825,Packaging,387.3,0.062,197.12,238.9333,1.96,0.10524736694467707,False
+SHP-0066,2024-06-18,June,Q2,SUP-012,Wolf Industries,Copenhagen,Denmark,Stockholm,Sweden,Rail,Rail Cargo Austria,2155,9.12,297,Raw Materials,1273.15,0.022,432.38,1455.8249,2.94,0.22126661632047429,False
+SHP-0155,2024-06-19,June,Q2,SUP-024,Werner Components,Cologne,Germany,Copenhagen,Denmark,Rail,CD Cargo,1860,3.77,408,Components,537.02,0.022,154.27,378.1127,3.48,0.21522490662799598,False
+SHP-0079,2024-06-19,June,Q2,SUP-003,Weber Components,Lyon,France,Paris,France,Road,Rhenus Logistics,200,8.37,1470,Raw Materials,190.62,0.062,103.79,70.6054,1.84,0.17334208455172911,False
+SHP-0585,2024-06-19,June,Q2,SUP-019,Schulz Components,Barcelona,Spain,Prague,Czech Republic,Road,DHL Freight,1859,17.2,1375,Raw Materials,4409.09,0.062,1982.44,1441.7745,2.22,0.20558608003996254,False
+SHP-0612,2024-06-19,June,Q2,SUP-028,Kramer Packaging,Frankfurt,Germany,London,UK,Sea,MSC,3871,13.51,1987,Electronics,1460.56,0.008,418.38,210.5586,3.49,0.17075270887311167,False
+SHP-0943,2024-06-19,June,Q2,SUP-016,Lehmann Parts,Copenhagen,Denmark,Vienna,Austria,Sea,Hapag-Lloyd,7435,3.89,1175,Finished Goods,837.26,0.008,231.38,196.9191,3.62,0.06346987773932222,False
+SHP-0452,2024-06-20,June,Q2,SUP-016,Lehmann Parts,Cologne,Germany,Amsterdam,Netherlands,Air,FedEx,2302,6.86,577,Electronics,15161.95,0.602,9506.62,16475.9445,1.59,0.05553398570659507,False
+SHP-0778,2024-06-20,June,Q2,SUP-026,Lange Materials,Hamburg,Germany,Vienna,Austria,Sea,Maersk,3248,21.09,747,Raw Materials,1893.71,0.008,548.0,733.6011,3.46,0.1722001991934044,False
+SHP-0594,2024-06-20,June,Q2,SUP-025,Peters Logistics,Munich,Germany,Vienna,Austria,Road,DPD,1412,2.05,1476,Finished Goods,338.51,0.062,179.47,121.5921,1.89,0.20166535110170825,False
+SHP-0270,2024-06-21,June,Q2,SUP-009,Hartmann Packaging,Budapest,Hungary,Warsaw,Poland,Road,DHL Freight,946,13.91,753,Electronics,1572.12,0.062,815.85,1083.4661,1.93,0.21355706077264136,False
+SHP-0321,2024-06-22,June,Q2,SUP-024,Werner Components,Frankfurt,Germany,Brussels,Belgium,Road,DB Schenker,2474,15.05,1388,Finished Goods,4375.99,0.062,2308.49,1663.1772,1.9,0.18965093035678665,False
+SHP-0589,2024-06-22,June,Q2,SUP-027,Fuchs Electronics,Zurich,Switzerland,Berlin,Germany,Road,Hellmann,564,1.87,1389,Components,115.61,0.062,65.39,47.077,1.77,0.17712727612483575,False
+SHP-0012,2024-06-23,June,Q2,SUP-025,Peters Logistics,Brussels,Belgium,Copenhagen,Denmark,Sea,CMA CGM,4715,3.23,1528,Finished Goods,388.8,0.008,121.84,79.7382,3.19,0.13239813285314467,False
+SHP-0123,2024-06-23,June,Q2,SUP-007,Hoffmann Parts,Stockholm,Sweden,London,UK,Rail,DB Cargo,1750,4.36,1212,Electronics,578.46,0.022,167.86,138.4983,3.45,0.2145143756941984,False
+SHP-0855,2024-06-24,June,Q2,SUP-014,Zimmermann GmbH,Budapest,Hungary,Paris,France,Sea,Maersk,3767,24.99,825,Raw Materials,2963.98,0.008,753.1,912.8485,3.94,0.11047683105894024,False
+SHP-0556,2024-06-25,June,Q2,SUP-026,Lange Materials,Vienna,Austria,Prague,Czech Republic,Rail,Rail Cargo Austria,443,24.76,1785,Raw Materials,770.21,0.022,241.31,135.1877,3.19,0.13296548061064084,False
+SHP-0191,2024-06-25,June,Q2,SUP-004,Fischer Industries,Barcelona,Spain,London,UK,Road,DHL Freight,957,23.89,1512,Raw Materials,2568.73,0.062,1417.49,937.4934,1.81,0.16717643148840106,False
+SHP-0994,2024-06-26,June,Q2,SUP-028,Kramer Packaging,Munich,Germany,Cologne,Germany,Road,DHL Freight,79,12.36,1947,Packaging,125.67,0.062,60.54,31.094,2.08,0.14613633292090178,False
+SHP-0211,2024-06-26,June,Q2,SUP-027,Fuchs Electronics,Amsterdam,Netherlands,Hamburg,Germany,Rail,DB Cargo,1275,4.3,281,Components,409.68,0.022,120.61,429.2171,3.4,0.21044468135711014,False
+SHP-0973,2024-06-27,June,Q2,SUP-025,Peters Logistics,Vienna,Austria,Stuttgart,Germany,Road,Rhenus Logistics,2360,23.58,379,Raw Materials,7056.15,0.062,3450.23,9103.5092,2.05,0.11230199081106329,False
+SHP-0526,2024-06-27,June,Q2,SUP-006,Bauer Electronics,Berlin,Germany,Berlin,Germany,Sea,CMA CGM,1824,1.4,661,Electronics,84.38,0.008,20.43,30.9077,4.13,0.18006246273717358,False
+SHP-0498,2024-06-27,June,Q2,SUP-022,Mayer Industries,Copenhagen,Denmark,London,UK,Road,DB Schenker,1845,5.17,674,Raw Materials,981.25,0.062,591.4,877.4481,1.66,0.21501331460378714,False
+SHP-0263,2024-06-27,June,Q2,SUP-028,Kramer Packaging,Munich,Germany,Amsterdam,Netherlands,Road,DB Schenker,747,21.62,1638,Packaging,2225.21,0.062,1001.31,611.3004,2.22,0.18923504277663533,False
+SHP-0038,2024-06-28,June,Q2,SUP-028,Kramer Packaging,Frankfurt,Germany,Copenhagen,Denmark,Road,DHL Freight,2110,16.22,728,Electronics,4530.32,0.062,2121.9,2914.6978,2.14,0.19577297890394874,False
+SHP-0417,2024-06-29,June,Q2,SUP-013,Braun Electronics,Amsterdam,Netherlands,Brussels,Belgium,Road,DHL Freight,1808,20.52,1287,Finished Goods,4428.13,0.062,2300.21,1787.265,1.93,0.19434635143017437,False
+SHP-0769,2024-06-29,June,Q2,SUP-001,Müller GmbH,Zurich,Switzerland,Zurich,Switzerland,Road,DHL Freight,495,24.31,412,Electronics,1382.48,0.062,746.07,1810.8495,1.85,0.14726305984480087,False
+SHP-0442,2024-06-30,June,Q2,SUP-018,Walter Logistics,Warsaw,Poland,Amsterdam,Netherlands,Road,DB Schenker,1407,5.85,1955,Components,1060.65,0.062,510.32,261.0332,2.08,0.22386369377002135,False
+SHP-0702,2024-07-01,July,Q3,SUP-004,Fischer Industries,Lyon,France,Berlin,Germany,Rail,Rail Cargo Austria,2367,24.73,1524,Electronics,3621.17,0.022,1287.79,845.0066,2.81,0.1500212116892588,False
+SHP-0004,2024-07-02,July,Q3,SUP-004,Fischer Industries,Frankfurt,Germany,London,UK,Road,DHL Freight,1574,21.26,1148,Components,4292.34,0.062,2074.72,1807.2474,2.07,0.19173801687540515,False
+SHP-0785,2024-07-02,July,Q3,SUP-010,Richter Logistics,Copenhagen,Denmark,Brussels,Belgium,Sea,CMA CGM,6260,8.12,682,Raw Materials,1363.63,0.008,406.65,596.261,3.35,0.11465107766771265,False
+SHP-0259,2024-07-02,July,Q3,SUP-027,Fuchs Electronics,Zurich,Switzerland,Vienna,Austria,Road,Hellmann,2211,23.82,1200,Components,6917.56,0.062,3265.29,2721.075,2.12,0.15144277488539876,False
+SHP-0221,2024-07-03,July,Q3,SUP-021,Huber GmbH,Bucharest,Romania,Munich,Germany,Road,Rhenus Logistics,2419,13.06,1529,Raw Materials,4135.46,0.062,1958.71,1281.0399,2.11,0.19922190487383212,False
+SHP-0630,2024-07-03,July,Q3,SUP-020,Maier Electronics,Milan,Italy,Berlin,Germany,Sea,Maersk,7886,10.24,813,Raw Materials,2327.83,0.008,646.02,794.6125,3.6,0.049281145325913656,False
+SHP-0858,2024-07-03,July,Q3,SUP-001,Müller GmbH,Budapest,Hungary,Berlin,Germany,Sea,Hapag-Lloyd,7264,21.9,1292,Components,4692.71,0.008,1272.65,985.0232,3.69,0.03129857245178369,False
+SHP-0068,2024-07-03,July,Q3,SUP-027,Fuchs Electronics,Prague,Czech Republic,Munich,Germany,Road,DHL Freight,476,4.9,143,Finished Goods,248.53,0.062,144.61,1011.2587,1.72,0.17950722952238413,False
+SHP-0272,2024-07-03,July,Q3,SUP-006,Bauer Electronics,Brussels,Belgium,Cologne,Germany,Sea,Hapag-Lloyd,4696,6.63,156,Raw Materials,975.76,0.008,249.08,1596.6667,3.92,0.13524847351496144,False
+SHP-0456,2024-07-04,July,Q3,SUP-021,Huber GmbH,Stockholm,Sweden,Munich,Germany,Rail,Rail Cargo Austria,2205,18.82,97,Packaging,2629.39,0.022,912.96,9411.9588,2.88,0.14499813842648224,False
+SHP-0790,2024-07-04,July,Q3,SUP-007,Hoffmann Parts,Stockholm,Sweden,Stuttgart,Germany,Road,Rhenus Logistics,1690,0.74,645,Packaging,132.75,0.062,77.54,120.2171,1.71,0.17624283415257042,False
+SHP-0107,2024-07-04,July,Q3,SUP-007,Hoffmann Parts,Zurich,Switzerland,Amsterdam,Netherlands,Road,DHL Freight,1921,2.93,784,Components,772.25,0.062,348.97,445.1148,2.21,0.2114153494816437,False
+SHP-0643,2024-07-04,July,Q3,SUP-016,Lehmann Parts,Bucharest,Romania,Munich,Germany,Sea,CMA CGM,5519,3.91,1613,Packaging,666.34,0.008,172.63,107.0242,3.86,0.11612638399471764,False
+SHP-0916,2024-07-04,July,Q3,SUP-025,Peters Logistics,Berlin,Germany,Paris,France,Road,Rhenus Logistics,1821,18.7,1246,Electronics,3811.66,0.062,2111.27,1694.4382,1.81,0.19884327370705718,False
+SHP-0034,2024-07-05,July,Q3,SUP-014,Zimmermann GmbH,Berlin,Germany,Berlin,Germany,Road,DHL Freight,130,22.53,561,Raw Materials,320.9,0.062,181.59,323.6898,1.77,0.12409696961638061,False
+SHP-0732,2024-07-05,July,Q3,SUP-016,Lehmann Parts,Cologne,Germany,Stuttgart,Germany,Sea,Maersk,2430,8.7,901,Packaging,577.51,0.008,169.13,187.7137,3.41,0.21151706108487195,False
+SHP-0376,2024-07-05,July,Q3,SUP-018,Walter Logistics,Lyon,France,Stockholm,Sweden,Sea,CMA CGM,2238,18.04,54,Raw Materials,1268.95,0.008,322.99,5981.2963,3.93,0.17441870126484843,False
+SHP-0673,2024-07-05,July,Q3,SUP-024,Werner Components,Munich,Germany,Brussels,Belgium,Road,Rhenus Logistics,1287,11.83,664,Components,1928.59,0.062,943.96,1421.6265,2.04,0.2128190800313145,False
+SHP-0180,2024-07-06,July,Q3,SUP-024,Werner Components,Bucharest,Romania,Copenhagen,Denmark,Road,DPD,618,1.61,1183,Electronics,108.46,0.062,61.69,52.1471,1.76,0.17912248572006012,False
+SHP-0100,2024-07-06,July,Q3,SUP-007,Hoffmann Parts,Berlin,Germany,Copenhagen,Denmark,Rail,CD Cargo,1616,13.51,1738,Raw Materials,1416.83,0.022,480.31,276.3579,2.95,0.2247921767822465,False
+SHP-0948,2024-07-06,July,Q3,SUP-027,Fuchs Electronics,Warsaw,Poland,Berlin,Germany,Road,Rhenus Logistics,1284,3.96,1716,Packaging,622.82,0.062,315.25,183.7121,1.98,0.21248818263040598,False
+SHP-0029,2024-07-08,July,Q3,SUP-029,Schneider Parts,Frankfurt,Germany,Prague,Czech Republic,Road,Hellmann,2340,7.48,1302,Electronics,2228.64,0.062,1085.2,833.4869,2.05,0.20462587472536037,False
+SHP-0641,2024-07-09,July,Q3,SUP-001,Müller GmbH,Berlin,Germany,Brussels,Belgium,Road,DB Schenker,2020,19.58,259,Packaging,5331.1,0.062,2452.2,9467.9537,2.17,0.14056324043526808,False
+SHP-0513,2024-07-10,July,Q3,SUP-017,König Materials,Lyon,France,Stockholm,Sweden,Sea,MSC,4666,5.01,445,Electronics,625.04,0.008,187.01,420.2472,3.34,0.14654762968767504,False
+SHP-0344,2024-07-10,July,Q3,SUP-004,Fischer Industries,Hamburg,Germany,Brussels,Belgium,Sea,Hapag-Lloyd,6503,14.26,271,Electronics,2613.79,0.008,741.86,2737.4908,3.52,0.07500368891875164,False
+SHP-0539,2024-07-10,July,Q3,SUP-017,König Materials,Vienna,Austria,Stuttgart,Germany,Road,Rhenus Logistics,1328,19.73,101,Finished Goods,3091.14,0.062,1624.49,16084.0594,1.9,0.10055416663187006,False
+SHP-0377,2024-07-10,July,Q3,SUP-027,Fuchs Electronics,Vienna,Austria,Brussels,Belgium,Rail,CD Cargo,634,17.7,1733,Electronics,783.74,0.022,246.88,142.4582,3.17,0.1924756998368749,False
+SHP-0058,2024-07-11,July,Q3,SUP-001,Müller GmbH,Vienna,Austria,Vienna,Austria,Sea,MSC,6913,10.22,1751,Electronics,2178.09,0.008,565.21,322.7927,3.85,0.101527201371019,False
+SHP-0140,2024-07-11,July,Q3,SUP-020,Maier Electronics,Frankfurt,Germany,Munich,Germany,Rail,DB Cargo,442,16.27,1747,Components,529.08,0.022,158.21,90.561,3.34,0.1933420866688037,False
+SHP-0874,2024-07-11,July,Q3,SUP-012,Wolf Industries,Cologne,Germany,Zurich,Switzerland,Road,DHL Freight,2226,23.78,165,Raw Materials,5719.87,0.062,3281.93,19890.4848,1.74,0.06594712971345507,False
+SHP-0416,2024-07-11,July,Q3,SUP-019,Schulz Components,Barcelona,Spain,Vienna,Austria,Road,Hellmann,1929,16.52,209,Raw Materials,4280.9,0.062,1975.76,9453.3971,2.17,0.15612198282617212,False
+SHP-0209,2024-07-11,July,Q3,SUP-012,Wolf Industries,Stockholm,Sweden,Amsterdam,Netherlands,Road,Hellmann,973,2.47,415,Components,275.23,0.062,149.01,359.0602,1.85,0.1975169593329303,False
+SHP-0476,2024-07-12,July,Q3,SUP-024,Werner Components,Prague,Czech Republic,Berlin,Germany,Sea,Hapag-Lloyd,2473,9.28,1497,Finished Goods,593.37,0.008,183.6,122.6453,3.23,0.20585626365076037,False
+SHP-0246,2024-07-12,July,Q3,SUP-022,Mayer Industries,Berlin,Germany,Stockholm,Sweden,Road,Rhenus Logistics,2401,2.31,1941,Finished Goods,672.42,0.062,343.87,177.1613,1.96,0.19487538183776537,False
+SHP-0990,2024-07-12,July,Q3,SUP-007,Hoffmann Parts,Barcelona,Spain,Warsaw,Poland,Road,DHL Freight,584,19.37,1334,Finished Goods,1534.59,0.062,701.35,525.7496,2.19,0.1998263174212459,False
+SHP-0006,2024-07-13,July,Q3,SUP-003,Weber Components,Amsterdam,Netherlands,Warsaw,Poland,Road,DPD,1766,7.31,1422,Electronics,1481.87,0.062,800.39,562.8622,1.85,0.2177688161124981,False
+SHP-0528,2024-07-13,July,Q3,SUP-025,Peters Logistics,Vienna,Austria,Paris,France,Road,DB Schenker,2298,20.6,1014,Electronics,4939.2,0.062,2935.01,2894.4872,1.68,0.17281063996231893,False
+SHP-0970,2024-07-13,July,Q3,SUP-011,Klein Components,Munich,Germany,Vienna,Austria,Air,DHL Express,3997,2.03,1019,Electronics,6752.22,0.602,4884.57,4793.4936,1.38,0.03900800950100658,False
+SHP-0888,2024-07-13,July,Q3,SUP-027,Fuchs Electronics,Berlin,Germany,Paris,France,Rail,CD Cargo,1294,1.13,275,Electronics,90.83,0.022,32.17,116.9818,2.82,0.18084574402916442,False
+SHP-0359,2024-07-13,July,Q3,SUP-002,Schmidt Logistics,Cologne,Germany,London,UK,Rail,DB Cargo,1428,3.53,1473,Raw Materials,316.14,0.022,110.9,75.2885,2.85,0.21239487288121667,False
+SHP-0764,2024-07-13,July,Q3,SUP-020,Maier Electronics,Brussels,Belgium,Warsaw,Poland,Sea,Maersk,6295,24.98,626,Packaging,5199.62,0.008,1257.99,2009.5687,4.13,0.031303898810131736,False
+SHP-0306,2024-07-14,July,Q3,SUP-021,Huber GmbH,Barcelona,Spain,Copenhagen,Denmark,Road,Hellmann,1862,19.66,754,Finished Goods,4763.72,0.062,2269.63,3010.1194,2.1,0.18870968659536558,False
+SHP-0426,2024-07-14,July,Q3,SUP-026,Lange Materials,Lyon,France,Copenhagen,Denmark,Air,Lufthansa Cargo,4293,9.09,1476,Components,35772.43,0.602,23492.07,15916.0366,1.52,-0.02253565519453571,True
+SHP-0801,2024-07-14,July,Q3,SUP-012,Wolf Industries,Lyon,France,Paris,France,Road,DHL Freight,504,1.11,785,Raw Materials,70.06,0.062,34.69,44.1911,2.02,0.1624269131732038,False
+SHP-0980,2024-07-14,July,Q3,SUP-018,Walter Logistics,Warsaw,Poland,Brussels,Belgium,Rail,DB Cargo,2250,7.48,1970,Electronics,1249.53,0.022,370.26,187.9492,3.37,0.2191934632145252,False
+SHP-0840,2024-07-14,July,Q3,SUP-027,Fuchs Electronics,Lyon,France,Berlin,Germany,Air,DHL Express,1199,10.97,1268,Finished Goods,12593.91,0.602,7918.12,6244.5741,1.59,0.08538643431715687,False
+SHP-0862,2024-07-15,July,Q3,SUP-014,Zimmermann GmbH,Hamburg,Germany,Stuttgart,Germany,Road,DHL Freight,318,19.27,1998,Packaging,771.95,0.062,379.93,190.1552,2.03,0.17908956064756842,False
+SHP-0088,2024-07-16,July,Q3,SUP-011,Klein Components,Lyon,France,Stockholm,Sweden,Road,Hellmann,1022,24.72,1078,Raw Materials,2610.58,0.062,1566.36,1453.0241,1.67,0.14556725739867765,False
+SHP-0395,2024-07-16,July,Q3,SUP-022,Mayer Industries,Budapest,Hungary,London,UK,Road,DPD,1410,6.79,1627,Finished Goods,1154.68,0.062,593.58,364.831,1.95,0.2221742681315927,False
+SHP-0760,2024-07-16,July,Q3,SUP-016,Lehmann Parts,Milan,Italy,Copenhagen,Denmark,Rail,DB Cargo,1371,23.76,883,Components,2256.18,0.022,716.65,811.6082,3.15,0.18834809093664034,False
+SHP-0423,2024-07-16,July,Q3,SUP-020,Maier Electronics,Frankfurt,Germany,Hamburg,Germany,Road,Rhenus Logistics,90,3.74,1082,Packaging,44.75,0.062,20.87,19.2884,2.14,0.13940334715096253,False
+SHP-0154,2024-07-17,July,Q3,SUP-028,Kramer Packaging,Lyon,France,Berlin,Germany,Sea,CMA CGM,3754,24.54,188,Packaging,2645.21,0.008,736.99,3920.1596,3.59,0.09746080191735762,False
+SHP-0986,2024-07-18,July,Q3,SUP-026,Lange Materials,Copenhagen,Denmark,Stuttgart,Germany,Sea,Hapag-Lloyd,2866,24.45,374,Packaging,1987.51,0.008,560.59,1498.9037,3.55,0.14760609603049935,False
+SHP-0661,2024-07-18,July,Q3,SUP-016,Lehmann Parts,Copenhagen,Denmark,Stuttgart,Germany,Road,Hellmann,860,12.44,1184,Finished Goods,1280.17,0.062,663.3,560.2196,1.93,0.2169237402108128,False
+SHP-0992,2024-07-19,July,Q3,SUP-028,Kramer Packaging,Bucharest,Romania,Prague,Czech Republic,Road,DHL Freight,481,2.97,1331,Packaging,170.74,0.062,88.57,66.544,1.93,0.18817354788827617,False
+SHP-0823,2024-07-19,July,Q3,SUP-010,Richter Logistics,Cologne,Germany,Brussels,Belgium,Air,UPS Air,3737,4.63,364,Raw Materials,15489.59,0.602,10415.99,28615.3571,1.49,-0.012895761738909717,True
+SHP-0871,2024-07-19,July,Q3,SUP-010,Richter Logistics,Warsaw,Poland,Berlin,Germany,Rail,DB Cargo,2568,8.77,850,Finished Goods,1698.38,0.022,495.47,582.9059,3.43,0.21163413785790436,False
+SHP-0279,2024-07-19,July,Q3,SUP-017,König Materials,Milan,Italy,Hamburg,Germany,Air,UPS Air,1081,7.74,540,Components,7738.69,0.602,5036.9,9327.5926,1.54,0.08292637767022648,False
+SHP-0546,2024-07-19,July,Q3,SUP-013,Braun Electronics,Munich,Germany,Cologne,Germany,Road,DB Schenker,548,4.89,1724,Finished Goods,303.47,0.062,166.14,96.3689,1.83,0.19116593473297183,False
+SHP-0810,2024-07-19,July,Q3,SUP-028,Kramer Packaging,Stockholm,Sweden,London,UK,Road,Rhenus Logistics,1858,2.06,1216,Raw Materials,405.37,0.062,237.3,195.148,1.71,0.20260214879512145,False
+SHP-0378,2024-07-20,July,Q3,SUP-009,Hartmann Packaging,Prague,Czech Republic,Hamburg,Germany,Road,DHL Freight,1231,5.78,898,Finished Goods,753.35,0.062,441.14,491.2472,1.71,0.22110848351042744,False
+SHP-0507,2024-07-20,July,Q3,SUP-009,Hartmann Packaging,Amsterdam,Netherlands,Stuttgart,Germany,Road,Hellmann,794,16.59,1438,Packaging,1590.52,0.062,816.69,567.9346,1.95,0.2092778593990437,False
+SHP-0473,2024-07-21,July,Q3,SUP-006,Bauer Electronics,Brussels,Belgium,Vienna,Austria,Road,Rhenus Logistics,477,19.83,1464,Finished Goods,1162.68,0.062,586.45,400.5806,1.98,0.19594542114583552,False
+SHP-0148,2024-07-21,July,Q3,SUP-030,Wagner GmbH,Hamburg,Germany,London,UK,Road,DHL Freight,1334,12.8,509,Raw Materials,1791.83,0.062,1058.66,2079.8821,1.69,0.20659415395027314,False
+SHP-0752,2024-07-21,July,Q3,SUP-026,Lange Materials,Copenhagen,Denmark,London,UK,Road,DPD,641,8.81,1557,Electronics,756.96,0.062,350.13,224.8748,2.16,0.20442959763147006,False
+SHP-0207,2024-07-21,July,Q3,SUP-015,Krause Supplies,Vienna,Austria,Stockholm,Sweden,Road,Rhenus Logistics,432,6.73,142,Raw Materials,357.08,0.062,180.26,1269.4366,1.98,0.17460199395017895,False
+SHP-0839,2024-07-22,July,Q3,SUP-028,Kramer Packaging,Lyon,France,Cologne,Germany,Road,Rhenus Logistics,2301,9.75,1555,Packaging,2696.44,0.062,1390.95,894.5016,1.94,0.20553107316981756,False
+SHP-0196,2024-07-22,July,Q3,SUP-014,Zimmermann GmbH,Warsaw,Poland,Prague,Czech Republic,Road,DPD,1265,19.81,1946,Electronics,3424.07,0.062,1553.7,798.407,2.2,0.19894411466993212,False
+SHP-0168,2024-07-22,July,Q3,SUP-005,Koch Supplies,Frankfurt,Germany,Cologne,Germany,Road,Hellmann,573,24.99,1736,Electronics,1857.07,0.062,887.79,511.3998,2.09,0.14825218733088957,False
+SHP-0708,2024-07-23,July,Q3,SUP-013,Braun Electronics,Brussels,Belgium,Stuttgart,Germany,Road,DB Schenker,1168,2.69,633,Electronics,408.64,0.062,194.8,307.7409,2.1,0.2059266983286731,False
+SHP-0496,2024-07-23,July,Q3,SUP-018,Walter Logistics,Stockholm,Sweden,Munich,Germany,Road,Rhenus Logistics,983,12.79,455,Components,1500.07,0.062,779.5,1713.1868,1.92,0.2058022002069752,False
+SHP-0436,2024-07-23,July,Q3,SUP-006,Bauer Electronics,Frankfurt,Germany,Munich,Germany,Air,Lufthansa Cargo,2372,9.15,81,Electronics,16789.61,0.602,13065.69,161304.8148,1.29,-0.10693042026097666,True
+SHP-0491,2024-07-23,July,Q3,SUP-009,Hartmann Packaging,Vienna,Austria,Cologne,Germany,Rail,CD Cargo,1350,14.44,1673,Packaging,1456.11,0.022,428.87,256.3479,3.4,0.22295486850027468,False
+SHP-0656,2024-07-23,July,Q3,SUP-025,Peters Logistics,Brussels,Belgium,Copenhagen,Denmark,Sea,CMA CGM,7105,9.22,1042,Packaging,1908.91,0.008,524.06,502.9367,3.64,0.09831153989320413,False
+SHP-0113,2024-07-24,July,Q3,SUP-021,Huber GmbH,Hamburg,Germany,Berlin,Germany,Rail,DB Cargo,190,10.94,200,Raw Materials,163.39,0.022,45.73,228.65,3.57,0.16605543532546352,False
+SHP-0366,2024-07-24,July,Q3,SUP-012,Wolf Industries,Budapest,Hungary,Stuttgart,Germany,Road,Rhenus Logistics,2165,10.31,1792,Components,2586.7,0.062,1383.91,772.2712,1.87,0.21356804636124205,False
+SHP-0756,2024-07-24,July,Q3,SUP-026,Lange Materials,Barcelona,Spain,Vienna,Austria,Road,DB Schenker,2588,14.93,945,Components,3973.52,0.062,2395.61,2535.037,1.66,0.18083683473020729,False
+SHP-0023,2024-07-24,July,Q3,SUP-014,Zimmermann GmbH,Lyon,France,Amsterdam,Netherlands,Road,Rhenus Logistics,1048,22.61,593,Raw Materials,3257.42,0.062,1469.11,2477.4199,2.22,0.17295304026938046,False
+SHP-0393,2024-07-25,July,Q3,SUP-006,Bauer Electronics,Copenhagen,Denmark,Brussels,Belgium,Rail,PKP Cargo,1406,2.75,728,Raw Materials,283.92,0.022,85.06,116.8407,3.34,0.20650759846909994,False
+SHP-0026,2024-07-25,July,Q3,SUP-020,Maier Electronics,Frankfurt,Germany,Zurich,Switzerland,Road,Rhenus Logistics,1430,3.44,217,Finished Goods,508.8,0.062,304.99,1405.4839,1.67,0.20030598026014323,False
+SHP-0298,2024-07-27,July,Q3,SUP-006,Bauer Electronics,Zurich,Switzerland,Amsterdam,Netherlands,Road,Rhenus Logistics,2040,3.46,681,Raw Materials,772.72,0.062,437.62,642.6138,1.77,0.2097769281928909,False
+SHP-0083,2024-07-27,July,Q3,SUP-010,Richter Logistics,Barcelona,Spain,Berlin,Germany,Rail,Rail Cargo Austria,857,2.78,1754,Components,147.63,0.022,52.41,29.8803,2.82,0.19585210059715313,False
+SHP-0633,2024-07-28,July,Q3,SUP-003,Weber Components,Stockholm,Sweden,Cologne,Germany,Road,Hellmann,1493,16.15,1504,Packaging,2941.88,0.062,1494.94,993.9761,1.97,0.20952542213677317,False
+SHP-0293,2024-07-28,July,Q3,SUP-025,Peters Logistics,Amsterdam,Netherlands,Stuttgart,Germany,Road,DPD,1867,1.09,69,Electronics,258.38,0.062,126.17,1828.5507,2.05,0.16105818684208129,False
+SHP-0266,2024-07-29,July,Q3,SUP-029,Schneider Parts,Cologne,Germany,Stuttgart,Germany,Air,DHL Express,2077,23.01,1823,Packaging,36075.93,0.602,28770.65,15782.0351,1.25,-0.02205719118286731,True
+SHP-0664,2024-07-29,July,Q3,SUP-004,Fischer Industries,Copenhagen,Denmark,Paris,France,Road,DHL Freight,1329,9.11,1263,Electronics,1517.41,0.062,750.65,594.3389,2.02,0.21968448351933473,False
+SHP-0020,2024-07-29,July,Q3,SUP-004,Fischer Industries,Copenhagen,Denmark,Paris,France,Road,DHL Freight,643,11.94,251,Components,1055.11,0.062,476.0,1896.4143,2.22,0.1881072158559422,False
+SHP-0227,2024-07-29,July,Q3,SUP-001,Müller GmbH,Hamburg,Germany,Brussels,Belgium,Rail,CD Cargo,1536,0.79,1078,Packaging,79.51,0.022,26.7,24.7681,2.98,0.17106542176798623,False
+SHP-0036,2024-07-29,July,Q3,SUP-001,Müller GmbH,Warsaw,Poland,Stockholm,Sweden,Road,Rhenus Logistics,1350,20.15,271,Electronics,3545.72,0.062,1686.55,6223.4317,2.1,0.1716512677046627,False
+SHP-0093,2024-07-29,July,Q3,SUP-014,Zimmermann GmbH,Berlin,Germany,Hamburg,Germany,Rail,CD Cargo,247,14.37,1833,Finished Goods,217.07,0.022,78.09,42.6023,2.78,0.16857115841623038,False
+SHP-0222,2024-07-30,July,Q3,SUP-030,Wagner GmbH,Prague,Czech Republic,Paris,France,Road,Hellmann,1369,1.62,1183,Finished Goods,227.51,0.062,137.5,116.2299,1.65,0.19730844202471792,False
+SHP-0603,2024-07-30,July,Q3,SUP-011,Klein Components,Amsterdam,Netherlands,Cologne,Germany,Road,Rhenus Logistics,2090,21.81,1248,Electronics,4770.12,0.062,2826.14,2264.5353,1.69,0.17779635972206415,False
+SHP-0487,2024-07-30,July,Q3,SUP-018,Walter Logistics,Budapest,Hungary,Warsaw,Poland,Road,Hellmann,2304,19.22,542,Finished Goods,5032.49,0.062,2745.54,5065.572,1.83,0.16472865525090513,False
+SHP-0327,2024-07-30,July,Q3,SUP-022,Mayer Industries,Bucharest,Romania,Copenhagen,Denmark,Rail,CD Cargo,1345,24.28,1726,Finished Goods,2519.68,0.022,718.45,416.2514,3.51,0.17770963511621723,False
+SHP-0674,2024-07-30,July,Q3,SUP-011,Klein Components,Frankfurt,Germany,Zurich,Switzerland,Road,DB Schenker,1621,7.04,1281,Components,1269.36,0.062,707.53,552.3263,1.79,0.22223550502630118,False
+SHP-0514,2024-07-30,July,Q3,SUP-014,Zimmermann GmbH,Hamburg,Germany,Prague,Czech Republic,Road,Rhenus Logistics,1293,5.95,1948,Finished Goods,803.04,0.062,476.99,244.8614,1.68,0.2230460013432084,False
+SHP-0529,2024-07-30,July,Q3,SUP-023,Herrmann Supplies,Brussels,Belgium,Paris,France,Rail,DB Cargo,1284,13.35,1544,Components,1059.26,0.022,377.11,244.2422,2.81,0.21969689541833698,False
+SHP-0768,2024-07-30,July,Q3,SUP-029,Schneider Parts,Hamburg,Germany,Zurich,Switzerland,Road,DHL Freight,2528,14.12,1662,Finished Goods,4332.44,0.062,2213.11,1331.5945,1.96,0.18960416153028603,False
+SHP-0570,2024-07-30,July,Q3,SUP-030,Wagner GmbH,Berlin,Germany,Warsaw,Poland,Rail,Rail Cargo Austria,1418,19.37,392,Finished Goods,2053.02,0.022,604.27,1541.5051,3.4,0.20671394200628385,False
+SHP-0483,2024-07-31,July,Q3,SUP-015,Krause Supplies,Munich,Germany,Paris,France,Rail,DB Cargo,679,20.64,133,Raw Materials,912.1,0.022,308.32,2318.1955,2.96,0.1754991525688509,False
+SHP-0532,2024-07-31,July,Q3,SUP-024,Werner Components,Prague,Czech Republic,Copenhagen,Denmark,Sea,Maersk,4107,10.64,484,Packaging,1431.32,0.008,349.59,722.2934,4.09,0.160053871317772,False
+SHP-0671,2024-07-31,July,Q3,SUP-022,Mayer Industries,Barcelona,Spain,Paris,France,Road,DHL Freight,2333,10.36,1854,Finished Goods,2941.77,0.062,1498.53,808.2686,1.96,0.20638868212627282,False
+SHP-0559,2024-08-01,August,Q3,SUP-007,Hoffmann Parts,Barcelona,Spain,London,UK,Road,DB Schenker,847,4.28,82,Components,379.13,0.062,224.76,2740.9756,1.69,0.1663927645193085,False
+SHP-0715,2024-08-01,August,Q3,SUP-027,Fuchs Electronics,Stockholm,Sweden,Berlin,Germany,Road,Rhenus Logistics,1559,21.98,1601,Finished Goods,4388.46,0.062,2124.54,1327.0081,2.07,0.18680999933440712,False
+SHP-0381,2024-08-02,August,Q3,SUP-013,Braun Electronics,Budapest,Hungary,Brussels,Belgium,Road,Rhenus Logistics,1352,24.5,652,Packaging,4527.7,0.062,2053.69,3149.8313,2.2,0.14677736820868964,False
+SHP-0052,2024-08-02,August,Q3,SUP-012,Wolf Industries,Vienna,Austria,Copenhagen,Denmark,Road,DHL Freight,1300,13.69,1044,Components,1990.16,0.062,1103.41,1056.9061,1.8,0.21255040867951497,False
+SHP-0808,2024-08-02,August,Q3,SUP-016,Lehmann Parts,Bucharest,Romania,Paris,France,Road,DPD,2160,10.93,663,Finished Goods,2994.98,0.062,1463.75,2207.7677,2.05,0.20607481083589857,False
+SHP-0749,2024-08-03,August,Q3,SUP-001,Müller GmbH,Berlin,Germany,Stuttgart,Germany,Sea,Hapag-Lloyd,4310,1.69,1727,Electronics,199.87,0.008,58.27,33.7406,3.43,0.12517627558482508,False
+SHP-0784,2024-08-03,August,Q3,SUP-021,Huber GmbH,Milan,Italy,Munich,Germany,Road,DHL Freight,2081,12.29,140,Packaging,2735.46,0.062,1585.68,11326.2857,1.73,0.1468865478359811,False
+SHP-0982,2024-08-03,August,Q3,SUP-017,König Materials,Munich,Germany,Zurich,Switzerland,Road,Rhenus Logistics,2285,5.69,1803,Electronics,1379.76,0.062,806.1,447.0882,1.71,0.21253520259369624,False
+SHP-0847,2024-08-04,August,Q3,SUP-023,Herrmann Supplies,Frankfurt,Germany,Brussels,Belgium,Road,Rhenus Logistics,2042,4.56,1141,Finished Goods,1051.08,0.062,577.31,505.9684,1.82,0.2138272076528881,False
+SHP-0258,2024-08-04,August,Q3,SUP-014,Zimmermann GmbH,Berlin,Germany,Vienna,Austria,Road,DB Schenker,1121,5.05,337,Raw Materials,677.22,0.062,350.99,1041.5134,1.93,0.20825950850203778,False
+SHP-0723,2024-08-04,August,Q3,SUP-023,Herrmann Supplies,Munich,Germany,Brussels,Belgium,Road,Rhenus Logistics,629,14.62,1870,Electronics,1152.61,0.062,570.15,304.893,2.02,0.20746387720546705,False
+SHP-0971,2024-08-04,August,Q3,SUP-007,Hoffmann Parts,Hamburg,Germany,Copenhagen,Denmark,Sea,Hapag-Lloyd,6273,7.11,610,Electronics,1194.22,0.008,356.81,584.9344,3.35,0.11015404165050835,False
+SHP-0681,2024-08-04,August,Q3,SUP-012,Wolf Industries,Cologne,Germany,Paris,France,Rail,Rail Cargo Austria,1540,12.13,1968,Raw Materials,1456.46,0.022,410.96,208.8211,3.54,0.22281864963666637,False
+SHP-0561,2024-08-05,August,Q3,SUP-020,Maier Electronics,Warsaw,Poland,Amsterdam,Netherlands,Rail,DB Cargo,2191,14.03,919,Finished Goods,1974.74,0.022,676.27,735.876,2.92,0.22446193659015823,False
+SHP-0159,2024-08-05,August,Q3,SUP-012,Wolf Industries,Milan,Italy,Munich,Germany,Road,DPD,1149,2.43,213,Raw Materials,317.08,0.062,173.11,812.723,1.83,0.19235932969394842,False
+SHP-0845,2024-08-05,August,Q3,SUP-023,Herrmann Supplies,Munich,Germany,Zurich,Switzerland,Road,DHL Freight,1386,18.52,790,Packaging,3469.71,0.062,1591.46,2014.5063,2.18,0.19949637402849452,False
+SHP-0160,2024-08-06,August,Q3,SUP-010,Richter Logistics,Zurich,Switzerland,Vienna,Austria,Air,FedEx,2540,4.58,1831,Finished Goods,8530.63,0.602,7003.19,3824.7897,1.22,0.0919273982814468,False
+SHP-0979,2024-08-06,August,Q3,SUP-012,Wolf Industries,Bucharest,Romania,Warsaw,Poland,Rail,PKP Cargo,1638,13.32,927,Packaging,1378.74,0.022,480.0,517.7994,2.87,0.2239887842880482,False
+SHP-0508,2024-08-06,August,Q3,SUP-014,Zimmermann GmbH,Amsterdam,Netherlands,Vienna,Austria,Road,DB Schenker,1730,24.28,1386,Finished Goods,4483.71,0.062,2604.27,1878.9827,1.72,0.1589056957371583,False
+SHP-0072,2024-08-07,August,Q3,SUP-015,Krause Supplies,Zurich,Switzerland,Munich,Germany,Sea,MSC,6008,7.98,253,Packaging,1636.85,0.008,383.55,1516.0079,4.27,0.10816591842766388,False
+SHP-0581,2024-08-08,August,Q3,SUP-004,Fischer Industries,Berlin,Germany,Brussels,Belgium,Air,Lufthansa Cargo,3164,5.85,580,Electronics,15457.26,0.602,11142.66,19211.4828,1.39,0.03784219893647711,False
+SHP-0495,2024-08-09,August,Q3,SUP-019,Schulz Components,Milan,Italy,Cologne,Germany,Road,Hellmann,1873,7.6,1024,Electronics,1624.22,0.062,882.56,861.875,1.84,0.21494385828474905,False
+SHP-0930,2024-08-10,August,Q3,SUP-015,Krause Supplies,Amsterdam,Netherlands,Stockholm,Sweden,Air,DHL Express,4476,9.53,990,Packaging,36213.91,0.602,25679.08,25938.4646,1.41,-0.039338216816662386,True
+SHP-0844,2024-08-11,August,Q3,SUP-030,Wagner GmbH,Warsaw,Poland,Hamburg,Germany,Air,UPS Air,4286,23.95,1093,Raw Materials,93069.67,0.602,61795.12,56537.1638,1.51,-0.12662476642472542,True
+SHP-0284,2024-08-11,August,Q3,SUP-021,Huber GmbH,Frankfurt,Germany,Munich,Germany,Sea,Maersk,3149,18.38,939,Components,1520.81,0.008,463.03,493.1097,3.28,0.18320930251623002,False
+SHP-0724,2024-08-11,August,Q3,SUP-016,Lehmann Parts,Bucharest,Romania,Amsterdam,Netherlands,Sea,MSC,4034,1.01,947,Finished Goods,121.1,0.008,32.59,34.4139,3.72,0.11552425356247714,False
+SHP-0158,2024-08-11,August,Q3,SUP-009,Hartmann Packaging,Cologne,Germany,Copenhagen,Denmark,Road,Rhenus Logistics,2375,22.29,432,Components,6136.62,0.062,3282.2,7597.6852,1.87,0.1331437984724086,False
+SHP-0234,2024-08-11,August,Q3,SUP-024,Werner Components,Bucharest,Romania,Berlin,Germany,Road,Rhenus Logistics,688,6.19,1269,Raw Materials,552.29,0.062,264.04,208.0693,2.09,0.20697178754158668,False
+SHP-0730,2024-08-12,August,Q3,SUP-022,Mayer Industries,Cologne,Germany,Stockholm,Sweden,Road,DHL Freight,935,20.08,1298,Finished Goods,2443.34,0.062,1164.04,896.7951,2.1,0.1990349865786652,False
+SHP-0467,2024-08-12,August,Q3,SUP-004,Fischer Industries,Vienna,Austria,Munich,Germany,Road,DPD,1242,18.31,494,Components,2331.64,0.062,1409.94,2854.1296,1.65,0.19163065281359298,False
+SHP-0242,2024-08-13,August,Q3,SUP-011,Klein Components,Stockholm,Sweden,Copenhagen,Denmark,Road,DB Schenker,919,8.7,1473,Components,989.14,0.062,495.71,336.5309,2.0,0.21658574644249085,False
+SHP-0499,2024-08-13,August,Q3,SUP-020,Maier Electronics,Zurich,Switzerland,Vienna,Austria,Road,DHL Freight,1275,1.6,1601,Electronics,235.53,0.062,126.48,79.0006,1.86,0.19440585370935648,False
+SHP-0095,2024-08-14,August,Q3,SUP-022,Mayer Industries,Barcelona,Spain,Stuttgart,Germany,Road,Rhenus Logistics,1670,23.66,562,Raw Materials,4633.8,0.062,2449.76,4359.0036,1.89,0.15577975839864527,False
+SHP-0459,2024-08-14,August,Q3,SUP-008,Schroeder Materials,Amsterdam,Netherlands,Stockholm,Sweden,Road,DPD,942,15.85,121,Raw Materials,1614.63,0.062,925.7,7650.4132,1.74,0.15200713507481467,False
+SHP-0043,2024-08-14,August,Q3,SUP-014,Zimmermann GmbH,Budapest,Hungary,Amsterdam,Netherlands,Rail,Rail Cargo Austria,2480,17.05,1680,Electronics,3316.11,0.022,930.25,553.7202,3.56,0.20801045307269111,False
+SHP-0511,2024-08-14,August,Q3,SUP-029,Schneider Parts,Copenhagen,Denmark,London,UK,Road,DB Schenker,1415,18.77,319,Electronics,2888.77,0.062,1646.69,5162.0376,1.75,0.17590903336324043,False
+SHP-0873,2024-08-14,August,Q3,SUP-015,Krause Supplies,Warsaw,Poland,Vienna,Austria,Road,DB Schenker,1718,17.55,1697,Electronics,3303.08,0.062,1869.36,1101.5675,1.77,0.20691420863820986,False
+SHP-0163,2024-08-15,August,Q3,SUP-022,Mayer Industries,Zurich,Switzerland,Paris,France,Road,DPD,969,19.2,1380,Packaging,2164.28,0.062,1153.5,835.8696,1.88,0.2024768341463256,False
+SHP-0260,2024-08-15,August,Q3,SUP-014,Zimmermann GmbH,Lyon,France,London,UK,Air,FedEx,1153,12.47,501,Electronics,13306.03,0.602,8655.5,17276.4471,1.54,0.04252987410189413,False
+SHP-0621,2024-08-15,August,Q3,SUP-019,Schulz Components,Milan,Italy,Warsaw,Poland,Rail,PKP Cargo,1015,11.72,1666,Packaging,784.37,0.022,261.71,157.0888,3.0,0.2120157538035246,False
+SHP-0770,2024-08-15,August,Q3,SUP-015,Krause Supplies,Bucharest,Romania,Prague,Czech Republic,Road,DPD,506,0.73,1502,Packaging,46.73,0.062,22.9,15.2463,2.04,0.14819687548524418,False
+SHP-0206,2024-08-16,August,Q3,SUP-023,Herrmann Supplies,Lyon,France,Cologne,Germany,Rail,DB Cargo,2091,20.31,1204,Finished Goods,2897.35,0.022,934.3,775.9967,3.1,0.20928072021337907,False
+SHP-0431,2024-08-16,August,Q3,SUP-028,Kramer Packaging,Cologne,Germany,Stockholm,Sweden,Road,DPD,977,19.69,1659,Finished Goods,2314.23,0.062,1192.7,718.9271,1.94,0.20068682687311112,False
+SHP-0881,2024-08-16,August,Q3,SUP-028,Kramer Packaging,Warsaw,Poland,Berlin,Germany,Rail,Rail Cargo Austria,820,20.11,1386,Electronics,1180.31,0.022,362.78,261.746,3.25,0.19899245414922528,False
+SHP-0454,2024-08-16,August,Q3,SUP-011,Klein Components,Milan,Italy,Amsterdam,Netherlands,Air,DHL Express,2414,22.3,346,Raw Materials,45259.79,0.602,32406.98,93661.7919,1.4,-0.0951770639457784,True
+SHP-0048,2024-08-16,August,Q3,SUP-020,Maier Electronics,Milan,Italy,London,UK,Rail,PKP Cargo,2321,22.48,1770,Finished Goods,3928.2,0.022,1147.87,648.5141,3.42,0.18300770871543148,False
+SHP-0329,2024-08-17,August,Q3,SUP-026,Lange Materials,Berlin,Germany,Cologne,Germany,Air,Lufthansa Cargo,1624,4.74,308,Components,7148.58,0.602,4634.05,15045.6169,1.54,0.05515229128446142,False
+SHP-0373,2024-08-17,August,Q3,SUP-003,Weber Components,Zurich,Switzerland,Amsterdam,Netherlands,Rail,DB Cargo,2415,2.66,1068,Electronics,398.24,0.022,141.33,132.3315,2.82,0.1982492451927596,False
+SHP-0144,2024-08-17,August,Q3,SUP-020,Maier Electronics,Vienna,Austria,Copenhagen,Denmark,Air,DHL Express,1711,6.23,1010,Raw Materials,9899.5,0.602,6417.04,6353.505,1.54,0.10502531773573814,False
+SHP-0169,2024-08-18,August,Q3,SUP-005,Koch Supplies,Budapest,Hungary,Zurich,Switzerland,Road,Hellmann,1676,11.91,1179,Packaging,2631.8,0.062,1237.59,1049.6947,2.13,0.2170656404078261,False
+SHP-0807,2024-08-18,August,Q3,SUP-025,Peters Logistics,Copenhagen,Denmark,Hamburg,Germany,Rail,PKP Cargo,510,21.4,312,Electronics,781.74,0.022,240.11,769.5833,3.26,0.1751712398238907,False
+SHP-0617,2024-08-19,August,Q3,SUP-022,Mayer Industries,Barcelona,Spain,Prague,Czech Republic,Road,DHL Freight,626,15.71,228,Components,1316.08,0.062,609.74,2674.2982,2.16,0.1811830576144719,False
+SHP-0017,2024-08-19,August,Q3,SUP-013,Braun Electronics,Bucharest,Romania,Amsterdam,Netherlands,Rail,Rail Cargo Austria,1205,3.46,1184,Finished Goods,249.92,0.022,91.72,77.4662,2.72,0.20663507940824988,False
+SHP-0415,2024-08-20,August,Q3,SUP-030,Wagner GmbH,Bucharest,Romania,London,UK,Rail,PKP Cargo,617,22.1,1491,Raw Materials,904.12,0.022,299.99,201.2005,3.01,0.1769747625155289,False
+SHP-0116,2024-08-20,August,Q3,SUP-015,Krause Supplies,Amsterdam,Netherlands,London,UK,Road,DPD,759,10.27,572,Packaging,882.78,0.062,483.29,844.9126,1.83,0.20961833925188778,False
+SHP-0356,2024-08-21,August,Q3,SUP-003,Weber Components,Munich,Germany,Munich,Germany,Road,DPD,419,18.33,324,Components,973.28,0.062,476.18,1469.6914,2.04,0.177990740618433,False
+SHP-0047,2024-08-21,August,Q3,SUP-002,Schmidt Logistics,Barcelona,Spain,Hamburg,Germany,Road,DPD,2380,3.77,1269,Components,1234.31,0.062,556.3,438.3767,2.22,0.20256394172808062,False
+SHP-0375,2024-08-21,August,Q3,SUP-018,Walter Logistics,Prague,Czech Republic,Zurich,Switzerland,Sea,Hapag-Lloyd,4767,23.78,1779,Raw Materials,3723.77,0.008,906.87,509.7639,4.11,0.10883619711190734,False
+SHP-0009,2024-08-22,August,Q3,SUP-021,Huber GmbH,Lyon,France,London,UK,Sea,Hapag-Lloyd,2509,4.0,588,Finished Goods,306.62,0.008,80.29,136.5476,3.82,0.20009726639109765,False
+SHP-0975,2024-08-22,August,Q3,SUP-022,Mayer Industries,Budapest,Hungary,Berlin,Germany,Road,Rhenus Logistics,2623,23.38,1430,Raw Materials,6506.04,0.062,3802.2,2658.8811,1.71,0.13516744436709194,False
+SHP-0128,2024-08-23,August,Q3,SUP-013,Braun Electronics,Munich,Germany,London,UK,Road,Rhenus Logistics,1707,23.07,1503,Raw Materials,4829.72,0.062,2441.59,1624.4777,1.98,0.17270494971263073,False
+SHP-0037,2024-08-23,August,Q3,SUP-028,Kramer Packaging,Lyon,France,Hamburg,Germany,Road,DPD,1258,9.07,866,Raw Materials,1434.94,0.062,707.42,816.8822,2.03,0.2203445615812586,False
+SHP-0343,2024-08-23,August,Q3,SUP-029,Schneider Parts,Stockholm,Sweden,Warsaw,Poland,Road,Rhenus Logistics,2220,6.67,1327,Finished Goods,1787.89,0.062,918.06,691.8312,1.95,0.2135377699023382,False
+SHP-0638,2024-08-24,August,Q3,SUP-019,Schulz Components,Munich,Germany,Stuttgart,Germany,Road,Rhenus Logistics,212,22.02,789,Raw Materials,485.05,0.062,289.43,366.8314,1.68,0.14858047064644514,False
+SHP-0081,2024-08-24,August,Q3,SUP-027,Fuchs Electronics,Hamburg,Germany,Zurich,Switzerland,Rail,CD Cargo,1172,10.62,1070,Electronics,903.32,0.022,273.83,255.9159,3.3,0.21617389322896707,False
+SHP-0518,2024-08-24,August,Q3,SUP-013,Braun Electronics,Vienna,Austria,Copenhagen,Denmark,Road,DB Schenker,1641,4.58,1108,Components,781.37,0.062,465.98,420.5596,1.68,0.21542708892923274,False
+SHP-0303,2024-08-24,August,Q3,SUP-003,Weber Components,Budapest,Hungary,Cologne,Germany,Road,Rhenus Logistics,2314,1.74,110,Components,467.94,0.062,249.63,2269.3636,1.87,0.16218405303667643,False
+SHP-0782,2024-08-25,August,Q3,SUP-008,Schroeder Materials,Hamburg,Germany,Amsterdam,Netherlands,Road,DHL Freight,788,19.98,1653,Components,2137.33,0.062,976.14,590.5263,2.19,0.20324681065882766,False
+SHP-0841,2024-08-25,August,Q3,SUP-024,Werner Components,Warsaw,Poland,Munich,Germany,Road,DPD,1521,7.99,197,Packaging,1504.72,0.062,753.47,3824.7208,2.0,0.18720462674511235,False
+SHP-0176,2024-08-26,August,Q3,SUP-018,Walter Logistics,Cologne,Germany,Paris,France,Road,Rhenus Logistics,2128,3.5,644,Finished Goods,785.65,0.062,461.78,717.0497,1.7,0.20938855283794927,False
+SHP-0391,2024-08-26,August,Q3,SUP-028,Kramer Packaging,Brussels,Belgium,Berlin,Germany,Road,DHL Freight,939,17.89,1272,Finished Goods,2275.06,0.062,1041.52,818.805,2.18,0.20321645226098872,False
+SHP-0326,2024-08-26,August,Q3,SUP-015,Krause Supplies,Munich,Germany,Munich,Germany,Rail,DB Cargo,360,6.95,1476,Electronics,156.81,0.022,55.04,37.29,2.85,0.1820616823793174,False
+SHP-0712,2024-08-27,August,Q3,SUP-017,König Materials,Milan,Italy,Cologne,Germany,Road,DPD,2262,11.22,1451,Packaging,3487.94,0.062,1573.54,1084.4521,2.22,0.2065696650906374,False
+SHP-0053,2024-08-27,August,Q3,SUP-011,Klein Components,Stockholm,Sweden,Stockholm,Sweden,Road,DHL Freight,116,23.03,1407,Electronics,329.42,0.062,165.63,117.7186,1.99,0.11636143246214858,False
+SHP-0101,2024-08-27,August,Q3,SUP-024,Werner Components,Budapest,Hungary,Copenhagen,Denmark,Road,Rhenus Logistics,1026,24.09,1435,Finished Goods,2721.82,0.062,1532.41,1067.8815,1.78,0.1573130731571865,False
+SHP-0011,2024-08-27,August,Q3,SUP-003,Weber Components,Stockholm,Sweden,London,UK,Sea,Maersk,6467,13.46,1526,Finished Goods,2228.66,0.008,696.37,456.3368,3.2,0.10673980207259809,False
+SHP-0806,2024-08-27,August,Q3,SUP-008,Schroeder Materials,Milan,Italy,Vienna,Austria,Rail,Rail Cargo Austria,2216,18.2,1782,Components,2472.44,0.022,887.29,497.9181,2.79,0.20821267318187192,False
+SHP-0469,2024-08-28,August,Q3,SUP-025,Peters Logistics,Stockholm,Sweden,Cologne,Germany,Rail,Rail Cargo Austria,1514,4.95,299,Components,576.26,0.022,164.87,551.4047,3.5,0.2161841295352681,False
+SHP-0695,2024-08-28,August,Q3,SUP-022,Mayer Industries,Zurich,Switzerland,Cologne,Germany,Road,Rhenus Logistics,1888,3.76,484,Components,825.68,0.062,440.13,909.3595,1.88,0.20487081099287924,False
+SHP-0646,2024-08-28,August,Q3,SUP-026,Lange Materials,Milan,Italy,Vienna,Austria,Road,DHL Freight,1305,3.41,71,Electronics,502.23,0.062,275.9,3885.9155,1.82,0.15223279234027037,False
+SHP-0350,2024-08-28,August,Q3,SUP-010,Richter Logistics,Zurich,Switzerland,Warsaw,Poland,Road,Rhenus Logistics,687,1.82,295,Finished Goods,136.29,0.062,77.52,262.7797,1.76,0.18307069572368279,False
+SHP-0055,2024-08-28,August,Q3,SUP-025,Peters Logistics,Copenhagen,Denmark,Munich,Germany,Road,DHL Freight,674,0.97,1381,Electronics,74.92,0.062,40.53,29.3483,1.85,0.16879142943304437,False
+SHP-0448,2024-08-29,August,Q3,SUP-018,Walter Logistics,Brussels,Belgium,Hamburg,Germany,Road,Rhenus Logistics,1757,23.98,481,Raw Materials,5054.08,0.062,2612.24,5430.8524,1.93,0.1456340346520162,False
+SHP-0328,2024-08-31,August,Q3,SUP-022,Mayer Industries,Lyon,France,Vienna,Austria,Road,Hellmann,2179,7.82,1078,Finished Goods,2176.24,0.062,1056.47,980.0278,2.06,0.21234537065423043,False
+SHP-0136,2024-08-31,August,Q3,SUP-030,Wagner GmbH,Prague,Czech Republic,Paris,France,Sea,CMA CGM,1986,12.78,1764,Electronics,832.47,0.008,203.05,115.1077,4.1,0.21024288971595062,False
+SHP-0969,2024-08-31,August,Q3,SUP-011,Klein Components,Lyon,France,Hamburg,Germany,Sea,MSC,4741,3.3,1012,Packaging,420.88,0.008,125.16,123.6759,3.36,0.13380333029034902,False
+SHP-0230,2024-08-31,August,Q3,SUP-013,Braun Electronics,Stockholm,Sweden,London,UK,Rail,CD Cargo,456,1.87,1781,Raw Materials,52.22,0.022,18.76,10.5334,2.78,0.1645105102025563,False
+SHP-0653,2024-08-31,August,Q3,SUP-010,Richter Logistics,Copenhagen,Denmark,Hamburg,Germany,Road,DHL Freight,1783,23.51,1056,Components,5782.8,0.062,2598.94,2461.1174,2.23,0.17058296031248965,False
+SHP-0859,2024-08-31,August,Q3,SUP-024,Werner Components,Frankfurt,Germany,Paris,France,Road,DB Schenker,849,24.68,449,Finished Goods,2358.91,0.062,1299.11,2893.3408,1.82,0.1388768814653546,False
+SHP-0203,2024-09-01,September,Q3,SUP-020,Maier Electronics,Amsterdam,Netherlands,Hamburg,Germany,Road,Hellmann,1898,4.25,1014,Packaging,982.28,0.062,500.12,493.215,1.96,0.21247177368639336,False
+SHP-0192,2024-09-02,September,Q3,SUP-030,Wagner GmbH,Zurich,Switzerland,Zurich,Switzerland,Road,DHL Freight,388,5.74,331,Finished Goods,282.98,0.062,138.08,417.1601,2.05,0.18914507341621473,False
+SHP-0146,2024-09-03,September,Q3,SUP-005,Koch Supplies,Brussels,Belgium,Berlin,Germany,Sea,Maersk,6567,21.92,1106,Raw Materials,4592.34,0.008,1151.59,1041.2206,3.99,0.05698270233549896,False
+SHP-0380,2024-09-04,September,Q3,SUP-030,Wagner GmbH,Copenhagen,Denmark,Warsaw,Poland,Rail,Rail Cargo Austria,1168,23.15,1719,Electronics,1707.44,0.022,594.86,346.05,2.87,0.18392587549348244,False
+SHP-0430,2024-09-04,September,Q3,SUP-014,Zimmermann GmbH,Barcelona,Spain,Copenhagen,Denmark,Rail,CD Cargo,2264,4.88,755,Packaging,728.52,0.022,243.06,321.9338,3.0,0.2117590316119482,False
+SHP-0998,2024-09-06,September,Q3,SUP-004,Fischer Industries,Vienna,Austria,Stuttgart,Germany,Road,DPD,2193,11.12,1720,Finished Goods,3143.25,0.062,1511.94,879.0349,2.08,0.21005242973475785,False
+SHP-0314,2024-09-06,September,Q3,SUP-024,Werner Components,Copenhagen,Denmark,Copenhagen,Denmark,Sea,CMA CGM,3048,16.4,1871,Packaging,1527.5,0.008,399.9,213.736,3.82,0.19043306967217222,False
+SHP-0024,2024-09-06,September,Q3,SUP-014,Zimmermann GmbH,Barcelona,Spain,Zurich,Switzerland,Air,Lufthansa Cargo,1901,4.29,1556,Raw Materials,6013.82,0.602,4909.48,3155.1928,1.22,0.11770994706872229,False
+SHP-0352,2024-09-06,September,Q3,SUP-011,Klein Components,Warsaw,Poland,Copenhagen,Denmark,Road,DPD,1082,8.65,975,Packaging,974.2,0.062,580.28,595.159,1.68,0.21828135003899496,False
+SHP-0060,2024-09-07,September,Q3,SUP-017,König Materials,Budapest,Hungary,Berlin,Germany,Road,DB Schenker,1934,3.09,1498,Components,787.84,0.062,370.52,247.3431,2.13,0.2120065455546467,False
+SHP-0335,2024-09-08,September,Q3,SUP-011,Klein Components,Vienna,Austria,Munich,Germany,Road,Rhenus Logistics,878,21.53,665,Raw Materials,2083.27,0.062,1172.01,1762.4211,1.78,0.1851533255629501,False
+SHP-0863,2024-09-08,September,Q3,SUP-030,Wagner GmbH,Barcelona,Spain,Zurich,Switzerland,Air,Lufthansa Cargo,3512,2.72,1229,Raw Materials,7446.96,0.602,5750.69,4679.1619,1.29,0.054544393103396316,False
+SHP-0069,2024-09-08,September,Q3,SUP-010,Richter Logistics,Berlin,Germany,Zurich,Switzerland,Air,FedEx,863,3.01,952,Packaging,2187.71,0.602,1563.77,1642.6155,1.4,0.1425943454507544,False
+SHP-0235,2024-09-08,September,Q3,SUP-001,Müller GmbH,Brussels,Belgium,Copenhagen,Denmark,Rail,CD Cargo,1911,6.09,1403,Electronics,858.58,0.022,256.04,182.4947,3.35,0.2206422296999967,False
+SHP-0224,2024-09-08,September,Q3,SUP-025,Peters Logistics,Lyon,France,Stockholm,Sweden,Sea,Hapag-Lloyd,7945,11.79,1525,Packaging,2531.32,0.008,749.37,491.3902,3.38,0.051207381933578544,False
+SHP-0727,2024-09-09,September,Q3,SUP-016,Lehmann Parts,Cologne,Germany,Copenhagen,Denmark,Road,DPD,1271,7.94,784,Raw Materials,1392.39,0.062,625.69,798.074,2.23,0.2200526930942338,False
+SHP-0319,2024-09-09,September,Q3,SUP-024,Werner Components,Copenhagen,Denmark,Stuttgart,Germany,Road,Hellmann,1855,22.1,1031,Packaging,4331.23,0.062,2541.72,2465.2958,1.7,0.18190246038961422,False
+SHP-0693,2024-09-10,September,Q3,SUP-028,Kramer Packaging,Brussels,Belgium,Munich,Germany,Air,FedEx,2749,9.86,1737,Packaging,23731.12,0.602,16317.29,9393.9493,1.45,0.03669453001206335,False
+SHP-0997,2024-09-10,September,Q3,SUP-021,Huber GmbH,Vienna,Austria,Amsterdam,Netherlands,Air,FedEx,2644,11.18,455,Components,23242.19,0.602,17795.07,39110.044,1.31,-0.01083330663386639,True
+SHP-0860,2024-09-11,September,Q3,SUP-029,Schneider Parts,Milan,Italy,Berlin,Germany,Road,Rhenus Logistics,1743,20.02,1841,Packaging,4810.85,0.062,2163.48,1175.1657,2.22,0.19480381815776937,False
+SHP-0524,2024-09-11,September,Q3,SUP-001,Müller GmbH,Brussels,Belgium,Berlin,Germany,Rail,CD Cargo,432,21.46,494,Components,647.68,0.022,203.96,412.8745,3.18,0.17375220725192214,False
+SHP-0600,2024-09-11,September,Q3,SUP-004,Fischer Industries,Berlin,Germany,Zurich,Switzerland,Rail,CD Cargo,525,4.82,479,Raw Materials,169.92,0.022,55.67,116.2213,3.05,0.18737460337307055,False
+SHP-0668,2024-09-11,September,Q3,SUP-010,Richter Logistics,Bucharest,Romania,London,UK,Road,DPD,756,16.07,638,Electronics,1473.54,0.062,753.23,1180.6113,1.96,0.2047984887304165,False
+SHP-0164,2024-09-12,September,Q3,SUP-004,Fischer Industries,Hamburg,Germany,Stockholm,Sweden,Road,DB Schenker,840,13.18,963,Finished Goods,1233.0,0.062,686.41,712.783,1.8,0.21522616056912736,False
+SHP-0519,2024-09-13,September,Q3,SUP-027,Fuchs Electronics,Zurich,Switzerland,Cologne,Germany,Air,DHL Express,4057,3.27,1169,Components,12610.42,0.602,7986.37,6831.7964,1.58,0.024546465973088516,False
+SHP-0978,2024-09-14,September,Q3,SUP-001,Müller GmbH,Vienna,Austria,Prague,Czech Republic,Road,Rhenus Logistics,946,20.57,983,Components,2439.42,0.062,1206.47,1227.3347,2.02,0.1957217851127092,False
+SHP-0698,2024-09-14,September,Q3,SUP-019,Schulz Components,Warsaw,Poland,Munich,Germany,Road,Hellmann,1924,12.57,699,Components,2581.69,0.062,1499.45,2145.1359,1.72,0.20984519138617141,False
+SHP-0025,2024-09-14,September,Q3,SUP-002,Schmidt Logistics,Munich,Germany,Vienna,Austria,Rail,Rail Cargo Austria,951,23.02,1793,Electronics,1536.04,0.022,481.62,268.6113,3.19,0.18255840489292718,False
+SHP-0894,2024-09-14,September,Q3,SUP-015,Krause Supplies,Bucharest,Romania,Copenhagen,Denmark,Rail,Rail Cargo Austria,2161,7.53,1941,Raw Materials,1213.72,0.022,357.99,184.4359,3.39,0.2218360649364023,False
+SHP-0697,2024-09-15,September,Q3,SUP-023,Herrmann Supplies,Munich,Germany,Berlin,Germany,Road,Hellmann,426,15.68,320,Electronics,842.74,0.062,414.14,1294.1875,2.03,0.18708504940841136,False
+SHP-0733,2024-09-15,September,Q3,SUP-027,Fuchs Electronics,Lyon,France,Paris,France,Road,DB Schenker,343,4.7,788,Packaging,208.24,0.062,99.95,126.8401,2.08,0.18248308564778015,False
+SHP-0751,2024-09-15,September,Q3,SUP-027,Fuchs Electronics,Berlin,Germany,Copenhagen,Denmark,Road,DPD,2317,16.09,1540,Electronics,4002.56,0.062,2311.39,1500.9026,1.73,0.19218961505866666,False
+SHP-0205,2024-09-15,September,Q3,SUP-004,Fischer Industries,Munich,Germany,Warsaw,Poland,Rail,DB Cargo,945,5.45,954,Packaging,398.86,0.022,113.31,118.7736,3.52,0.21030190086743977,False
+SHP-0486,2024-09-15,September,Q3,SUP-006,Bauer Electronics,Warsaw,Poland,Brussels,Belgium,Road,DPD,1054,8.77,1961,Raw Materials,1142.48,0.062,573.1,292.2489,1.99,0.22066255381506217,False
+SHP-0626,2024-09-16,September,Q3,SUP-005,Koch Supplies,Hamburg,Germany,Stockholm,Sweden,Rail,Rail Cargo Austria,1602,8.62,1983,Finished Goods,905.7,0.022,303.8,153.2022,2.98,0.22380165229670057,False
+SHP-0438,2024-09-16,September,Q3,SUP-001,Müller GmbH,Brussels,Belgium,Stuttgart,Germany,Road,Hellmann,696,3.11,289,Raw Materials,247.28,0.062,134.2,464.3599,1.84,0.19529550525761163,False
+SHP-0041,2024-09-16,September,Q3,SUP-011,Klein Components,Cologne,Germany,Stockholm,Sweden,Road,DB Schenker,2000,8.08,1185,Packaging,2053.93,0.062,1001.92,845.5021,2.05,0.21359385059572128,False
+SHP-0184,2024-09-16,September,Q3,SUP-024,Werner Components,Vienna,Austria,Vienna,Austria,Road,DHL Freight,605,20.79,1720,Raw Materials,1418.7,0.062,779.83,453.3895,1.82,0.1983110774186509,False
+SHP-0662,2024-09-16,September,Q3,SUP-016,Lehmann Parts,Lyon,France,Brussels,Belgium,Road,DPD,1476,1.87,1313,Raw Materials,378.0,0.062,171.13,130.3351,2.21,0.20091693967212,False
+SHP-0142,2024-09-16,September,Q3,SUP-005,Koch Supplies,Frankfurt,Germany,Munich,Germany,Road,DB Schenker,122,19.39,1315,Finished Goods,315.92,0.062,146.67,111.5361,2.15,0.14484429362904666,False
+SHP-0282,2024-09-16,September,Q3,SUP-002,Schmidt Logistics,Munich,Germany,Copenhagen,Denmark,Road,DHL Freight,2583,7.52,873,Finished Goods,2277.46,0.062,1204.3,1379.496,1.89,0.18813941247283694,False
+SHP-0010,2024-09-17,September,Q3,SUP-013,Braun Electronics,Bucharest,Romania,Hamburg,Germany,Road,Rhenus Logistics,635,12.59,377,Finished Goods,859.44,0.062,495.67,1314.7745,1.73,0.19608065897051985,False
+SHP-0363,2024-09-18,September,Q3,SUP-027,Fuchs Electronics,Lyon,France,Stuttgart,Germany,Road,DPD,880,2.34,985,Raw Materials,257.8,0.062,127.67,129.6142,2.02,0.19427702156637033,False
+SHP-0913,2024-09-18,September,Q3,SUP-011,Klein Components,Copenhagen,Denmark,Amsterdam,Netherlands,Road,DPD,587,10.96,624,Components,718.58,0.062,398.88,639.2308,1.8,0.20044318751178103,False
+SHP-0884,2024-09-18,September,Q3,SUP-017,König Materials,Bucharest,Romania,Vienna,Austria,Rail,Rail Cargo Austria,831,5.64,125,Packaging,283.27,0.022,103.11,824.88,2.75,0.2022851176310136,False
+SHP-0387,2024-09-18,September,Q3,SUP-024,Werner Components,Barcelona,Spain,London,UK,Road,Rhenus Logistics,1639,19.72,831,Components,3351.41,0.062,2003.91,2411.444,1.67,0.19509403549076582,False
+SHP-0435,2024-09-18,September,Q3,SUP-007,Hoffmann Parts,Munich,Germany,Copenhagen,Denmark,Sea,MSC,3475,13.14,786,Electronics,1441.36,0.008,365.29,464.7455,3.95,0.18367330082407496,False
+SHP-0404,2024-09-19,September,Q3,SUP-007,Hoffmann Parts,Copenhagen,Denmark,Prague,Czech Republic,Sea,Maersk,2839,3.99,447,Packaging,373.96,0.008,90.62,202.7293,4.13,0.18370881640790443,False
+SHP-0147,2024-09-19,September,Q3,SUP-003,Weber Components,Warsaw,Poland,Munich,Germany,Rail,CD Cargo,2012,4.11,1722,Raw Materials,650.14,0.022,181.93,105.6504,3.57,0.21385392426636202,False
+SHP-0805,2024-09-19,September,Q3,SUP-027,Fuchs Electronics,Hamburg,Germany,Amsterdam,Netherlands,Sea,MSC,2921,24.74,1531,Components,1990.79,0.008,578.12,377.6094,3.44,0.14047666779193113,False
+SHP-0711,2024-09-19,September,Q3,SUP-021,Huber GmbH,Copenhagen,Denmark,Cologne,Germany,Road,DB Schenker,2379,8.87,1511,Components,2644.34,0.062,1308.31,865.857,2.02,0.20382267582765273,False
+SHP-0965,2024-09-19,September,Q3,SUP-014,Zimmermann GmbH,Berlin,Germany,Amsterdam,Netherlands,Road,Rhenus Logistics,1641,21.2,1086,Raw Materials,4402.89,0.062,2156.93,1986.1234,2.04,0.18784162405893073,False
+SHP-0827,2024-09-19,September,Q3,SUP-024,Werner Components,Warsaw,Poland,Berlin,Germany,Road,DB Schenker,1677,3.14,1329,Finished Goods,655.93,0.062,326.48,245.6584,2.01,0.2143089619901084,False
+SHP-0382,2024-09-19,September,Q3,SUP-005,Koch Supplies,Copenhagen,Denmark,Vienna,Austria,Sea,MSC,7315,7.82,1559,Packaging,1620.29,0.008,457.63,293.5407,3.54,0.08676240108235345,False
+SHP-0152,2024-09-20,September,Q3,SUP-020,Maier Electronics,Barcelona,Spain,Berlin,Germany,Sea,CMA CGM,6859,14.59,1309,Packaging,2938.45,0.008,800.58,611.5966,3.67,0.09237292933920782,False
+SHP-0390,2024-09-20,September,Q3,SUP-022,Mayer Industries,Frankfurt,Germany,Stuttgart,Germany,Road,DB Schenker,119,3.42,316,Finished Goods,49.67,0.062,25.23,79.8418,1.97,0.14566198726899104,False
+SHP-0613,2024-09-20,September,Q3,SUP-020,Maier Electronics,Budapest,Hungary,Stockholm,Sweden,Road,Rhenus Logistics,2037,23.66,798,Finished Goods,5108.46,0.062,2988.12,3744.5113,1.71,0.15078541481475644,False
+SHP-0875,2024-09-20,September,Q3,SUP-016,Lehmann Parts,Warsaw,Poland,Berlin,Germany,Road,DB Schenker,2380,16.43,877,Electronics,4871.15,0.062,2424.41,2764.4356,2.01,0.18848248956380892,False
+SHP-0901,2024-09-20,September,Q3,SUP-030,Wagner GmbH,Vienna,Austria,Prague,Czech Republic,Sea,Hapag-Lloyd,1946,20.73,1787,Electronics,1352.72,0.008,322.72,180.5932,4.19,0.19976517974700259,False
+SHP-0899,2024-09-20,September,Q3,SUP-006,Bauer Electronics,Frankfurt,Germany,Paris,France,Road,DHL Freight,599,9.16,814,Raw Materials,634.54,0.062,340.18,417.9115,1.87,0.2053597853349413,False
+SHP-0249,2024-09-22,September,Q3,SUP-009,Hartmann Packaging,Amsterdam,Netherlands,Brussels,Belgium,Air,UPS Air,3670,14.17,851,Finished Goods,43484.28,0.602,31306.35,36787.7203,1.39,-0.022533128171424277,True
+SHP-0880,2024-09-22,September,Q3,SUP-026,Lange Materials,Milan,Italy,Amsterdam,Netherlands,Road,DHL Freight,954,21.01,1398,Packaging,2194.14,0.062,1242.7,888.9127,1.77,0.19341827211419155,False
+SHP-0995,2024-09-22,September,Q3,SUP-020,Maier Electronics,Hamburg,Germany,Brussels,Belgium,Road,DB Schenker,966,13.04,1890,Electronics,1450.33,0.062,780.99,413.2222,1.86,0.21615522984956603,False
+SHP-0295,2024-09-23,September,Q3,SUP-003,Weber Components,Munich,Germany,Prague,Czech Republic,Road,DHL Freight,1909,10.62,1239,Finished Goods,2613.76,0.062,1256.96,1014.4956,2.08,0.21290822530911696,False
+SHP-0620,2024-09-23,September,Q3,SUP-007,Hoffmann Parts,Frankfurt,Germany,Berlin,Germany,Road,DPD,509,16.29,1661,Components,1041.49,0.062,514.08,309.5003,2.03,0.20393604030164825,False
+SHP-0251,2024-09-23,September,Q3,SUP-010,Richter Logistics,Budapest,Hungary,Amsterdam,Netherlands,Road,DPD,2161,12.33,976,Electronics,3410.36,0.062,1652.0,1692.623,2.06,0.2111543701459888,False
+SHP-0854,2024-09-23,September,Q3,SUP-017,König Materials,Hamburg,Germany,London,UK,Sea,CMA CGM,7375,24.68,1600,Finished Goods,5437.4,0.008,1456.12,910.075,3.73,0.007600787258447372,False
+SHP-0952,2024-09-24,September,Q3,SUP-030,Wagner GmbH,Warsaw,Poland,Munich,Germany,Road,DB Schenker,956,9.75,164,Components,1085.1,0.062,577.9,3523.7805,1.88,0.18171598354597007,False
+SHP-0541,2024-09-24,September,Q3,SUP-024,Werner Components,Munich,Germany,Amsterdam,Netherlands,Road,DHL Freight,1818,3.34,1267,Raw Materials,769.54,0.062,376.47,297.135,2.04,0.21513890516553447,False
+SHP-0597,2024-09-24,September,Q3,SUP-007,Hoffmann Parts,Berlin,Germany,Zurich,Switzerland,Road,Hellmann,1500,11.54,127,Packaging,2146.08,0.062,1073.22,8450.5512,2.0,0.16129624889546657,False
+SHP-0225,2024-09-25,September,Q3,SUP-030,Wagner GmbH,Barcelona,Spain,Zurich,Switzerland,Road,DHL Freight,767,1.33,1615,Components,128.59,0.062,63.25,39.1641,2.03,0.17713420923182138,False
+SHP-0458,2024-09-25,September,Q3,SUP-002,Schmidt Logistics,Hamburg,Germany,Copenhagen,Denmark,Road,Rhenus Logistics,681,19.24,222,Raw Materials,1628.0,0.062,812.35,3659.2342,2.0,0.16284282729226462,False
+SHP-0497,2024-09-25,September,Q3,SUP-021,Huber GmbH,Prague,Czech Republic,Brussels,Belgium,Sea,Maersk,1988,6.53,1452,Electronics,381.28,0.008,103.85,71.522,3.67,0.2112461682844095,False
+SHP-0972,2024-09-25,September,Q3,SUP-010,Richter Logistics,Zurich,Switzerland,Warsaw,Poland,Road,Rhenus Logistics,1370,5.75,1882,Raw Materials,818.75,0.062,488.4,259.5112,1.68,0.22383578485905836,False
+SHP-0130,2024-09-25,September,Q3,SUP-008,Schroeder Materials,Copenhagen,Denmark,Vienna,Austria,Road,DB Schenker,1752,2.43,1645,Electronics,468.21,0.062,263.96,160.462,1.77,0.20398184135476782,False
+SHP-0540,2024-09-25,September,Q3,SUP-005,Koch Supplies,Prague,Czech Republic,Paris,France,Rail,Rail Cargo Austria,1616,8.1,1733,Packaging,1018.47,0.022,287.97,166.1685,3.54,0.22214227050782498,False
+SHP-0692,2024-09-26,September,Q3,SUP-019,Schulz Components,Cologne,Germany,Berlin,Germany,Air,DHL Express,2832,11.16,509,Packaging,26817.2,0.602,19026.28,37379.725,1.41,-0.00902329854441597,True
+SHP-0939,2024-09-28,September,Q3,SUP-020,Maier Electronics,Berlin,Germany,Stuttgart,Germany,Road,DPD,275,8.7,1416,Finished Goods,256.97,0.062,148.34,104.7599,1.73,0.18238527226178597,False
+SHP-1000,2024-09-28,September,Q3,SUP-014,Zimmermann GmbH,Vienna,Austria,Vienna,Austria,Sea,MSC,1611,9.13,929,Raw Materials,482.16,0.008,117.67,126.6631,4.1,0.21212681988152504,False
+SHP-0217,2024-09-28,September,Q3,SUP-018,Walter Logistics,Copenhagen,Denmark,London,UK,Rail,CD Cargo,1326,3.79,211,Raw Materials,333.87,0.022,110.56,523.981,3.02,0.21001023647653988,False
+SHP-0897,2024-09-29,September,Q3,SUP-016,Lehmann Parts,Milan,Italy,Zurich,Switzerland,Sea,Maersk,4352,17.6,1752,Components,2084.28,0.008,612.76,349.7489,3.4,0.15489507936937685,False
+SHP-0543,2024-09-29,September,Q3,SUP-007,Hoffmann Parts,Prague,Czech Republic,Munich,Germany,Road,DPD,2281,8.32,372,Electronics,2122.03,0.062,1176.63,3162.9839,1.8,0.19027320452463364,False
+SHP-0465,2024-09-29,September,Q3,SUP-025,Peters Logistics,Brussels,Belgium,Munich,Germany,Sea,CMA CGM,4577,20.32,329,Electronics,2428.93,0.008,744.04,2261.5198,3.26,0.1348321719165123,False
+SHP-0461,2024-09-30,September,Q3,SUP-014,Zimmermann GmbH,Milan,Italy,Zurich,Switzerland,Sea,Hapag-Lloyd,4328,8.09,233,Raw Materials,964.42,0.008,280.11,1202.1888,3.44,0.15298840689072535,False
+SHP-0400,2024-09-30,September,Q3,SUP-001,Müller GmbH,Stockholm,Sweden,Zurich,Switzerland,Road,DHL Freight,693,0.64,1485,Raw Materials,54.59,0.062,27.5,18.5185,1.99,0.1556217894653098,False
+SHP-0535,2024-10-01,October,Q4,SUP-016,Lehmann Parts,Berlin,Germany,Zurich,Switzerland,Rail,DB Cargo,2424,22.45,1570,Finished Goods,3710.98,0.022,1197.21,762.5541,3.1,0.18062349010472017,False
+SHP-0813,2024-10-01,October,Q4,SUP-013,Braun Electronics,Warsaw,Poland,Cologne,Germany,Road,DB Schenker,666,10.75,472,Packaging,963.16,0.062,443.89,940.4449,2.17,0.19933897264255462,False
+SHP-0739,2024-10-02,October,Q4,SUP-029,Schneider Parts,Vienna,Austria,Cologne,Germany,Road,DHL Freight,920,8.7,487,Finished Goods,972.23,0.062,496.25,1018.9938,1.96,0.21118684993564363,False
+SHP-0649,2024-10-02,October,Q4,SUP-010,Richter Logistics,Warsaw,Poland,Prague,Czech Republic,Air,UPS Air,3468,0.61,1082,Raw Materials,1643.88,0.602,1273.52,1177.0055,1.29,0.08618972238901701,False
+SHP-0216,2024-10-02,October,Q4,SUP-010,Richter Logistics,Stockholm,Sweden,Stuttgart,Germany,Air,UPS Air,4043,12.1,345,Electronics,46042.47,0.602,29450.02,85362.3768,1.56,-0.09070734084796461,True
+SHP-0501,2024-10-02,October,Q4,SUP-016,Lehmann Parts,Hamburg,Germany,Paris,France,Road,DHL Freight,1473,5.69,339,Components,1042.89,0.062,519.64,1532.8614,2.01,0.21297258712663497,False
+SHP-0599,2024-10-03,October,Q4,SUP-017,König Materials,Cologne,Germany,Vienna,Austria,Road,DHL Freight,2425,12.93,616,Packaging,3942.48,0.062,1944.03,3155.8929,2.03,0.18962854028308174,False
+SHP-0934,2024-10-04,October,Q4,SUP-001,Müller GmbH,Hamburg,Germany,Copenhagen,Denmark,Road,Rhenus Logistics,1912,18.54,335,Finished Goods,3724.17,0.062,2197.81,6560.6269,1.69,0.17032664923424634,False
+SHP-0157,2024-10-05,October,Q4,SUP-011,Klein Components,Vienna,Austria,Brussels,Belgium,Road,DHL Freight,577,12.1,781,Raw Materials,760.17,0.062,432.87,554.251,1.76,0.2072217993638958,False
+SHP-0552,2024-10-05,October,Q4,SUP-026,Lange Materials,Copenhagen,Denmark,Vienna,Austria,Road,Hellmann,1144,17.51,1956,Components,2099.38,0.062,1241.95,634.9438,1.69,0.20843478002023874,False
+SHP-0804,2024-10-05,October,Q4,SUP-023,Herrmann Supplies,Berlin,Germany,Warsaw,Poland,Air,UPS Air,879,22.85,759,Components,15955.05,0.602,12091.26,15930.5138,1.32,0.011119625463646754,False
+SHP-0389,2024-10-06,October,Q4,SUP-030,Wagner GmbH,Bucharest,Romania,Copenhagen,Denmark,Sea,Hapag-Lloyd,3281,18.59,652,Packaging,2084.68,0.008,487.95,748.3896,4.27,0.17750160729117015,False
+SHP-0551,2024-10-07,October,Q4,SUP-014,Zimmermann GmbH,Amsterdam,Netherlands,Vienna,Austria,Road,Hellmann,2320,4.4,1716,Components,1166.42,0.062,632.9,368.8228,1.84,0.2066029216838272,False
+SHP-0080,2024-10-08,October,Q4,SUP-022,Mayer Industries,Stockholm,Sweden,Warsaw,Poland,Air,UPS Air,1117,1.4,1632,Finished Goods,1258.76,0.602,941.41,576.8444,1.34,0.16090615758458765,False
+SHP-0181,2024-10-08,October,Q4,SUP-013,Braun Electronics,Milan,Italy,Amsterdam,Netherlands,Air,UPS Air,3473,7.35,248,Raw Materials,19216.31,0.602,15366.98,61963.629,1.25,-0.05588574576854821,True
+SHP-0374,2024-10-08,October,Q4,SUP-013,Braun Electronics,Copenhagen,Denmark,Berlin,Germany,Rail,PKP Cargo,817,0.5,1355,Finished Goods,32.57,0.022,8.99,6.6347,3.62,0.143420594514939,False
+SHP-0405,2024-10-08,October,Q4,SUP-022,Mayer Industries,Munich,Germany,Warsaw,Poland,Air,Lufthansa Cargo,2791,11.8,563,Packaging,29435.56,0.602,19826.15,35215.1865,1.48,0.000913873057279968,False
+SHP-0392,2024-10-08,October,Q4,SUP-027,Fuchs Electronics,Vienna,Austria,Amsterdam,Netherlands,Rail,DB Cargo,1710,9.27,1116,Finished Goods,1261.74,0.022,348.74,312.491,3.62,0.22454902955350292,False
+SHP-0885,2024-10-09,October,Q4,SUP-010,Richter Logistics,Prague,Czech Republic,Stuttgart,Germany,Sea,Maersk,4243,5.79,914,Finished Goods,787.66,0.008,196.54,215.0328,4.01,0.158097849464793,False
+SHP-0811,2024-10-10,October,Q4,SUP-003,Weber Components,Warsaw,Poland,Cologne,Germany,Sea,Maersk,7292,4.85,457,Components,910.38,0.008,282.93,619.1028,3.22,0.07464493380639003,False
+SHP-0896,2024-10-10,October,Q4,SUP-002,Schmidt Logistics,Frankfurt,Germany,Stockholm,Sweden,Road,DB Schenker,484,23.27,1091,Components,1320.7,0.062,698.29,640.0458,1.89,0.17491167223942722,False
+SHP-0951,2024-10-10,October,Q4,SUP-027,Fuchs Electronics,Copenhagen,Denmark,Zurich,Switzerland,Rail,Rail Cargo Austria,1578,17.93,1502,Components,1981.66,0.022,622.46,414.4208,3.18,0.2148154243280621,False
+SHP-0696,2024-10-12,October,Q4,SUP-024,Werner Components,Brussels,Belgium,Cologne,Germany,Road,Hellmann,1915,1.94,775,Finished Goods,441.92,0.062,230.34,297.2129,1.92,0.20177034272165156,False
+SHP-0510,2024-10-12,October,Q4,SUP-030,Wagner GmbH,Warsaw,Poland,Paris,France,Road,DHL Freight,828,13.56,348,Raw Materials,1484.56,0.062,696.12,2000.3448,2.13,0.20107581426743038,False
+SHP-0348,2024-10-12,October,Q4,SUP-010,Richter Logistics,Warsaw,Poland,Warsaw,Poland,Sea,MSC,2286,4.94,1535,Raw Materials,363.27,0.008,90.34,58.8534,4.02,0.20082578467064344,False
+SHP-0745,2024-10-13,October,Q4,SUP-022,Mayer Industries,Milan,Italy,London,UK,Sea,Hapag-Lloyd,5086,13.21,1353,Components,2066.56,0.008,537.49,397.2579,3.84,0.1410622694226223,False
+SHP-0642,2024-10-13,October,Q4,SUP-017,König Materials,Amsterdam,Netherlands,Warsaw,Poland,Road,DB Schenker,852,15.53,288,Electronics,1785.96,0.062,820.36,2848.4722,2.18,0.19218876827805503,False
+SHP-0253,2024-10-13,October,Q4,SUP-006,Bauer Electronics,Barcelona,Spain,Stuttgart,Germany,Road,DB Schenker,2169,10.95,427,Components,2768.88,0.062,1472.53,3448.548,1.88,0.19826669070864444,False
+SHP-0188,2024-10-14,October,Q4,SUP-023,Herrmann Supplies,Berlin,Germany,Brussels,Belgium,Road,Rhenus Logistics,2371,8.46,404,Finished Goods,2272.55,0.062,1243.64,3078.3168,1.83,0.1869670545557876,False
+SHP-0631,2024-10-14,October,Q4,SUP-012,Wolf Industries,Bucharest,Romania,Munich,Germany,Rail,PKP Cargo,2326,2.65,956,Packaging,420.55,0.022,135.61,141.8515,3.1,0.2009345814928747,False
+SHP-0974,2024-10-14,October,Q4,SUP-030,Wagner GmbH,Stockholm,Sweden,Warsaw,Poland,Road,DB Schenker,1111,19.69,1312,Raw Materials,2757.34,0.062,1356.29,1033.7576,2.03,0.19807637647711784,False
+SHP-0864,2024-10-14,October,Q4,SUP-013,Braun Electronics,Stockholm,Sweden,Zurich,Switzerland,Sea,CMA CGM,5392,24.17,286,Electronics,3585.49,0.008,1042.6,3645.4545,3.44,0.06318987778496077,False
+SHP-0244,2024-10-15,October,Q4,SUP-027,Fuchs Electronics,Stockholm,Sweden,Paris,France,Road,Rhenus Logistics,1177,5.4,1539,Packaging,774.16,0.062,394.06,256.0494,1.96,0.21938855113488653,False
+SHP-0292,2024-10-15,October,Q4,SUP-001,Müller GmbH,Bucharest,Romania,Hamburg,Germany,Road,DB Schenker,1383,19.72,1060,Finished Goods,3362.76,0.062,1690.91,1595.1981,1.99,0.20053940533927256,False
+SHP-0710,2024-10-15,October,Q4,SUP-015,Krause Supplies,Stockholm,Sweden,Amsterdam,Netherlands,Road,DB Schenker,808,15.21,1307,Components,1612.35,0.062,761.96,582.9839,2.12,0.21325212319936931,False
+SHP-0788,2024-10-16,October,Q4,SUP-023,Herrmann Supplies,Budapest,Hungary,Warsaw,Poland,Rail,DB Cargo,1601,24.1,980,Components,2427.24,0.022,848.85,866.1735,2.86,0.1778376179966492,False
+SHP-0122,2024-10-16,October,Q4,SUP-012,Wolf Industries,Hamburg,Germany,Stuttgart,Germany,Road,DHL Freight,140,16.6,112,Finished Goods,290.02,0.062,144.09,1286.5179,2.01,0.13402229114498315,False
+SHP-0956,2024-10-16,October,Q4,SUP-008,Schroeder Materials,Brussels,Belgium,Cologne,Germany,Rail,PKP Cargo,2165,1.6,1982,Electronics,228.99,0.022,76.21,38.4511,3.0,0.1908456232348873,False
+SHP-0296,2024-10-17,October,Q4,SUP-005,Koch Supplies,Stockholm,Sweden,Cologne,Germany,Sea,CMA CGM,7569,2.03,584,Components,424.55,0.008,122.92,210.4795,3.45,0.037917203056772264,False
+SHP-0999,2024-10-17,October,Q4,SUP-004,Fischer Industries,Stockholm,Sweden,London,UK,Road,DPD,656,9.15,1097,Finished Goods,804.44,0.062,372.15,339.2434,2.16,0.2074323122160543,False
+SHP-0199,2024-10-17,October,Q4,SUP-024,Werner Components,Budapest,Hungary,Copenhagen,Denmark,Road,Rhenus Logistics,1114,17.02,1887,Components,2518.33,0.062,1175.54,622.9677,2.14,0.2107472973705018,False
+SHP-0772,2024-10-18,October,Q4,SUP-007,Hoffmann Parts,Stockholm,Sweden,Cologne,Germany,Road,Hellmann,1109,12.76,1208,Finished Goods,1779.53,0.062,877.35,726.2831,2.03,0.21736002619658829,False
+SHP-0830,2024-10-18,October,Q4,SUP-016,Lehmann Parts,Cologne,Germany,Stockholm,Sweden,Rail,CD Cargo,804,4.7,1476,Packaging,302.72,0.022,83.13,56.3211,3.64,0.19792970399142507,False
+SHP-0799,2024-10-19,October,Q4,SUP-010,Richter Logistics,Copenhagen,Denmark,Prague,Czech Republic,Road,DHL Freight,1837,4.35,1589,Raw Materials,839.46,0.062,495.44,311.7936,1.69,0.21508574729809488,False
+SHP-0678,2024-10-19,October,Q4,SUP-027,Fuchs Electronics,Berlin,Germany,Hamburg,Germany,Road,Hellmann,204,18.49,1994,Raw Materials,497.31,0.062,233.86,117.2818,2.13,0.16122606435536374,False
+SHP-0704,2024-10-19,October,Q4,SUP-019,Schulz Components,Hamburg,Germany,Brussels,Belgium,Air,FedEx,1057,4.92,243,Electronics,4417.87,0.602,3130.66,12883.3745,1.41,0.06243696056744341,False
+SHP-0985,2024-10-19,October,Q4,SUP-027,Fuchs Electronics,Budapest,Hungary,Paris,France,Road,Rhenus Logistics,1405,24.82,1312,Electronics,4048.27,0.062,2162.07,1647.9192,1.87,0.1463474111446117,False
+SHP-0173,2024-10-19,October,Q4,SUP-002,Schmidt Logistics,Brussels,Belgium,Zurich,Switzerland,Road,DPD,524,10.71,643,Components,699.14,0.062,347.95,541.1353,2.01,0.20147366785019366,False
+SHP-0753,2024-10-19,October,Q4,SUP-028,Kramer Packaging,Warsaw,Poland,Stockholm,Sweden,Road,DHL Freight,1685,15.94,1195,Packaging,2859.29,0.062,1665.25,1393.5146,1.72,0.21029048883519152,False
+SHP-0120,2024-10-20,October,Q4,SUP-012,Wolf Industries,Cologne,Germany,Copenhagen,Denmark,Road,Hellmann,2306,6.04,1726,Finished Goods,1909.33,0.062,863.55,500.3187,2.21,0.21258747748371498,False
+SHP-0869,2024-10-20,October,Q4,SUP-017,König Materials,Cologne,Germany,Munich,Germany,Air,Lufthansa Cargo,3956,12.22,821,Raw Materials,38520.67,0.602,29102.08,35447.1133,1.32,-0.032146426596612376,True
+SHP-0399,2024-10-21,October,Q4,SUP-026,Lange Materials,Brussels,Belgium,Brussels,Belgium,Road,Rhenus Logistics,338,20.63,878,Raw Materials,824.48,0.062,432.32,492.3918,1.91,0.18003114902182688,False
+SHP-0119,2024-10-22,October,Q4,SUP-020,Maier Electronics,Vienna,Austria,Paris,France,Road,DPD,1065,12.93,271,Finished Goods,1515.75,0.062,853.77,3150.4428,1.78,0.19350660843306888,False
+SHP-0086,2024-10-23,October,Q4,SUP-024,Werner Components,Vienna,Austria,Warsaw,Poland,Sea,CMA CGM,5914,24.97,1041,Raw Materials,4359.14,0.008,1181.38,1134.8511,3.69,0.05126901058454847,False
+SHP-0722,2024-10-23,October,Q4,SUP-004,Fischer Industries,Copenhagen,Denmark,London,UK,Rail,CD Cargo,1444,15.1,1101,Packaging,1480.37,0.022,479.7,435.6948,3.09,0.22242674782069644,False
+SHP-0590,2024-10-23,October,Q4,SUP-022,Mayer Industries,Barcelona,Spain,Stuttgart,Germany,Air,Lufthansa Cargo,994,6.21,1389,Components,4682.67,0.602,3715.99,2675.2988,1.26,0.1263580319925211,False
+SHP-0615,2024-10-24,October,Q4,SUP-018,Walter Logistics,Cologne,Germany,Zurich,Switzerland,Rail,PKP Cargo,1323,21.84,706,Raw Materials,2180.9,0.022,635.68,900.3966,3.43,0.19237691894429587,False
+SHP-0800,2024-10-25,October,Q4,SUP-015,Krause Supplies,Milan,Italy,Paris,France,Road,Rhenus Logistics,2559,1.51,1007,Components,453.41,0.062,239.57,237.9047,1.89,0.1767524771270621,False
+SHP-0139,2024-10-25,October,Q4,SUP-009,Hartmann Packaging,Berlin,Germany,Paris,France,Road,Rhenus Logistics,1762,16.76,1406,Packaging,3709.64,0.062,1830.93,1302.2262,2.03,0.20928847494561836,False
+SHP-0437,2024-10-25,October,Q4,SUP-018,Walter Logistics,Vienna,Austria,Stockholm,Sweden,Rail,CD Cargo,1448,9.03,981,Finished Goods,1042.43,0.022,287.66,293.2314,3.62,0.22596695405149936,False
+SHP-0714,2024-10-26,October,Q4,SUP-022,Mayer Industries,Brussels,Belgium,Paris,France,Road,DB Schenker,2224,2.5,997,Packaging,715.34,0.062,344.72,345.7573,2.08,0.20339203271894135,False
+SHP-0429,2024-10-26,October,Q4,SUP-004,Fischer Industries,Berlin,Germany,London,UK,Sea,Hapag-Lloyd,5801,6.71,614,Packaging,1120.67,0.008,311.4,507.1661,3.6,0.12532411094807577,False
+SHP-0051,2024-10-26,October,Q4,SUP-007,Hoffmann Parts,Copenhagen,Denmark,London,UK,Air,UPS Air,943,23.68,829,Electronics,20493.06,0.602,13442.8,16215.6815,1.52,0.007510984780830454,False
+SHP-0721,2024-10-26,October,Q4,SUP-016,Lehmann Parts,Hamburg,Germany,Warsaw,Poland,Rail,PKP Cargo,1629,6.44,154,Electronics,807.9,0.022,230.8,1498.7013,3.5,0.21216372798420352,False
+SHP-0379,2024-10-28,October,Q4,SUP-004,Fischer Industries,Zurich,Switzerland,Amsterdam,Netherlands,Sea,Maersk,2843,23.93,1557,Finished Goods,1737.5,0.008,544.26,349.5568,3.19,0.15953996876083215,False
+SHP-0332,2024-10-28,October,Q4,SUP-014,Zimmermann GmbH,Berlin,Germany,Stuttgart,Germany,Rail,PKP Cargo,197,14.78,256,Finished Goods,207.65,0.022,64.06,250.2344,3.24,0.1672979775286182,False
+SHP-0412,2024-10-28,October,Q4,SUP-012,Wolf Industries,Stockholm,Sweden,Hamburg,Germany,Air,UPS Air,1845,18.46,235,Raw Materials,28959.65,0.602,20503.34,87248.2553,1.41,-0.06704898740944554,True
+SHP-0705,2024-10-29,October,Q4,SUP-010,Richter Logistics,Cologne,Germany,London,UK,Road,Rhenus Logistics,890,23.26,216,Components,2226.14,0.062,1283.49,5942.0833,1.73,0.13340592924541517,False
+SHP-0607,2024-10-29,October,Q4,SUP-028,Kramer Packaging,Milan,Italy,Amsterdam,Netherlands,Road,DB Schenker,2194,12.1,1557,Packaging,3405.52,0.062,1645.94,1057.1227,2.07,0.2139997103819779,False
+SHP-0608,2024-10-29,October,Q4,SUP-011,Klein Components,Copenhagen,Denmark,Vienna,Austria,Road,Hellmann,413,23.68,1013,Electronics,1013.11,0.062,606.35,598.5686,1.67,0.1676100028726208,False
+SHP-0866,2024-10-29,October,Q4,SUP-019,Schulz Components,Hamburg,Germany,Munich,Germany,Road,DB Schenker,523,13.62,797,Finished Goods,808.54,0.062,441.64,554.128,1.83,0.2031693822839688,False
+SHP-0588,2024-10-30,October,Q4,SUP-002,Schmidt Logistics,Prague,Czech Republic,Berlin,Germany,Air,UPS Air,2183,6.34,680,Finished Goods,11907.31,0.602,8331.81,12252.6618,1.43,0.07705627280341387,False
+SHP-0420,2024-10-30,October,Q4,SUP-008,Schroeder Materials,Munich,Germany,Stuttgart,Germany,Rail,PKP Cargo,129,4.45,390,Packaging,35.93,0.022,12.63,32.3846,2.84,0.1432074231935312,False
+SHP-0837,2024-10-30,October,Q4,SUP-007,Hoffmann Parts,Berlin,Germany,Cologne,Germany,Road,Rhenus Logistics,274,13.95,1534,Raw Materials,400.63,0.062,236.98,154.485,1.69,0.1846797558833725,False
+SHP-0602,2024-10-30,October,Q4,SUP-029,Schneider Parts,Amsterdam,Netherlands,Stockholm,Sweden,Rail,Rail Cargo Austria,1989,14.7,717,Electronics,2155.27,0.022,643.24,897.1269,3.35,0.21816515415513926,False
+SHP-0865,2024-10-30,October,Q4,SUP-004,Fischer Industries,Frankfurt,Germany,Paris,France,Air,FedEx,4189,23.46,310,Components,85358.18,0.602,59160.91,190841.6452,1.44,-0.1780317325774755,True
+SHP-0280,2024-10-31,October,Q4,SUP-004,Fischer Industries,Amsterdam,Netherlands,Amsterdam,Netherlands,Sea,Hapag-Lloyd,1754,2.24,320,Finished Goods,133.21,0.008,31.43,98.2188,4.24,0.19415329824955735,False
+SHP-0247,2024-10-31,October,Q4,SUP-002,Schmidt Logistics,Bucharest,Romania,Stockholm,Sweden,Rail,PKP Cargo,690,16.14,1411,Packaging,720.68,0.022,245.01,173.6428,2.94,0.20430906699484652,False
+SHP-0655,2024-10-31,October,Q4,SUP-012,Wolf Industries,Prague,Czech Republic,Paris,France,Road,Rhenus Logistics,1900,21.18,1535,Raw Materials,5318.86,0.062,2495.0,1625.4072,2.13,0.1850391000338225,False
+SHP-0991,2024-11-01,November,Q4,SUP-028,Kramer Packaging,Cologne,Germany,Cologne,Germany,Rail,DB Cargo,215,3.51,240,Components,59.08,0.022,16.6,69.1667,3.56,0.16055617441151393,False
+SHP-0204,2024-11-01,November,Q4,SUP-025,Peters Logistics,Amsterdam,Netherlands,Zurich,Switzerland,Air,Lufthansa Cargo,1141,21.89,790,Finished Goods,21409.45,0.602,15035.85,19032.7215,1.42,0.0032058557387816267,False
+SHP-0265,2024-11-01,November,Q4,SUP-019,Schulz Components,Bucharest,Romania,Brussels,Belgium,Road,DPD,1890,13.7,1222,Finished Goods,2913.86,0.062,1605.37,1313.7234,1.82,0.21425104059428707,False
+SHP-0825,2024-11-02,November,Q4,SUP-013,Braun Electronics,Vienna,Austria,Amsterdam,Netherlands,Road,DB Schenker,2049,0.61,817,Packaging,169.28,0.062,77.49,94.847,2.18,0.16923208978420895,False
+SHP-0014,2024-11-02,November,Q4,SUP-025,Peters Logistics,Milan,Italy,Prague,Czech Republic,Road,DPD,442,8.44,1753,Packaging,429.26,0.062,231.29,131.9395,1.86,0.196949797419827,False
+SHP-0834,2024-11-02,November,Q4,SUP-021,Huber GmbH,Munich,Germany,Hamburg,Germany,Air,FedEx,2742,24.72,619,Electronics,54653.9,0.602,40804.91,65920.6947,1.34,-0.08924690396728119,True
+SHP-0422,2024-11-03,November,Q4,SUP-006,Bauer Electronics,Amsterdam,Netherlands,Warsaw,Poland,Road,DPD,1172,4.0,393,Components,564.38,0.062,290.66,739.5929,1.94,0.20869813160479445,False
+SHP-0525,2024-11-03,November,Q4,SUP-014,Zimmermann GmbH,Zurich,Switzerland,Cologne,Germany,Sea,MSC,5717,0.66,1729,Electronics,117.56,0.008,30.19,17.461,3.89,0.06339789950377972,False
+SHP-0342,2024-11-03,November,Q4,SUP-030,Wagner GmbH,Berlin,Germany,Zurich,Switzerland,Road,DPD,1251,20.12,675,Components,3296.86,0.062,1560.55,2311.9259,2.11,0.19038733685096748,False
+SHP-0059,2024-11-03,November,Q4,SUP-023,Herrmann Supplies,Vienna,Austria,Warsaw,Poland,Sea,CMA CGM,6483,20.24,927,Electronics,3756.03,0.008,1049.73,1132.3948,3.58,0.07921263560353864,False
+SHP-0779,2024-11-03,November,Q4,SUP-017,König Materials,Amsterdam,Netherlands,Cologne,Germany,Air,Lufthansa Cargo,3611,15.68,305,Electronics,47354.33,0.602,34085.53,111755.8361,1.39,-0.09816088154419889,True
+SHP-0917,2024-11-04,November,Q4,SUP-029,Schneider Parts,Cologne,Germany,Stuttgart,Germany,Sea,MSC,6896,3.45,1724,Packaging,795.97,0.008,190.33,110.4002,4.18,0.08443134821261755,False
+SHP-0077,2024-11-05,November,Q4,SUP-029,Schneider Parts,Copenhagen,Denmark,Stockholm,Sweden,Road,Hellmann,732,6.63,1812,Finished Goods,612.83,0.062,300.9,166.0596,2.04,0.2077465337296998,False
+SHP-0658,2024-11-05,November,Q4,SUP-016,Lehmann Parts,Hamburg,Germany,Stuttgart,Germany,Road,DHL Freight,227,17.14,1606,Finished Goods,484.15,0.062,241.23,150.2055,2.01,0.17397498639478104,False
+SHP-0606,2024-11-05,November,Q4,SUP-025,Peters Logistics,Budapest,Hungary,Hamburg,Germany,Road,DHL Freight,1113,4.34,520,Components,588.82,0.062,299.49,575.9423,1.97,0.2117131610217191,False
+SHP-0453,2024-11-06,November,Q4,SUP-014,Zimmermann GmbH,Cologne,Germany,Paris,France,Sea,CMA CGM,6403,5.37,1648,Raw Materials,1043.42,0.008,275.07,166.9114,3.79,0.10895425830870292,False
+SHP-0361,2024-11-07,November,Q4,SUP-004,Fischer Industries,Cologne,Germany,Amsterdam,Netherlands,Road,Rhenus Logistics,1575,5.39,783,Raw Materials,1163.3,0.062,526.33,672.1967,2.21,0.2217956977246464,False
+SHP-0604,2024-11-08,November,Q4,SUP-029,Schneider Parts,Copenhagen,Denmark,Stuttgart,Germany,Road,DPD,1936,11.65,447,Raw Materials,2672.21,0.062,1398.37,3128.3445,1.91,0.20288338074749024,False
+SHP-0256,2024-11-08,November,Q4,SUP-021,Huber GmbH,Budapest,Hungary,Vienna,Austria,Road,DB Schenker,841,10.12,1314,Raw Materials,1127.17,0.062,527.68,401.583,2.14,0.2156014423219984,False
+SHP-0531,2024-11-08,November,Q4,SUP-024,Werner Components,Lyon,France,Amsterdam,Netherlands,Road,Rhenus Logistics,1741,6.2,99,Electronics,1101.62,0.062,669.24,6760.0,1.65,0.16283543411719487,False
+SHP-0264,2024-11-08,November,Q4,SUP-026,Lange Materials,Bucharest,Romania,Warsaw,Poland,Air,DHL Express,1513,16.0,1716,Electronics,22335.19,0.602,14573.22,8492.5524,1.53,0.04349209587540559,False
+SHP-0276,2024-11-08,November,Q4,SUP-003,Weber Components,Milan,Italy,Vienna,Austria,Road,DB Schenker,2136,16.43,1582,Components,3848.81,0.062,2175.86,1375.3856,1.77,0.20224263641398732,False
+SHP-0045,2024-11-08,November,Q4,SUP-001,Müller GmbH,Munich,Germany,Hamburg,Germany,Rail,Rail Cargo Austria,153,21.32,1228,Components,254.79,0.022,71.76,58.4365,3.55,0.13089587368316458,False
+SHP-0368,2024-11-09,November,Q4,SUP-006,Bauer Electronics,Stockholm,Sweden,Copenhagen,Denmark,Road,Rhenus Logistics,932,1.21,1867,Components,134.84,0.062,69.92,37.4505,1.93,0.17913374552092592,False
+SHP-0512,2024-11-09,November,Q4,SUP-025,Peters Logistics,Brussels,Belgium,Vienna,Austria,Rail,CD Cargo,1278,6.16,212,Packaging,472.72,0.022,173.19,816.934,2.73,0.21710936128948016,False
+SHP-0545,2024-11-09,November,Q4,SUP-008,Schroeder Materials,Warsaw,Poland,Cologne,Germany,Road,DHL Freight,2018,22.36,1899,Electronics,4649.59,0.062,2797.59,1473.1912,1.66,0.17212098815612487,False
+SHP-0648,2024-11-09,November,Q4,SUP-012,Wolf Industries,Bucharest,Romania,Stuttgart,Germany,Rail,Rail Cargo Austria,625,6.42,78,Packaging,287.46,0.022,88.27,1131.6667,3.26,0.18486269777821107,False
+SHP-0424,2024-11-10,November,Q4,SUP-020,Maier Electronics,Cologne,Germany,Stuttgart,Germany,Rail,Rail Cargo Austria,625,15.2,1400,Finished Goods,583.84,0.022,209.0,149.2857,2.79,0.2001436761829113,False
+SHP-0413,2024-11-10,November,Q4,SUP-017,König Materials,Hamburg,Germany,Zurich,Switzerland,Road,Hellmann,964,17.26,1992,Packaging,1804.45,0.062,1031.6,517.8715,1.75,0.20721993510875591,False
+SHP-0061,2024-11-11,November,Q4,SUP-006,Bauer Electronics,Milan,Italy,Zurich,Switzerland,Road,DPD,2363,20.3,1263,Raw Materials,6318.77,0.062,2974.07,2354.7664,2.12,0.17527909936513225,False
+SHP-0005,2024-11-12,November,Q4,SUP-003,Weber Components,Barcelona,Spain,Munich,Germany,Sea,MSC,4531,22.19,143,Raw Materials,3201.4,0.008,804.34,5624.7552,3.98,0.09108632751899615,False
+SHP-0370,2024-11-12,November,Q4,SUP-017,König Materials,Milan,Italy,Stockholm,Sweden,Sea,Hapag-Lloyd,7234,2.83,1409,Packaging,610.84,0.008,163.78,116.2385,3.73,0.0658756869052387,False
+SHP-0035,2024-11-13,November,Q4,SUP-025,Peters Logistics,Barcelona,Spain,Prague,Czech Republic,Road,DB Schenker,1469,18.86,1710,Components,3799.61,0.062,1717.73,1004.5205,2.21,0.20135619018963852,False
+SHP-0044,2024-11-13,November,Q4,SUP-010,Richter Logistics,Milan,Italy,Zurich,Switzerland,Sea,MSC,7247,8.71,1701,Packaging,1785.94,0.008,504.97,296.8665,3.54,0.09087367500070931,False
+SHP-0833,2024-11-13,November,Q4,SUP-024,Werner Components,Copenhagen,Denmark,Copenhagen,Denmark,Road,Rhenus Logistics,214,2.45,360,Packaging,59.08,0.062,32.51,90.3056,1.82,0.16124349820670736,False
+SHP-0028,2024-11-14,November,Q4,SUP-011,Klein Components,Frankfurt,Germany,Berlin,Germany,Rail,Rail Cargo Austria,166,24.96,593,Raw Materials,265.08,0.022,91.15,153.7099,2.91,0.08944156404614345,False
+SHP-0669,2024-11-15,November,Q4,SUP-010,Richter Logistics,Stockholm,Sweden,Copenhagen,Denmark,Road,DPD,810,18.7,1262,Raw Materials,1860.28,0.062,939.11,744.1442,1.98,0.20136912362423764,False
+SHP-0738,2024-11-15,November,Q4,SUP-015,Krause Supplies,Prague,Czech Republic,Prague,Czech Republic,Rail,CD Cargo,553,19.81,1650,Packaging,856.03,0.022,241.01,146.0667,3.55,0.18581270372521935,False
+SHP-0567,2024-11-15,November,Q4,SUP-006,Bauer Electronics,Munich,Germany,Zurich,Switzerland,Road,DPD,2186,1.17,1793,Raw Materials,307.43,0.062,158.57,88.4384,1.94,0.18677203494467914,False
+SHP-0013,2024-11-16,November,Q4,SUP-025,Peters Logistics,Warsaw,Poland,Brussels,Belgium,Road,DB Schenker,2533,7.81,1611,Finished Goods,2126.69,0.062,1226.53,761.347,1.73,0.19679201563858856,False
+SHP-0241,2024-11-16,November,Q4,SUP-012,Wolf Industries,Brussels,Belgium,Hamburg,Germany,Air,Lufthansa Cargo,3123,12.65,673,Components,29620.69,0.602,23782.58,35338.1575,1.25,-0.0025896736446243684,True
+SHP-0537,2024-11-16,November,Q4,SUP-009,Hartmann Packaging,Hamburg,Germany,Paris,France,Road,DHL Freight,1094,13.59,1268,Raw Materials,1724.99,0.062,921.78,726.9558,1.87,0.2172203098318748,False
+SHP-0410,2024-11-16,November,Q4,SUP-029,Schneider Parts,Barcelona,Spain,Hamburg,Germany,Road,DHL Freight,764,2.37,1343,Finished Goods,240.07,0.062,112.26,83.589,2.14,0.19631450845792625,False
+SHP-0637,2024-11-17,November,Q4,SUP-016,Lehmann Parts,Copenhagen,Denmark,Warsaw,Poland,Road,DPD,866,17.3,85,Packaging,1923.46,0.062,928.87,10927.8824,2.07,0.1159283131475804,False
+SHP-0598,2024-11-17,November,Q4,SUP-023,Herrmann Supplies,Lyon,France,Vienna,Austria,Road,DB Schenker,1583,20.75,532,Electronics,3355.82,0.062,2036.53,3828.0639,1.65,0.18192166108102753,False
+SHP-0186,2024-11-18,November,Q4,SUP-019,Schulz Components,Lyon,France,Stuttgart,Germany,Rail,DB Cargo,1819,18.17,114,Packaging,2439.02,0.022,727.13,6378.3333,3.35,0.17836593866817774,False
+SHP-0911,2024-11-18,November,Q4,SUP-020,Maier Electronics,Warsaw,Poland,Hamburg,Germany,Sea,MSC,3123,16.04,610,Packaging,1458.28,0.008,400.74,656.9508,3.64,0.18521190000358212,False
+SHP-0587,2024-11-18,November,Q4,SUP-023,Herrmann Supplies,Stockholm,Sweden,Prague,Czech Republic,Road,DB Schenker,2193,17.38,1555,Packaging,4755.93,0.062,2363.09,1519.672,2.01,0.19516156159518633,False
+SHP-0731,2024-11-18,November,Q4,SUP-002,Schmidt Logistics,Milan,Italy,Cologne,Germany,Road,Rhenus Logistics,1343,3.39,648,Finished Goods,490.12,0.062,282.27,435.6019,1.74,0.2161046308749182,False
+SHP-0987,2024-11-19,November,Q4,SUP-004,Fischer Industries,Berlin,Germany,Brussels,Belgium,Road,Hellmann,2143,14.63,582,Packaging,3905.95,0.062,1943.83,3339.9141,2.01,0.19558045423116283,False
+SHP-0018,2024-11-19,November,Q4,SUP-008,Schroeder Materials,Hamburg,Germany,Cologne,Germany,Air,DHL Express,1163,1.94,195,Raw Materials,2124.7,0.602,1358.24,6965.3333,1.56,0.09260553861637577,False
+SHP-0926,2024-11-19,November,Q4,SUP-004,Fischer Industries,Hamburg,Germany,Zurich,Switzerland,Road,Hellmann,1844,15.33,1860,Raw Materials,3846.54,0.062,1752.65,942.2849,2.19,0.21290303526674226,False
+SHP-0993,2024-11-20,November,Q4,SUP-022,Mayer Industries,Copenhagen,Denmark,London,UK,Road,Hellmann,991,22.75,415,Finished Goods,2307.85,0.062,1397.81,3368.2169,1.65,0.16219814616115474,False
+SHP-0976,2024-11-20,November,Q4,SUP-017,König Materials,Hamburg,Germany,Amsterdam,Netherlands,Road,Rhenus Logistics,725,11.51,434,Finished Goods,1075.18,0.062,517.37,1192.0968,2.08,0.20134365517791536,False
+SHP-0521,2024-11-20,November,Q4,SUP-003,Weber Components,Cologne,Germany,Stockholm,Sweden,Rail,Rail Cargo Austria,2063,9.39,1303,Components,1549.32,0.022,426.17,327.0683,3.64,0.22704300944608596,False
+SHP-0740,2024-11-21,November,Q4,SUP-018,Walter Logistics,Vienna,Austria,Brussels,Belgium,Road,DB Schenker,554,4.42,579,Raw Materials,297.36,0.062,151.82,262.2107,1.96,0.19417867310400067,False
+SHP-0762,2024-11-21,November,Q4,SUP-019,Schulz Components,Copenhagen,Denmark,Amsterdam,Netherlands,Road,DB Schenker,958,12.76,1651,Finished Goods,1680.46,0.062,757.89,459.0491,2.22,0.21803371519402553,False
+SHP-0432,2024-11-21,November,Q4,SUP-020,Maier Electronics,Munich,Germany,Stuttgart,Germany,Road,Rhenus Logistics,184,0.63,1279,Electronics,13.79,0.062,7.19,5.6216,1.92,0.11813359753703245,False
+SHP-0421,2024-11-22,November,Q4,SUP-017,König Materials,Stockholm,Sweden,Vienna,Austria,Rail,CD Cargo,1701,0.96,1292,Components,104.59,0.022,35.93,27.8096,2.91,0.17699543694590614,False
+SHP-0683,2024-11-23,November,Q4,SUP-009,Hartmann Packaging,Barcelona,Spain,London,UK,Road,DB Schenker,2038,23.98,1145,Components,6190.47,0.062,3030.02,2646.3057,2.04,0.155654897663891,False
+SHP-0434,2024-11-23,November,Q4,SUP-023,Herrmann Supplies,Munich,Germany,Copenhagen,Denmark,Road,Hellmann,417,12.61,1696,Raw Materials,660.7,0.062,326.02,192.2288,2.03,0.2017854677554226,False
+SHP-0639,2024-11-23,November,Q4,SUP-002,Schmidt Logistics,Vienna,Austria,Munich,Germany,Rail,Rail Cargo Austria,1257,23.44,243,Finished Goods,1866.5,0.022,648.21,2667.5309,2.88,0.1709494595344649,False
+SHP-0893,2024-11-23,November,Q4,SUP-019,Schulz Components,Brussels,Belgium,Berlin,Germany,Air,UPS Air,3902,24.38,906,Packaging,85184.35,0.602,57268.72,63210.5077,1.49,-0.1208458223317479,True
+SHP-0687,2024-11-24,November,Q4,SUP-015,Krause Supplies,Hamburg,Germany,Copenhagen,Denmark,Road,DB Schenker,2345,16.22,870,Raw Materials,4066.01,0.062,2358.23,2710.6092,1.72,0.18811179443058018,False
+SHP-0802,2024-11-25,November,Q4,SUP-027,Fuchs Electronics,Milan,Italy,Brussels,Belgium,Rail,PKP Cargo,1663,2.41,196,Electronics,246.75,0.022,88.17,449.8469,2.8,0.2019465805076437,False
+SHP-0133,2024-11-25,November,Q4,SUP-025,Peters Logistics,Zurich,Switzerland,Zurich,Switzerland,Rail,CD Cargo,440,16.06,359,Electronics,513.53,0.022,155.46,433.0362,3.3,0.1938838152591088,False
+SHP-0278,2024-11-26,November,Q4,SUP-011,Klein Components,Berlin,Germany,Hamburg,Germany,Road,DPD,392,2.56,1786,Packaging,127.3,0.062,62.22,34.8376,2.05,0.1798761973123007,False
+SHP-0636,2024-11-26,November,Q4,SUP-014,Zimmermann GmbH,Warsaw,Poland,Amsterdam,Netherlands,Sea,CMA CGM,2608,6.5,186,Finished Goods,507.5,0.008,135.62,729.1398,3.74,0.19984790346524467,False
+SHP-0554,2024-11-26,November,Q4,SUP-025,Peters Logistics,Stockholm,Sweden,Paris,France,Rail,DB Cargo,727,16.67,1239,Packaging,756.44,0.022,266.62,215.1897,2.84,0.20688157020678172,False
+SHP-0464,2024-11-26,November,Q4,SUP-008,Schroeder Materials,Warsaw,Poland,Stockholm,Sweden,Air,DHL Express,2218,10.05,1330,Finished Goods,16555.42,0.602,13419.12,10089.5639,1.23,0.05601024869473581,False
+SHP-0931,2024-11-27,November,Q4,SUP-007,Hoffmann Parts,Lyon,France,Stockholm,Sweden,Road,Hellmann,1557,7.41,857,Packaging,1250.63,0.062,715.32,834.6791,1.75,0.219204700204422,False
+SHP-0614,2024-11-27,November,Q4,SUP-002,Schmidt Logistics,Bucharest,Romania,Paris,France,Road,DPD,682,14.19,333,Packaging,1256.62,0.062,600.01,1801.8318,2.09,0.19633097335257588,False
+SHP-0798,2024-11-28,November,Q4,SUP-019,Schulz Components,Stockholm,Sweden,Zurich,Switzerland,Rail,CD Cargo,1402,1.4,530,Packaging,135.42,0.022,43.18,81.4717,3.14,0.19112750484358076,False
+SHP-0149,2024-11-28,November,Q4,SUP-030,Wagner GmbH,Cologne,Germany,Warsaw,Poland,Air,UPS Air,1297,8.71,1749,Packaging,8988.4,0.602,6800.72,3888.3476,1.32,0.10419358809195983,False
+SHP-0591,2024-11-28,November,Q4,SUP-030,Wagner GmbH,Munich,Germany,Hamburg,Germany,Sea,Maersk,2988,3.7,1730,Components,371.93,0.008,88.44,51.1214,4.21,0.17850615082759036,False
+SHP-0394,2024-11-28,November,Q4,SUP-007,Hoffmann Parts,Milan,Italy,Amsterdam,Netherlands,Rail,Rail Cargo Austria,1797,0.72,1306,Electronics,101.56,0.022,28.46,21.7917,3.57,0.16801279781142392,False
+SHP-0964,2024-11-28,November,Q4,SUP-016,Lehmann Parts,Brussels,Belgium,Copenhagen,Denmark,Rail,PKP Cargo,993,23.14,794,Components,1602.8,0.022,505.52,636.6751,3.17,0.18566403391633457,False
+SHP-0022,2024-11-29,November,Q4,SUP-015,Krause Supplies,Barcelona,Spain,Cologne,Germany,Road,DB Schenker,503,24.98,1788,Packaging,1700.65,0.062,779.03,435.6991,2.18,0.14625725805099643,False
+SHP-0960,2024-11-29,November,Q4,SUP-017,König Materials,Milan,Italy,Stockholm,Sweden,Sea,CMA CGM,7549,13.32,744,Raw Materials,3274.82,0.008,804.42,1081.2097,4.07,0.055295359182224946,False
+SHP-0179,2024-11-30,November,Q4,SUP-002,Schmidt Logistics,Vienna,Austria,Amsterdam,Netherlands,Sea,MSC,3868,16.98,932,Raw Materials,2175.58,0.008,525.43,563.7661,4.14,0.1699208326007377,False
+SHP-0877,2024-11-30,November,Q4,SUP-028,Kramer Packaging,Stockholm,Sweden,Munich,Germany,Sea,MSC,1474,11.41,1051,Electronics,441.38,0.008,134.55,128.0209,3.28,0.2074153403242942,False
+SHP-0717,2024-12-01,December,Q4,SUP-013,Braun Electronics,Cologne,Germany,Berlin,Germany,Road,Rhenus Logistics,530,12.19,1282,Raw Materials,883.62,0.062,400.56,312.4493,2.21,0.20394978218305254,False
+SHP-0046,2024-12-01,December,Q4,SUP-016,Lehmann Parts,Stockholm,Sweden,Hamburg,Germany,Road,Hellmann,883,17.35,1696,Components,1683.34,0.062,949.84,560.0472,1.77,0.20726206390133567,False
+SHP-0106,2024-12-01,December,Q4,SUP-024,Werner Components,Berlin,Germany,Prague,Czech Republic,Road,DHL Freight,2460,2.93,622,Raw Materials,978.86,0.062,446.88,718.4566,2.19,0.193279292137029,False
+SHP-0285,2024-12-02,December,Q4,SUP-020,Maier Electronics,Munich,Germany,Munich,Germany,Sea,MSC,2236,18.65,73,Components,1114.88,0.008,333.61,4570.0,3.34,0.18195856443839886,False
+SHP-0928,2024-12-02,December,Q4,SUP-006,Bauer Electronics,Brussels,Belgium,Berlin,Germany,Rail,PKP Cargo,872,24.48,1986,Finished Goods,1578.59,0.022,469.62,236.4653,3.36,0.16427024828172188,False
+SHP-0786,2024-12-02,December,Q4,SUP-012,Wolf Industries,Hamburg,Germany,Brussels,Belgium,Sea,Maersk,1866,17.12,1195,Components,1050.15,0.008,255.57,213.8661,4.11,0.21523721668313772,False
+SHP-0725,2024-12-02,December,Q4,SUP-008,Schroeder Materials,Budapest,Hungary,Prague,Czech Republic,Sea,CMA CGM,4077,11.98,903,Components,1417.08,0.008,390.74,432.7132,3.63,0.16707860945472053,False
+SHP-0121,2024-12-02,December,Q4,SUP-022,Mayer Industries,Barcelona,Spain,Berlin,Germany,Sea,CMA CGM,3342,20.82,1611,Raw Materials,1945.43,0.008,556.64,345.5245,3.49,0.1706167904069117,False
+SHP-0829,2024-12-02,December,Q4,SUP-007,Hoffmann Parts,Zurich,Switzerland,Hamburg,Germany,Road,DPD,1737,20.47,891,Finished Goods,4760.17,0.062,2204.5,2474.1863,2.16,0.19229725319377966,False
+SHP-0407,2024-12-03,December,Q4,SUP-016,Lehmann Parts,Zurich,Switzerland,Paris,France,Sea,CMA CGM,5848,7.99,1704,Components,1429.88,0.008,373.8,219.3662,3.83,0.12559367130362192,False
+SHP-0542,2024-12-03,December,Q4,SUP-015,Krause Supplies,Munich,Germany,Cologne,Germany,Rail,Rail Cargo Austria,105,18.77,1877,Raw Materials,130.18,0.022,43.36,23.1007,3.0,0.13405661112622802,False
+SHP-0812,2024-12-03,December,Q4,SUP-010,Richter Logistics,Prague,Czech Republic,Hamburg,Germany,Road,DPD,2062,13.35,401,Components,3321.69,0.062,1706.72,4256.1596,1.95,0.19791270701048408,False
+SHP-0503,2024-12-05,December,Q4,SUP-003,Weber Components,Stockholm,Sweden,Zurich,Switzerland,Road,Rhenus Logistics,2012,21.38,1826,Packaging,4417.23,0.062,2667.03,1460.586,1.66,0.18163528001716178,False
+SHP-0365,2024-12-05,December,Q4,SUP-028,Kramer Packaging,Munich,Germany,Berlin,Germany,Road,DPD,404,16.36,1323,Electronics,778.31,0.062,409.79,309.743,1.9,0.20144649408364995,False
+SHP-0564,2024-12-05,December,Q4,SUP-008,Schroeder Materials,Lyon,France,Zurich,Switzerland,Air,FedEx,1160,24.03,1237,Finished Goods,23972.2,0.602,16780.63,13565.5861,1.43,-0.011589612434512842,True
+SHP-0861,2024-12-05,December,Q4,SUP-029,Schneider Parts,Zurich,Switzerland,Cologne,Germany,Rail,DB Cargo,1315,13.75,1401,Electronics,1361.85,0.022,397.79,283.9329,3.42,0.21887387309379125,False
+SHP-0814,2024-12-06,December,Q4,SUP-010,Richter Logistics,Copenhagen,Denmark,Warsaw,Poland,Air,UPS Air,3321,12.13,465,Raw Materials,32292.65,0.602,24250.81,52152.2796,1.33,-0.03871957642324797,True
+SHP-0384,2024-12-07,December,Q4,SUP-018,Walter Logistics,Lyon,France,Vienna,Austria,Rail,DB Cargo,1690,17.9,76,Electronics,2068.26,0.022,665.52,8756.8421,3.11,0.1519928450059737,False
+SHP-0200,2024-12-08,December,Q4,SUP-017,König Materials,Budapest,Hungary,Cologne,Germany,Road,DPD,971,2.84,63,Components,374.18,0.062,170.97,2713.8095,2.19,0.15437736118917605,False
+SHP-0193,2024-12-08,December,Q4,SUP-024,Werner Components,Amsterdam,Netherlands,Hamburg,Germany,Road,DPD,1361,22.68,896,Components,3206.81,0.062,1913.78,2135.9152,1.68,0.17537095797734786,False
+SHP-0153,2024-12-08,December,Q4,SUP-019,Schulz Components,Copenhagen,Denmark,Stuttgart,Germany,Sea,Maersk,4069,2.6,1089,Components,319.86,0.008,84.64,77.7227,3.78,0.14244744238529627,False
+SHP-0118,2024-12-09,December,Q4,SUP-019,Schulz Components,Barcelona,Spain,Brussels,Belgium,Road,DHL Freight,1986,3.49,916,Raw Materials,941.81,0.062,429.73,469.1376,2.19,0.2126356248345409,False
+SHP-0984,2024-12-10,December,Q4,SUP-029,Schneider Parts,Brussels,Belgium,Munich,Germany,Road,DPD,1902,6.42,1668,Finished Goods,1257.04,0.062,757.07,453.8789,1.66,0.21760035777066083,False
+SHP-0383,2024-12-10,December,Q4,SUP-007,Hoffmann Parts,Vienna,Austria,Zurich,Switzerland,Road,DHL Freight,1129,3.75,710,Raw Materials,537.67,0.062,262.49,369.7042,2.05,0.21197832634824476,False
+SHP-0667,2024-12-11,December,Q4,SUP-004,Fischer Industries,Lyon,France,Cologne,Germany,Sea,MSC,5572,5.54,745,Finished Goods,999.66,0.008,246.95,331.4765,4.05,0.12932678275798642,False
+SHP-0824,2024-12-11,December,Q4,SUP-006,Bauer Electronics,Prague,Czech Republic,Stockholm,Sweden,Road,Hellmann,2297,13.54,1711,Electronics,4108.93,0.062,1928.29,1126.9959,2.13,0.2013639388304268,False
+SHP-0803,2024-12-11,December,Q4,SUP-018,Walter Logistics,Prague,Czech Republic,Paris,France,Road,DPD,1719,8.57,1781,Packaging,1910.21,0.062,913.37,512.8411,2.09,0.21968192239701967,False
+SHP-0341,2024-12-12,December,Q4,SUP-028,Kramer Packaging,Amsterdam,Netherlands,Zurich,Switzerland,Road,DHL Freight,2083,5.56,1621,Components,1541.8,0.062,718.05,442.9673,2.15,0.2185835652027876,False
+SHP-0444,2024-12-12,December,Q4,SUP-025,Peters Logistics,Cologne,Germany,Cologne,Germany,Road,DHL Freight,597,23.92,1158,Components,1849.47,0.062,885.37,764.5682,2.09,0.1681951244071025,False
+SHP-0781,2024-12-12,December,Q4,SUP-021,Huber GmbH,Copenhagen,Denmark,Cologne,Germany,Road,Hellmann,588,1.87,246,Components,127.25,0.062,68.17,277.1138,1.87,0.17907915477926173,False
+SHP-0300,2024-12-12,December,Q4,SUP-012,Wolf Industries,Stockholm,Sweden,Brussels,Belgium,Road,Hellmann,1008,7.82,976,Finished Goods,918.78,0.062,488.72,500.7377,1.88,0.21895428272313355,False
+SHP-0267,2024-12-12,December,Q4,SUP-005,Koch Supplies,Budapest,Hungary,Warsaw,Poland,Road,Rhenus Logistics,997,10.12,898,Components,1126.75,0.062,625.56,696.6147,1.8,0.21493751810665918,False
+SHP-0233,2024-12-12,December,Q4,SUP-006,Bauer Electronics,Amsterdam,Netherlands,Vienna,Austria,Road,DHL Freight,1717,22.46,1668,Finished Goods,4960.5,0.062,2390.96,1433.4293,2.07,0.17955898855268732,False
+SHP-0575,2024-12-12,December,Q4,SUP-025,Peters Logistics,Prague,Czech Republic,Brussels,Belgium,Road,DHL Freight,1094,17.41,67,Electronics,1950.0,0.062,1180.89,17625.2239,1.65,0.09448477667327987,False
+SHP-0248,2024-12-12,December,Q4,SUP-021,Huber GmbH,Munich,Germany,Vienna,Austria,Sea,Maersk,7407,16.35,266,Electronics,3956.01,0.008,968.84,3642.2556,4.08,0.027182359605319784,False
+SHP-0629,2024-12-12,December,Q4,SUP-001,Müller GmbH,Frankfurt,Germany,Brussels,Belgium,Rail,PKP Cargo,829,16.95,1054,Finished Goods,952.45,0.022,309.13,293.2922,3.08,0.2099040287403251,False
+SHP-0425,2024-12-13,December,Q4,SUP-018,Walter Logistics,Hamburg,Germany,Prague,Czech Republic,Air,UPS Air,2891,16.41,1478,Packaging,44859.56,0.602,28559.67,19323.1867,1.57,0.00013629861287500766,False
+SHP-0593,2024-12-13,December,Q4,SUP-026,Lange Materials,Prague,Czech Republic,London,UK,Road,DPD,979,10.35,331,Packaging,1243.63,0.062,628.22,1897.9456,1.98,0.20031024478002918,False
+SHP-0138,2024-12-13,December,Q4,SUP-013,Braun Electronics,Copenhagen,Denmark,Copenhagen,Denmark,Road,Rhenus Logistics,385,15.15,1439,Raw Materials,614.78,0.062,361.63,251.3065,1.7,0.20190153015629492,False
+SHP-0775,2024-12-14,December,Q4,SUP-014,Zimmermann GmbH,Copenhagen,Denmark,Munich,Germany,Road,DB Schenker,2362,13.2,1860,Electronics,4032.14,0.062,1933.06,1039.2796,2.09,0.200556684911462,False
+SHP-0339,2024-12-14,December,Q4,SUP-017,König Materials,Stockholm,Sweden,Zurich,Switzerland,Road,Rhenus Logistics,1921,1.25,1832,Finished Goods,283.49,0.062,148.88,81.2664,1.9,0.1889494411523207,False
+SHP-0774,2024-12-14,December,Q4,SUP-023,Herrmann Supplies,Barcelona,Spain,Vienna,Austria,Road,DHL Freight,2034,14.22,1428,Raw Materials,3394.93,0.062,1793.26,1255.7843,1.89,0.2132241765447384,False
+SHP-0189,2024-12-14,December,Q4,SUP-011,Klein Components,Barcelona,Spain,Paris,France,Sea,CMA CGM,6841,16.26,554,Finished Goods,3321.2,0.008,889.88,1606.2816,3.73,0.07933210572307936,False
+SHP-0961,2024-12-15,December,Q4,SUP-020,Maier Electronics,Copenhagen,Denmark,Berlin,Germany,Air,UPS Air,1820,10.0,362,Electronics,15966.02,0.602,10956.4,30266.2983,1.46,0.015522989990213953,False
+SHP-0619,2024-12-15,December,Q4,SUP-021,Huber GmbH,Hamburg,Germany,Munich,Germany,Road,DHL Freight,214,13.77,1560,Raw Materials,345.14,0.062,182.7,117.1154,1.89,0.1741018515677885,False
+SHP-0766,2024-12-15,December,Q4,SUP-020,Maier Electronics,Milan,Italy,Copenhagen,Denmark,Road,DB Schenker,1611,23.66,609,Raw Materials,4859.03,0.062,2363.21,3880.4762,2.06,0.15916260371504465,False
+SHP-0572,2024-12-15,December,Q4,SUP-024,Werner Components,Barcelona,Spain,Hamburg,Germany,Road,DHL Freight,2232,17.79,940,Raw Materials,4808.39,0.062,2461.85,2618.9894,1.95,0.19060359559785212,False
+SHP-0576,2024-12-16,December,Q4,SUP-014,Zimmermann GmbH,Cologne,Germany,Brussels,Belgium,Road,DHL Freight,1356,11.43,119,Finished Goods,1721.46,0.062,960.94,8075.1261,1.79,0.16151054256802444,False
+SHP-0401,2024-12-17,December,Q4,SUP-030,Wagner GmbH,Milan,Italy,Cologne,Germany,Road,Rhenus Logistics,721,7.88,831,Electronics,769.05,0.062,352.25,423.8869,2.18,0.20979086649519224,False
+SHP-0299,2024-12-17,December,Q4,SUP-028,Kramer Packaging,Cologne,Germany,Cologne,Germany,Road,DHL Freight,114,7.95,353,Packaging,120.39,0.062,56.19,159.1785,2.14,0.15892059508728423,False
+SHP-0202,2024-12-17,December,Q4,SUP-015,Krause Supplies,Vienna,Austria,Stuttgart,Germany,Road,DPD,1737,12.81,1976,Raw Materials,2781.23,0.062,1379.56,698.1579,2.02,0.21651719166829525,False
+SHP-0398,2024-12-17,December,Q4,SUP-027,Fuchs Electronics,Copenhagen,Denmark,Zurich,Switzerland,Road,DHL Freight,2379,4.27,200,Packaging,1050.0,0.062,629.82,3149.1,1.67,0.17398770150822035,False
+SHP-0689,2024-12-17,December,Q4,SUP-016,Lehmann Parts,Berlin,Germany,Munich,Germany,Road,DPD,440,15.03,898,Packaging,721.84,0.062,410.02,456.5924,1.76,0.20412539735233443,False
+SHP-0315,2024-12-18,December,Q4,SUP-022,Mayer Industries,Warsaw,Poland,London,UK,Road,Hellmann,1179,7.72,1992,Components,1239.28,0.062,564.32,283.2932,2.2,0.21927514642370638,False
+SHP-0831,2024-12-18,December,Q4,SUP-011,Klein Components,Warsaw,Poland,Zurich,Switzerland,Air,UPS Air,4430,8.29,86,Components,27165.85,0.602,22108.27,257072.907,1.23,-0.1615508566433792,True
+SHP-0718,2024-12-19,December,Q4,SUP-020,Maier Electronics,Bucharest,Romania,Stockholm,Sweden,Sea,Maersk,3651,17.04,440,Electronics,1662.09,0.008,497.7,1131.1364,3.34,0.17609008367305679,False
+SHP-0143,2024-12-20,December,Q4,SUP-013,Braun Electronics,Berlin,Germany,Stuttgart,Germany,Road,DB Schenker,260,19.39,796,Components,522.15,0.062,312.57,392.6759,1.67,0.17327218593224641,False
+SHP-0996,2024-12-20,December,Q4,SUP-011,Klein Components,Berlin,Germany,Hamburg,Germany,Road,DPD,338,23.53,238,Finished Goods,868.26,0.062,493.09,2071.8067,1.76,0.1387701211349952,False
+SHP-0605,2024-12-20,December,Q4,SUP-007,Hoffmann Parts,Budapest,Hungary,Stuttgart,Germany,Road,Rhenus Logistics,1436,14.43,989,Packaging,2748.9,0.062,1284.73,1299.0192,2.14,0.21741204685273263,False
+SHP-0623,2024-12-20,December,Q4,SUP-010,Richter Logistics,Warsaw,Poland,Stuttgart,Germany,Air,FedEx,3773,22.67,134,Finished Goods,66987.24,0.602,51491.41,384264.2537,1.3,-0.1866467490356063,True
+SHP-0090,2024-12-20,December,Q4,SUP-016,Lehmann Parts,Brussels,Belgium,Paris,France,Sea,Hapag-Lloyd,2309,10.24,1809,Raw Materials,784.3,0.008,189.15,104.5605,4.15,0.21044422715310135,False
+SHP-0789,2024-12-20,December,Q4,SUP-008,Schroeder Materials,Hamburg,Germany,Zurich,Switzerland,Road,DPD,1207,6.14,2000,Components,951.9,0.062,459.48,229.74,2.07,0.2223976495564121,False
+SHP-0318,2024-12-20,December,Q4,SUP-001,Müller GmbH,Brussels,Belgium,Hamburg,Germany,Road,Rhenus Logistics,1534,2.16,148,Components,423.9,0.062,205.43,1388.0405,2.06,0.18700545116659206,False
+SHP-0953,2024-12-20,December,Q4,SUP-006,Bauer Electronics,Barcelona,Spain,Vienna,Austria,Road,DB Schenker,1733,11.98,829,Electronics,2420.43,0.062,1287.2,1552.7141,1.88,0.21434716756930144,False
+SHP-0780,2024-12-21,December,Q4,SUP-030,Wagner GmbH,Munich,Germany,London,UK,Road,DPD,841,2.09,162,Finished Goods,230.06,0.062,108.98,672.716,2.11,0.18149397959905217,False
+SHP-0092,2024-12-21,December,Q4,SUP-004,Fischer Industries,Cologne,Germany,Amsterdam,Netherlands,Road,DPD,471,7.84,650,Raw Materials,482.48,0.062,228.94,352.2154,2.11,0.200016912068758,False
+SHP-0578,2024-12-22,December,Q4,SUP-022,Mayer Industries,Warsaw,Poland,Prague,Czech Republic,Road,Rhenus Logistics,1595,5.01,1358,Raw Materials,1084.39,0.062,495.44,364.8306,2.19,0.22022443419975019,False
+SHP-0229,2024-12-22,December,Q4,SUP-013,Braun Electronics,Zurich,Switzerland,Vienna,Austria,Road,DHL Freight,752,6.03,1605,Electronics,602.62,0.062,281.14,175.1651,2.14,0.21123218874097793,False
+SHP-0274,2024-12-22,December,Q4,SUP-022,Mayer Industries,Zurich,Switzerland,Berlin,Germany,Road,Rhenus Logistics,980,8.92,320,Electronics,1024.54,0.062,541.98,1693.6875,1.89,0.2037893633188695,False
+SHP-0468,2024-12-22,December,Q4,SUP-010,Richter Logistics,Lyon,France,Paris,France,Rail,DB Cargo,383,19.89,349,Raw Materials,573.34,0.022,167.59,480.2006,3.42,0.17768848762484218,False
+SHP-0367,2024-12-22,December,Q4,SUP-021,Huber GmbH,Warsaw,Poland,Cologne,Germany,Road,Hellmann,969,18.3,1038,Components,2390.44,0.062,1099.43,1059.1811,2.17,0.20054326448454085,False
+SHP-0666,2024-12-22,December,Q4,SUP-029,Schneider Parts,Copenhagen,Denmark,Munich,Germany,Road,DPD,539,12.01,849,Finished Goods,748.31,0.062,401.35,472.7326,1.86,0.20463577809099776,False
+SHP-0609,2024-12-22,December,Q4,SUP-014,Zimmermann GmbH,Milan,Italy,London,UK,Rail,DB Cargo,2251,20.62,1592,Components,2842.72,0.022,1021.14,641.4196,2.78,0.20012587117038944,False
+SHP-0269,2024-12-23,December,Q4,SUP-024,Werner Components,Zurich,Switzerland,Zurich,Switzerland,Sea,MSC,2137,9.28,929,Components,576.68,0.008,158.65,170.775,3.63,0.21897073568198766,False
+SHP-0686,2024-12-23,December,Q4,SUP-029,Schneider Parts,Cologne,Germany,Warsaw,Poland,Road,Hellmann,651,6.89,1715,Raw Materials,554.74,0.062,278.09,162.1516,1.99,0.20412790451744744,False
+SHP-0076,2024-12-24,December,Q4,SUP-004,Fischer Industries,Zurich,Switzerland,Stockholm,Sweden,Road,Hellmann,1515,10.36,214,Electronics,1879.94,0.062,973.11,4547.243,1.93,0.1857566882858641,False
+SHP-0583,2024-12-24,December,Q4,SUP-022,Mayer Industries,Stockholm,Sweden,Munich,Germany,Road,Rhenus Logistics,2032,8.58,1974,Components,2101.8,0.062,1080.94,547.5887,1.94,0.21579703487863977,False
+SHP-0910,2024-12-24,December,Q4,SUP-009,Hartmann Packaging,Cologne,Germany,Warsaw,Poland,Road,DHL Freight,2027,6.56,1708,Finished Goods,1694.49,0.062,824.42,482.6815,2.06,0.21689173517844618,False
+SHP-0516,2024-12-26,December,Q4,SUP-020,Maier Electronics,Barcelona,Spain,Brussels,Belgium,Sea,Maersk,5315,19.78,1847,Packaging,3113.14,0.008,841.05,455.36,3.7,0.12637636529121832,False
+SHP-0983,2024-12-26,December,Q4,SUP-012,Wolf Industries,Zurich,Switzerland,London,UK,Sea,CMA CGM,4275,19.72,508,Raw Materials,2433.98,0.008,674.42,1327.5984,3.61,0.1493436659623567,False
+SHP-0220,2024-12-26,December,Q4,SUP-030,Wagner GmbH,Amsterdam,Netherlands,Stockholm,Sweden,Sea,Hapag-Lloyd,3496,5.51,829,Finished Goods,625.65,0.008,154.1,185.8866,4.06,0.1804503882722917,False
+SHP-0832,2024-12-26,December,Q4,SUP-017,König Materials,Amsterdam,Netherlands,Brussels,Belgium,Sea,CMA CGM,3079,24.72,304,Packaging,2460.77,0.008,608.9,2002.9605,4.04,0.13305081945875918,False
+SHP-0596,2024-12-27,December,Q4,SUP-001,Müller GmbH,Warsaw,Poland,Prague,Czech Republic,Road,Rhenus Logistics,1536,16.47,1632,Packaging,3315.72,0.062,1568.47,961.0723,2.11,0.21173487188843454,False
+SHP-0137,2024-12-28,December,Q4,SUP-017,König Materials,Warsaw,Poland,Berlin,Germany,Road,DPD,2210,11.23,795,Raw Materials,3076.3,0.062,1538.73,1935.5094,2.0,0.20387805670906511,False
+SHP-0040,2024-12-28,December,Q4,SUP-029,Schneider Parts,Prague,Czech Republic,Munich,Germany,Road,DPD,1174,11.18,1410,Finished Goods,1371.85,0.062,813.77,577.1418,1.69,0.21230265508140506,False
+SHP-0821,2024-12-29,December,Q4,SUP-002,Schmidt Logistics,Hamburg,Germany,Munich,Germany,Road,DHL Freight,428,22.97,994,Electronics,1167.08,0.062,609.53,613.2093,1.91,0.17264414404884276,False
+SHP-0337,2024-12-29,December,Q4,SUP-017,König Materials,Warsaw,Poland,Cologne,Germany,Road,DHL Freight,1009,12.92,1214,Packaging,1575.75,0.062,808.25,665.7743,1.95,0.21416005027825125,False
+SHP-0558,2024-12-30,December,Q4,SUP-023,Herrmann Supplies,Stockholm,Sweden,Zurich,Switzerland,Road,Rhenus Logistics,1937,9.88,405,Packaging,2097.55,0.062,1186.53,2929.7037,1.77,0.19850027561494837,False
